@@ -1,19 +1,24 @@
 {
- "generated": "2026-12-15T12:00:15+00:00",
+ "generated": "2026-12-16T05:56:44+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
    {
-    "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-    "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
-    "image": "https://images.tagesschau.de/image/4e2775bc-a3a5-45db-a604-2fa38f4061e3/AAABonj7QyM/AAABnSSvrFg/16x9-big/siegmund-302.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-15T11:58:09+00:00",
+    "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+    "image": "https://images.tagesschau.de/image/ba997bb2-a692-4f23-8ee5-43715c6c6611/AAABonpDk7Q/AAABnSSvrFg/16x9-big/lembcke-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-15T19:55:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-      "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
+      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Sachsen-Anhalt: Das Wort »rechtschaffen« dominiert die erste AfD-Regierungserklärung",
+      "link": "https://www.spiegel.de/kultur/sachsen-anhalt-das-wort-rechtschaffen-dominiert-die-erste-afd-regierungserklaerung-a-0a6c32b3-0920-4302-8aa8-69745d8d72ac#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -21,9 +26,110 @@
       "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog"
      },
      {
+      "name": "FAZ",
+      "title": "Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?",
+      "link": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html"
+     },
+     {
       "name": "Handelsblatt",
       "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
       "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
+     }
+    ]
+   },
+   {
+    "title": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor",
+    "link": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
+    "image": "https://images.tagesschau.de/image/71ff6dc5-906a-4af0-8aa5-7e076d7281ec/AAABnwhdmi0/AAABnSSvrFg/16x9-big/afd-logo-138.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-16T05:00:48+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor",
+      "link": "https://www.tagesschau.de/inland/afd-einstufung-104.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "AfD: Das sind die neuen Belege des Verfassungsschutzes zur AfD",
+      "link": "https://www.spiegel.de/politik/deutschland/afd-das-sind-die-neuen-belege-des-verfassungsschutzes-zur-afd-a-e30dcd8a-f07d-4559-a487-c47c6fccf743#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "AfD-Verbotsverfahren: Gesichert rechtsextrem? 682 Seiten weitere Belege",
+      "link": "https://www.zeit.de/politik/2026-12/afd-verbotsverfahren-rechtsextremismus-bundesverfassungsgericht-nachrichtenpodcast"
+     }
+    ]
+   },
+   {
+    "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+    "link": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+    "image": "https://images.tagesschau.de/image/5df034e2-5328-4ad2-a5fd-b81573f95c59/AAABonv5F9o/AAABnSSvrFg/16x9-big/selenskyj-1290.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-16T04:18:53+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+      "link": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Krieg in der Ukraine: Selenskyj bietet bei Kriegsende Abgabe seines Amts an",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-ruecktritt-ukraine-donald-trump-wladimir-putin"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug aus dem Amt bei Kriegsende an",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html"
+     }
+    ]
+   },
+   {
+    "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+    "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+    "image": "https://images.tagesschau.de/image/7e9f19c0-af2c-4802-b82e-461e51a4d6bf/AAABoneJ0M4/AAABnSSvrFg/16x9-big/g20-merz-102.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-16T01:55:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+      "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin",
+      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ G20-Gipfel in USA +++: Trump empfängt Xi Jinping zum Abendessen",
+      "link": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html"
+     }
+    ]
+   },
+   {
+    "title": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+    "image": "https://images.tagesschau.de/image/76053f58-7e56-4fb1-8c22-606146cabb46/AAABonm6aQE/AAABnSSvrFg/16x9-big/tesla-472.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-15T13:02:35+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
+      "link": "https://www.spiegel.de/mobilitaet/tesla-eu-gibt-gruenes-licht-fuer-neues-fahrassistenzsystem-tad-a-6b81ada3-9880-446f-b796-b5d7054d730f#ref=rss"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "TAD: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
+      "link": "https://www.handelsblatt.com/unternehmen/industrie/tad-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277942.html"
      }
     ]
    },
@@ -52,185 +158,109 @@
     ]
    },
    {
-    "title": "Venezuelas Übergangspräsidentin Rodríguez begnadigt mehr als 1.000 politisch Gefangene",
-    "link": "https://www.tagesschau.de/video/video-1701312.html",
-    "image": "https://images.tagesschau.de/image/c7112e6a-48c4-4c5e-ad8d-682d69c6545a/AAABong0UME/AAABnSSvrFg/16x9-big/sendungsbild-1843044.jpg?width=1920",
+    "title": "gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief",
+    "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
+    "image": "https://media0.faz.net/image/fefc962e61b0/w2202h1239x0y90/202610/5190501c-9733-436e-ba44-73e783eaf7b1/erstmals-seit-2022-lieferte.webp",
     "n_sources": 2,
-    "time": "2026-12-15T10:28:12+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Venezuelas Übergangspräsidentin Rodríguez begnadigt mehr als 1.000 politisch Gefangene",
-      "link": "https://www.tagesschau.de/video/video-1701312.html"
-     },
-     {
-      "name": "FAZ",
-      "title": "Venezuela: Mehr als 1000 Menschen begnadigt",
-      "link": "https://www.faz.net/video/mehr-als-1000-menschen-begnadigt-201777303.html"
-     }
-    ]
-   },
-   {
-    "title": "Räumung in Rigaer Straße 94 - Festnahmen und Verletzte",
-    "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html",
-    "image": "https://images.tagesschau.de/image/88b53799-c81e-4073-b942-70a01bdef61f/AAABonl9EGs/AAABnSSvrFg/16x9-big/rbb-rigaer-strasse-94-114.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-15T11:33:48+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Räumung in Rigaer Straße 94 - Festnahmen und Verletzte",
-      "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Berlin: Räumung der »Rigaer 94« hat begonnen",
-      "link": "https://www.spiegel.de/panorama/justiz/berlin-raeumung-der-rigaer-94-hat-begonnen-a-10339123-2618-44a2-9bd7-49fc8db1725d#ref=rss"
-     }
-    ]
-   },
-   {
-    "title": "Liveblog Ukrainekrieg: Lettland verstärkt Grenzkontrollen zu Russland",
-    "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-lettland-verstaerkt-grenzkontrollen-zu-russland-faz-110683325.html",
-    "image": "https://media0.faz.net/image/a8cd09c251d8/w4032h2268x0y475/202612/3fbe6430-ca3d-4b6c-9fba-707617f29ef1/der-kontrollpunkt-terehova-an.webp",
-    "n_sources": 2,
-    "time": "2026-12-15T10:47:32+00:00",
+    "time": "2026-12-16T05:43:52+00:00",
     "sources": [
      {
       "name": "FAZ",
-      "title": "Liveblog Ukrainekrieg: Lettland verstärkt Grenzkontrollen zu Russland",
-      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-lettland-verstaerkt-grenzkontrollen-zu-russland-faz-110683325.html"
+      "title": "gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief",
+      "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Russland kündigt Waffenruhe über Weihnachten an",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html"
+      "title": "Hochrechnung: Deutschlands Energieverbrauch fällt auf Rekordtief",
+      "link": "https://www.handelsblatt.com/politik/deutschland/hochrechnung-deutschlands-energieverbrauch-faellt-auf-rekordtief/100278180.html"
      }
     ]
    },
    {
-    "title": "Verkaufsverbot für Alkohol: Nachts kein Bier mehr an der Tanke?",
-    "link": "https://www.faz.net/aktuell/wirtschaft/reformkommission-gesundheit-nachts-kein-bier-mehr-an-der-tanke-accg-201776124.html",
-    "image": "https://media0.faz.net/image/2e8f420b28b7/w2592h1458x0y69/201708/431.0.23783225/die-gesundheits-kommission.webp",
+    "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+    "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+    "image": "https://images.tagesschau.de/image/1cc5e4f3-725b-4c59-ae32-2cc4dd4db011/AAABont4vKc/AAABnSSvrFg/16x9-big/g20-gipfel-172.jpg?width=1920",
     "n_sources": 2,
-    "time": "2026-12-15T11:41:18+00:00",
-    "sources": [
-     {
-      "name": "FAZ",
-      "title": "Verkaufsverbot für Alkohol: Nachts kein Bier mehr an der Tanke?",
-      "link": "https://www.faz.net/aktuell/wirtschaft/reformkommission-gesundheit-nachts-kein-bier-mehr-an-der-tanke-accg-201776124.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Kommissionsbericht: Abbau von 27.000 Stellen, kein Alkohol-Verkauf mehr in der Nacht: Brisante Pläne für neue Gesundheitsreform",
-      "link": "https://www.handelsblatt.com/politik/deutschland/gkv-kommission-fuer-eigenanteil-bis-400-euro-und-wegfall-von-27.000-stellen/100274180.html"
-     }
-    ]
-   },
-   {
-    "title": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
-    "link": "https://www.spiegel.de/mobilitaet/tesla-eu-gibt-gruenes-licht-fuer-neues-fahrassistenzsystem-tad-a-6b81ada3-9880-446f-b796-b5d7054d730f#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/6968db4e-7434-4f13-96cb-bd2b33532b51_w520_r2.08_fpx61.32_fpy50.jpg",
-    "n_sources": 2,
-    "time": "2026-12-15T11:05:33+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
-      "link": "https://www.spiegel.de/mobilitaet/tesla-eu-gibt-gruenes-licht-fuer-neues-fahrassistenzsystem-tad-a-6b81ada3-9880-446f-b796-b5d7054d730f#ref=rss"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "TAD: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
-      "link": "https://www.handelsblatt.com/unternehmen/industrie/tad-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277942.html"
-     }
-    ]
-   },
-   {
-    "title": "Buckelwal »Timmy«: Todesursache auch nach Obduktion unklar",
-    "link": "https://www.spiegel.de/wissenschaft/natur/buckelwal-timmy-todesursache-auch-nach-obduktion-unklar-a-45aef63c-b613-4a12-a615-917e155e1d02#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/d2cc3501-cf9b-4030-b152-35eb5016f427_w520_r2.08_fpx65.33_fpy50.jpg",
-    "n_sources": 2,
-    "time": "2026-12-15T11:00:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Buckelwal »Timmy«: Todesursache auch nach Obduktion unklar",
-      "link": "https://www.spiegel.de/wissenschaft/natur/buckelwal-timmy-todesursache-auch-nach-obduktion-unklar-a-45aef63c-b613-4a12-a615-917e155e1d02#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Nach Obduktion: Woran „Timmy“ verendete, bleibt unklar",
-      "link": "https://www.faz.net/aktuell/gesellschaft/tiere/todesursache-von-wal-timmy-oder-hope-bleibt-unklar-accg-201777130.html"
-     }
-    ]
-   },
-   {
-    "title": "New York: Zwei Passagiermaschinen am Flughafen John F. Kennedy zusammengestoßen",
-    "link": "https://www.spiegel.de/panorama/new-york-zwei-passagiermaschinen-am-flughafen-john-f-kennedy-zusammengestossen-a-45967b79-869c-4fec-a6f0-bdf4a9b42bed#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/2a37af8f-7d17-42ff-9bab-25f4d8423e05_w520_r2.08_fpx55.34_fpy55.01.jpg",
-    "n_sources": 2,
-    "time": "2026-12-15T09:59:44+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "New York: Zwei Passagiermaschinen am Flughafen John F. Kennedy zusammengestoßen",
-      "link": "https://www.spiegel.de/panorama/new-york-zwei-passagiermaschinen-am-flughafen-john-f-kennedy-zusammengestossen-a-45967b79-869c-4fec-a6f0-bdf4a9b42bed#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "In New York: Zwei Flugzeuge stoßen am Flughafen JFK zusammen",
-      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/flugzeuge-stossen-am-flughafen-jfk-in-new-york-zusammen-accg-201776842.html"
-     }
-    ]
-   },
-   {
-    "title": "Nach tödlichem Unfall auf A24: Busfahrer kommt in Untersuchungshaft",
-    "link": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/nach-busunglueck-auf-a24-fahrer-kommt-in-untersuchungshaft,flixbus-192.html",
-    "image": "https://images.ndr.de/image/9b3a89ab-bff9-4062-9d02-f9e883af7e03/AAABom7l8Dk/AAABnSSvrFg/16x9-big/flixbus-178.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-15T09:34:00+00:00",
+    "time": "2026-12-16T03:24:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Nach tödlichem Unfall auf A24: Busfahrer kommt in Untersuchungshaft",
-      "link": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/nach-busunglueck-auf-a24-fahrer-kommt-in-untersuchungshaft,flixbus-192.html"
+      "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "A24 bei Hagenow: Busfahrer nach tödlichem Unfall in Untersuchungshaft",
-      "link": "https://www.spiegel.de/panorama/justiz/a24-bei-hagenow-busfahrer-nach-toedlichem-unfall-in-untersuchungshaft-a-b14863df-75cd-478e-9225-6951739f0ab2#ref=rss"
+      "title": "G20-Gipfel in Miami: Sergej Lawrow trifft Marco Rubio und JD Vance in Mar-a-Lago",
+      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-sergej-lawrow-trifft-marco-rubio-und-jd-vance-in-mar-a-lago-a-b0dc9311-abed-4390-bef7-c13a78a48eeb#ref=rss"
+     }
+    ]
+   },
+   {
+    "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+    "link": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+    "image": "https://images.tagesschau.de/image/7542c80b-47cc-4442-be75-91b3e5531272/AAABonynEcI/AAABnSSvrFg/16x9-big/alex-pretti-100.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-16T03:55:34+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+      "link": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Minnesota: ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
+      "link": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5#ref=rss"
+     }
+    ]
+   },
+   {
+    "title": "Kuba will mehr als 700 Gefangene begnadigen",
+    "link": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
+    "image": "https://images.tagesschau.de/image/c57bd53d-e4a9-475a-a1bf-97b02770bd69/AAABony5rS4/AAABnSSvrFg/16x9-big/kuba-kapitol-100.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-16T03:16:53+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Kuba will mehr als 700 Gefangene begnadigen",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html"
+     },
+     {
+      "name": "FAZ",
+      "title": "INsel-Diktatur: Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
+      "link": "https://www.faz.net/aktuell/politik/ausland/kuba-kuendigt-begnadigung-von-mehr-als-700-gefangenen-an-accg-201779661.html"
      }
     ]
    }
   ],
   "7d": [
    {
-    "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-    "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
-    "image": "https://images.tagesschau.de/image/4e2775bc-a3a5-45db-a604-2fa38f4061e3/AAABonj7QyM/AAABnSSvrFg/16x9-big/siegmund-302.jpg?width=1920",
+    "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+    "image": "https://images.tagesschau.de/image/ba997bb2-a692-4f23-8ee5-43715c6c6611/AAABonpDk7Q/AAABnSSvrFg/16x9-big/lembcke-102.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-15T11:58:09+00:00",
+    "time": "2026-12-15T19:55:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-      "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
+      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "AfD-Regierung Sachsen-Anhalt: Das ist das Kabinett von Ulrich Siegmund",
-      "link": "https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss"
+      "title": "Sachsen-Anhalt: Das Wort »rechtschaffen« dominiert die erste AfD-Regierungserklärung",
+      "link": "https://www.spiegel.de/kultur/sachsen-anhalt-das-wort-rechtschaffen-dominiert-die-erste-afd-regierungserklaerung-a-0a6c32b3-0920-4302-8aa8-69745d8d72ac#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Ministerpräsidentenkonferenz in Berlin: Das erste Treffen",
-      "link": "https://www.zeit.de/politik/2026-12/ministerpraesidentenkonferenz-berlin-ulrich-siegmund-nachrichtenpodcast"
+      "title": "Regierungserklärung in Sachsen-Anhalt: Schulze warnt vor »wohlklingender Rhetorik« Siegmunds",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog"
      },
      {
       "name": "FAZ",
-      "title": "Regierung in Sachsen-Anhalt: Nach der Wahl ist vor dem Haushalt",
-      "link": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html"
+      "title": "Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?",
+      "link": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html"
      },
      {
       "name": "Handelsblatt",
@@ -308,36 +338,36 @@
     ]
    },
    {
-    "title": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
-    "image": "https://images.tagesschau.de/image/b5816d96-ee9c-409f-bfbc-ecf4c6ab1164/AAABomWMYdY/AAABnSSvrFg/16x9-big/cdu-sachsen-anhalt-130.jpg?width=1920",
+    "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html",
+    "image": "https://images.tagesschau.de/image/5d9e68b9-2e97-44d2-94e3-db488addf84c/AAABolzvj6c/AAABnSSvrFg/16x9-big/sendungsbild-1840620.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-12T09:46:38+00:00",
+    "time": "2026-12-12T10:57:14+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+      "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html"
      },
      {
       "name": "Spiegel",
-      "title": "Friedrich Merz: Warum der Kanzler nach der Siegmund-Wahl auf stur schaltet",
-      "link": "https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss"
+      "title": "Organspende: Was Sie über die Widerspruchslösung wissen sollten",
+      "link": "https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "AfD in Sachsen-Anhalt: Sie haben jetzt die Macht – das ist das Kabinett von Ulrich Siegmund",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-kabinett-minister-landesregierung"
+      "title": "Organspende: Bundestag beschließt Widerspruchslösung für Organspende",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-widerspruchsregelung-fuer-organspende"
      },
      {
       "name": "FAZ",
-      "title": "Wahl von Ulrich Siegmund: Sind Sie besorgt über den ersten AfD-Ministerpräsidenten, Herr Lucke?",
-      "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html"
+      "title": "Organspenden: Unterschätzen Sie diesen Bundestag nicht!",
+      "link": "https://www.faz.net/aktuell/politik/inland/organspendedebatte-warum-der-bundestag-die-kritiker-ueberraschte-201763970.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Sachsen-Anhalt: Merz sieht in AfD-Wahl „tiefe Zäsur für unser Land“",
-      "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html"
+      "title": "Gesundheit: Bundestag stimmt für Widerspruchslösung bei Organspenden",
+      "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-bundestag-stimmt-fuer-widerspruchsloesung-bei-organspenden/100275585.html"
      }
     ]
    },
@@ -376,31 +406,60 @@
     ]
    },
    {
-    "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-    "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
-    "image": "https://images.tagesschau.de/image/e208e0d6-0a70-4ed1-909f-06a2b98dafc7/AAABom7ZyXg/AAABnSSvrFg/16x9-big/putin-1614.jpg?width=1920",
+    "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+    "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+    "image": "https://images.tagesschau.de/image/7e9f19c0-af2c-4802-b82e-461e51a4d6bf/AAABoneJ0M4/AAABnSSvrFg/16x9-big/g20-merz-102.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-15T08:05:52+00:00",
+    "time": "2026-12-16T01:55:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
+      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+      "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Waldimir Putin nimmt laut Donald Trump virtuell an G20-Gipfel teil",
-      "link": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss"
+      "title": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin",
+      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Liveblog Ukrainekrieg: Putin nimmt virtuell an G-20-Gipfel teil, Selenskyj nicht eingeladen",
-      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html"
+      "title": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
+      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "+++ G20-Gipfel in USA +++: Trump lobt Merz: Stärkste Rede bei G20-Gipfel",
-      "link": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html"
+      "title": "+++ G20-Gipfel in USA +++: Trump empfängt Xi Jinping zum Abendessen",
+      "link": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html"
+     }
+    ]
+   },
+   {
+    "title": "EU einigt sich auf Sanktionen gegen russischen Sport",
+    "link": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+    "image": "https://images.tagesschau.de/image/592e3e88-a9ae-4d1a-b948-d28b46e071ef/AAABlg5lvhw/AAABnSSvrFg/16x9-big/sanktionen-177.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-14T12:27:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "EU einigt sich auf Sanktionen gegen russischen Sport",
+      "link": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "EU-Sanktionen gegen Russland: Außenminister wollen Teilnahme im Sport beschränken",
+      "link": "https://www.spiegel.de/ausland/eu-sanktionen-gegen-russland-aussenminister-wollen-teilnahme-im-sport-beschraenken-a-8f5e7535-a71d-4aab-bed8-94bdd2fde4c3#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Krieg gegen die Ukraine: Ukraine unterstützt Feuerpausen mit Russland über den Jahreswechsel",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/ukraine-russland-selenskyj-putin-waffenruhe-gefangenenaustausch-donald-trump"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Ukraine-Krieg +++: EU-Außenminister wollen neue Russland-Sanktionen beschließen",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-aussenminister-wollen-neue-russland-sanktionen-beschliessen/27982126.html"
      }
     ]
    },
@@ -434,21 +493,21 @@
     ]
    },
    {
-    "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html",
-    "image": "https://images.tagesschau.de/image/19df6381-4658-486c-9e30-eb85d4615c9e/AAABomSzTHM/AAABnSSvrFg/16x9-big/spd-logo-132.jpg?width=1920",
+    "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
+    "image": "https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABompflLY/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-11T16:44:00+00:00",
+    "time": "2026-12-12T12:16:41+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html"
+      "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Manuela Schwesig: Wie links die designierte SPD-Vorsitzende wirklich ist",
-      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-links-die-designierte-spd-vorsitzende-wirklich-ist-a-76636918-f790-49ed-b862-87c63e0c8e30#ref=rss"
+      "title": "SPD-Präsidium nominiert Manuela Schwesig als Parteichefin",
+      "link": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss"
      },
      {
       "name": "FAZ",
@@ -457,87 +516,160 @@
      },
      {
       "name": "Handelsblatt",
-      "title": "SPD: Manuela Schwesig – Die Teflon-Frau",
-      "link": "https://www.handelsblatt.com/politik/spd-manuela-schwesig-die-teflon-frau/100276656.html"
+      "title": "SPD: Nach Nominierung: Schwesig soll Vorschlag für ihren Co-Chef machen",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-soll-vorschlag-fuer-ihren-co-chef-machen/100277168.html"
      }
     ]
    },
    {
-    "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
-    "image": "https://images.tagesschau.de/image/cd5fd3e2-9132-4e1f-9054-ada05007fe03/AAABolf4wp0/AAABnSSvrFg/16x9-big/ulrich-siegmund-mdr-moderatoren-100.jpg?width=1920",
+    "title": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Bundesvorsitz",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1698660.html",
+    "image": "https://images.tagesschau.de/image/5ca22566-2ca5-4517-8ea3-385bdda05086/AAABolzYvRo/AAABnSSvrFg/16x9-big/sendungsbild-1840610.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-10T19:04:00+00:00",
+    "time": "2026-12-10T04:36:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html"
+      "title": "Manuela Schwesig, Ministerpräsidentin von Mecklenburg-Vorpommern, zur Kandidatur für den SPD-Bundesvorsitz",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1698660.html"
      },
      {
       "name": "Spiegel",
-      "title": "Peter Altmaier: Früherer Wirtschaftsminister sieht Deutschland nach Siegmund-Wahl in einer »Staatskrise«",
-      "link": "https://www.spiegel.de/politik/peter-altmaier-frueherer-wirtschaftsminister-sieht-deutschland-nach-siegmund-wahl-in-einer-staatskrise-a-567a2011-241c-45c4-afe8-45c92a94f930#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Zur Wahl Siegmunds: Der Tag von Magdeburg",
-      "link": "https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Interview: Peter Altmaier zur Siegmund-Wahl: „Ich fürchte, wir müssen heute von einer Staatskrise sprechen“",
-      "link": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html"
-     }
-    ]
-   },
-   {
-    "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html",
-    "image": "https://images.tagesschau.de/image/5d9e68b9-2e97-44d2-94e3-db488addf84c/AAABolzvj6c/AAABnSSvrFg/16x9-big/sendungsbild-1840620.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-10T08:55:28+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html"
+      "title": "News: Manuela Schwesig kandidiert für SPD-Vorsitz, Ulrich Siegmund bei Ministerpräsidentenkonferenz, Knesset stimmt über neue Regierung ab",
+      "link": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Organspende: Bundestag beschließt Widerspruchslösung für Organspende",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-widerspruchsregelung-fuer-organspende"
-     },
-     {
-      "name": "FAZ",
-      "title": "Widerspruchslösung ab 2030: Künftig sind alle Bürger potenzielle Organspender",
-      "link": "https://www.faz.net/video/kuenftig-sind-alle-buerger-potenzielle-organspender-201762399.html"
+      "title": "Personalien: AfD kritisiert Schwesig-Kandidatur für SPD-Bundesvorsitz",
+      "link": "https://www.zeit.de/news/2026-12/09/afd-kritisiert-schwesig-kandidatur-fuer-spd-bundesvorsitz"
      },
      {
       "name": "Handelsblatt",
-      "title": "Gesundheit: Bundestag stimmt für Widerspruchslösung bei Organspenden",
-      "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-bundestag-stimmt-fuer-widerspruchsloesung-bei-organspenden/100275585.html"
+      "title": "SPD: Schwesig kündigt Kandidatur als SPD-Vorsitzende an",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-kuendigt-kandidatur-als-spd-vorsitzende-an/100276520.html"
      }
     ]
    }
   ],
   "30d": [
    {
-    "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-    "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
-    "image": "https://images.tagesschau.de/image/4e2775bc-a3a5-45db-a604-2fa38f4061e3/AAABonj7QyM/AAABnSSvrFg/16x9-big/siegmund-302.jpg?width=1920",
+    "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+    "image": "https://images.tagesschau.de/image/21f4db5d-bb6e-4b63-8d45-71079cf73b9e/AAABolAx58U/AAABnSSvrFg/16x9-big/nvidia-boerse-102.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-15T11:58:09+00:00",
+    "time": "2026-12-16T03:20:34+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-      "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
+      "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Sachsen-Anhalt und die CDU: Der Deutungskampf um die Wahl von Ulrich Siegmund",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss"
+      "title": "Nvidia: Jensen Huang im Livestream zu China-Chips und Alice Huang",
+      "link": "https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Anhörung von Jensen Huang: #6 Ist KI die Atombombe von heute?",
+      "link": "https://www.zeit.de/digital/2026-12/anhoerung-jensen-huang-us-kongress-spionage-sicherheit"
+     },
+     {
+      "name": "FAZ",
+      "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
+      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Jensen Huang: Nvidia-Chef räumt laut Insidern weitere Affären ein – Trump spricht mit Xi",
+      "link": "https://www.handelsblatt.com/technik/ki/jensen-huang-nvidia-chef-raeumt-laut-insidern-weitere-affaeren-ein-trump-spricht-mit-xi/100278150.html"
+     }
+    ]
+   },
+   {
+    "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+    "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+    "image": "https://images.tagesschau.de/image/7e9f19c0-af2c-4802-b82e-461e51a4d6bf/AAABoneJ0M4/AAABnSSvrFg/16x9-big/g20-merz-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-16T01:55:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+      "link": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin",
+      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Libyen: Selenskyj bestätigt ukrainischen Angriff auf russisches Kriegsschiff",
+      "link": "https://www.zeit.de/politik/ausland/2026-11/russisches-kriegsschiff-libyen-bengasi-drohnenangriff-gxe"
+     },
+     {
+      "name": "FAZ",
+      "title": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
+      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ G20-Gipfel in USA +++: Trump empfängt Xi Jinping zum Abendessen",
+      "link": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html"
+     }
+    ]
+   },
+   {
+    "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html",
+    "image": "https://images.tagesschau.de/image/f3d62e84-42fb-459a-8220-490ff9ab822f/AAABonu-2Eg/AAABnSSvrFg/16x9-big/sendungsbild-1843544.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-15T22:13:51+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Reaktionen der CDU auf Sachsen-Anhalt: Der erste AfD-Ministerpräsident: Was folgt für den Bund?",
+      "link": "https://www.zeit.de/politik/2026-12/reaktionen-cdu-sachsen-anhalt-afd-nachrichtenpodcast"
+     },
+     {
+      "name": "FAZ",
+      "title": "Sachsen-Anhalt: Warum war die Wahl von Ulrich Siegmund geheim?",
+      "link": "https://www.faz.net/premium/einspruch/exklusiv/warum-sind-personenwahlen-geheim-201760004.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Ministerpräsidentenwahl: Tränen, Tumulte, Triumphe: Der erste Ministerpräsident der AfD regiert in Sachsen-Anhalt",
+      "link": "https://www.handelsblatt.com/politik/deutschland/wahl-der-erste-ministerpraesident-der-afd-regiert-in-sachsen-anhalt/100274194.html"
+     }
+    ]
+   },
+   {
+    "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+    "image": "https://images.tagesschau.de/image/ba997bb2-a692-4f23-8ee5-43715c6c6611/AAABonpDk7Q/AAABnSSvrFg/16x9-big/lembcke-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-15T19:55:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Sachsen-Anhalt: Das Wort »rechtschaffen« dominiert die erste AfD-Regierungserklärung",
+      "link": "https://www.spiegel.de/kultur/sachsen-anhalt-das-wort-rechtschaffen-dominiert-die-erste-afd-regierungserklaerung-a-0a6c32b3-0920-4302-8aa8-69745d8d72ac#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -546,8 +678,8 @@
      },
      {
       "name": "FAZ",
-      "title": "Wahl von Ulrich Siegmund: Sind Sie besorgt über den ersten AfD-Ministerpräsidenten, Herr Lucke?",
-      "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html"
+      "title": "Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?",
+      "link": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html"
      },
      {
       "name": "Handelsblatt",
@@ -659,6 +791,40 @@
     ]
    },
    {
+    "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html",
+    "image": "https://images.tagesschau.de/image/5d9e68b9-2e97-44d2-94e3-db488addf84c/AAABolzvj6c/AAABnSSvrFg/16x9-big/sendungsbild-1840620.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-12T10:57:14+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Bundestag stimmt bei Organspende für Widerspruchslösung",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1698674.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Organspende: Was Sie über die Widerspruchslösung wissen sollten",
+      "link": "https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Organspende: Bundestag beschließt Widerspruchslösung für Organspende",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-widerspruchsregelung-fuer-organspende"
+     },
+     {
+      "name": "FAZ",
+      "title": "Organspenden: Unterschätzen Sie diesen Bundestag nicht!",
+      "link": "https://www.faz.net/aktuell/politik/inland/organspendedebatte-warum-der-bundestag-die-kritiker-ueberraschte-201763970.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Gesundheit: Bundestag stimmt für Widerspruchslösung bei Organspenden",
+      "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-bundestag-stimmt-fuer-widerspruchsloesung-bei-organspenden/100275585.html"
+     }
+    ]
+   },
+   {
     "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
     "link": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
     "image": "https://images.tagesschau.de/image/9515f520-e0a6-49e1-acc3-1cf623d0121d/AAABomOZiD8/AAABnSSvrFg/16x9-big/israel-1430.jpg?width=1920",
@@ -725,143 +891,138 @@
       "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-schliesst-nach-inflationsdaten-und-ki-sorgen-tief-im-minus/100276733.html"
      }
     ]
-   },
-   {
-    "title": "Attentäter Nidal Hasan von Erschießungskommando des US-Militärs hingerichtet",
-    "link": "https://www.tagesschau.de/video/video-1696030.html",
-    "image": "https://images.tagesschau.de/image/ca378719-e33f-4928-8b9a-1bcf8cb27218/AAABokpyxME/AAABnSSvrFg/16x9-big/sendungsbild-1838598.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-06T11:01:55+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Attentäter Nidal Hasan von Erschießungskommando des US-Militärs hingerichtet",
-      "link": "https://www.tagesschau.de/video/video-1696030.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "USA: Fort-Hood-Attentäter von Erschießungskommando hingerichtet",
-      "link": "https://www.spiegel.de/ausland/usa-fort-hood-attentaeter-von-erschiessungskommando-hingerichtet-a-52c6fbde-c322-40aa-ae41-ee9bfef3709d#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Fort-Hood-Attentat: Militärhinrichtung in den USA soll weiterhin stattfinden",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-fort-hood-militaer"
-     },
-     {
-      "name": "FAZ",
-      "title": "Erstmals seit 1961: Attentäter von Fort Hood durch Erschießungskommando hingerichtet",
-      "link": "https://www.faz.net/video/attentaeter-von-fort-hood-durch-erschiessungskommando-hingerichtet-201749247.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
-      "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html"
-     }
-    ]
-   },
-   {
-    "title": "Trumps früherer Sicherheitsberater Bolton wegen Dokumenten-Affäre zu sechs Monaten Haft verurteilt",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1695472.html",
-    "image": "https://images.tagesschau.de/image/3a4ad116-7474-4acc-80a4-0069dc387dc2/AAABokLiEw0/AAABnSSvrFg/16x9-big/sendungsbild-1838138.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-04T21:07:26+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Trumps früherer Sicherheitsberater Bolton wegen Dokumenten-Affäre zu sechs Monaten Haft verurteilt",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1695472.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "John Bolton: Sechs Monate Haft für Donald Trumps Ex-Berater",
-      "link": "https://www.spiegel.de/ausland/john-bolton-sechs-monate-haft-fuer-trumps-ex-berater-a-0abf0801-cbd4-47b2-9566-80bc1d7433d1#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "John Bolton: Ehemaliger Trump-Berater John Bolton zu sechs Monaten Haft verurteilt",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/john-bolton-urteil-geheime-informationen-donald-trump"
-     },
-     {
-      "name": "FAZ",
-      "title": "John Bolton: Haftstrafe für Trumps ehemaligen Sicherheitsberater",
-      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/usa-donald-trumps-ehemaliger-sicherheitsberater-john-bolton-zu-sechs-monaten-haft-verurteilt-201746380.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "USA: Trumps Ex-Sicherheitsberater John Bolton zu sechs Monaten Haft verurteilt",
-      "link": "https://www.handelsblatt.com/politik/international/john-bolton-trumps-ex-sicherheitsberater-zu-haft-verurteilt/100275231.html"
-     }
-    ]
-   },
-   {
-    "title": "Außenminister Wadephul bestellt russischen Botschafter nach Angriff nahe deutscher Botschaft in Kiew ein",
-    "link": "https://www.tagesschau.de/video/video-1694538.html",
-    "image": "https://images.tagesschau.de/image/2aeec571-f139-4065-b9d1-378c25823a4b/AAABojx5780/AAABnSSvrFg/16x9-big/sendungsbild-1837250.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-03T15:18:33+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Außenminister Wadephul bestellt russischen Botschafter nach Angriff nahe deutscher Botschaft in Kiew ein",
-      "link": "https://www.tagesschau.de/video/video-1694538.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Russische Drohne stürzt vor deutscher Botschaft in Kyjiw ab",
-      "link": "https://www.spiegel.de/ausland/russische-drohne-stuerzt-vor-deutscher-botschaft-in-kyjiw-ab-a-ebf3c1bc-7ac5-4050-84f0-2a86859a50dc#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Krieg gegen die Ukraine: Russische Drohne stürzt offenbar vor deutscher Botschaft in Kyjiw ab",
-      "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
-     },
-     {
-      "name": "FAZ",
-      "title": "Liveblog Ukrainekrieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
-      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
-      "link": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html"
-     }
-    ]
-   },
-   {
-    "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-    "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
-    "image": "https://images.tagesschau.de/image/e208e0d6-0a70-4ed1-909f-06a2b98dafc7/AAABom7ZyXg/AAABnSSvrFg/16x9-big/putin-1614.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-15T08:05:52+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Waldimir Putin nimmt laut Donald Trump virtuell an G20-Gipfel teil",
-      "link": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Liveblog Ukrainekrieg: Putin nimmt virtuell an G-20-Gipfel teil, Selenskyj nicht eingeladen",
-      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ G20-Gipfel in USA +++: Trump lobt Merz: Stärkste Rede bei G20-Gipfel",
-      "link": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html"
-     }
-    ]
    }
   ]
  },
  "payments": {
   "de": {
    "24h": [
+    {
+     "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+     "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html",
+     "image": "https://images.handelsblatt.com/47d5QgD3gb49/cover/900/506/0/0/0/0/0.5/0.5/sven-prange.png",
+     "n_sources": 1,
+     "time": "2026-12-16T05:22:26+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+       "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html"
+      }
+     ]
+    },
+    {
+     "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T05:02:34+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Wackelt bei der deutschen BBVA inzwischen die Einlagenbasis?",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEloMFNMdm1rakpMOTdzZW0zX3pxMmtNcVJGOWFfNjlRT2RkMUZrRlFmdDZ3c1h4cUlLMTJCOXhzY19rZzBKdktrckNVVF9oLXFCVGlwT05aZU9FbnVsY1JFbmQ1YlJSMFVLSnBMa01CLTZCU0RjWFg2eFNPUkhRX25nMHN3ZUtnQmg5QjVNMV9rZmxKSm1GNDlQV3VldkUtQnc?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:52:30+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Wackelt bei der deutschen BBVA inzwischen die Einlagenbasis?",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEloMFNMdm1rakpMOTdzZW0zX3pxMmtNcVJGOWFfNjlRT2RkMUZrRlFmdDZ3c1h4cUlLMTJCOXhzY19rZzBKdktrckNVVF9oLXFCVGlwT05aZU9FbnVsY1JFbmQ1YlJSMFVLSnBMa01CLTZCU0RjWFg2eFNPUkhRX25nMHN3ZUtnQmg5QjVNMV9rZmxKSm1GNDlQV3VldkUtQnc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Angriffswellen gehen weiter – Cyber-Attacke trifft drei Beteiligungen der Apobank",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXBWeUNjZlRscnVMNlMxTUFvTW9uLVVrZ0NBMDU4eHdDRktseU1nYU1xck0xWktZWjlUYVZfU1NvUk00cE9lSjAyWGIteXdDUFVUel9HNnBFb0hmVDJzN1p3LWJ2Y0xmaHVnN0xuS1E3THduWmlaREV4ZWVpZ2ZYOEtBTXlvbXFORmxwN0hnVDZRbzB6U0k1ZWVxaTlGb0VnNHdHb1hFWlhHVmlhMHZoaldoLVd4c2VhUlFQMw?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:47:31+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Angriffswellen gehen weiter – Cyber-Attacke trifft drei Beteiligungen der Apobank",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXBWeUNjZlRscnVMNlMxTUFvTW9uLVVrZ0NBMDU4eHdDRktseU1nYU1xck0xWktZWjlUYVZfU1NvUk00cE9lSjAyWGIteXdDUFVUel9HNnBFb0hmVDJzN1p3LWJ2Y0xmaHVnN0xuS1E3THduWmlaREV4ZWVpZ2ZYOEtBTXlvbXFORmxwN0hnVDZRbzB6U0k1ZWVxaTlGb0VnNHdHb1hFWlhHVmlhMHZoaldoLVd4c2VhUlFQMw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Crédit Agricole steigt mit Zukauf in die Top-10 im deutschen Leasing-Markt auf",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUF9VRFA1bjN6RGo4OTN1R0x0LU02clZlc3liRm94YmJFc3JZVGs4TmlZbXRzdjVZQTF5Z1F0QlUzSW0wZWhwUzRwRXltT2xJY1otYkJWb05pTkhtRTdHaGpSVXdHSTBGNFdoMk80WG9QVXFOdVVPWVp6d2hhR2EwRGFnRFFNNFA3VnVDUUtMY3I0Z1BWa2NjbzZnTjFEajlwaERBMFBubXdtaXNOZ2hj?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:47:31+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Crédit Agricole steigt mit Zukauf in die Top-10 im deutschen Leasing-Markt auf",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUF9VRFA1bjN6RGo4OTN1R0x0LU02clZlc3liRm94YmJFc3JZVGs4TmlZbXRzdjVZQTF5Z1F0QlUzSW0wZWhwUzRwRXltT2xJY1otYkJWb05pTkhtRTdHaGpSVXdHSTBGNFdoMk80WG9QVXFOdVVPWVp6d2hhR2EwRGFnRFFNNFA3VnVDUUtMY3I0Z1BWa2NjbzZnTjFEajlwaERBMFBubXdtaXNOZ2hj?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Bezahldienst: Klarna zahlt 16 Millionen Dollar im Streit um Käuferschutz",
+     "link": "https://www.handelsblatt.com/unternehmen/dienstleister/bezahldienst-klarna-zahlt-16-millionen-dollar-im-streit-um-kaeuferschutz/100278160.html",
+     "image": "https://images.handelsblatt.com/IEIzftNk5UbA/cover/900/506/0/0/106/105/0.5/0.5/klarna.jpg",
+     "n_sources": 1,
+     "time": "2026-12-16T03:23:58+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Bezahldienst: Klarna zahlt 16 Millionen Dollar im Streit um Käuferschutz",
+       "link": "https://www.handelsblatt.com/unternehmen/dienstleister/bezahldienst-klarna-zahlt-16-millionen-dollar-im-streit-um-kaeuferschutz/100278160.html"
+      }
+     ]
+    },
+    {
+     "title": "BeyondTrust warnt vor KI-Agenten, Trade Republic ergänzt Vorsorgedepot um Versicherung",
+     "link": "https://www.it-finanzmagazin.de/kurz-notiert-ki-agenten-trade-republic-255955/",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-15T18:10:50+00:00",
+     "sources": [
+      {
+       "name": "IT-Finanzmagazin",
+       "title": "BeyondTrust warnt vor KI-Agenten, Trade Republic ergänzt Vorsorgedepot um Versicherung",
+       "link": "https://www.it-finanzmagazin.de/kurz-notiert-ki-agenten-trade-republic-255955/"
+      }
+     ]
+    },
+    {
+     "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
+     "link": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-1759722f9ae26448.jpeg",
+     "n_sources": 1,
+     "time": "2026-12-15T16:54:00+00:00",
+     "sources": [
+      {
+       "name": "Heise",
+       "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
+       "link": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "title": "Christian Ricken tritt ab – Aareal Bank sucht neuen Vorstandschef",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTdkRC1jd0JvSG5Fcy1fZ2tYb3IwYlR6NVpPZVJYdGN5d09XTlFCUTlqTUpOU2RQYTZnQ281ekZyNno5czdpd2RhTDQ3UkUyZkFBMDZQVU5QTUFxZFgwaTdWMTNjWUdHUDNEM1V4eTF4T0pLVXNvZ3dOZnlWLUt4UEZ1OV9JOC14X0pBQy1lX0xlWmNoYkx6WWxlWkc?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-15T15:34:56+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Christian Ricken tritt ab – Aareal Bank sucht neuen Vorstandschef",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTdkRC1jd0JvSG5Fcy1fZ2tYb3IwYlR6NVpPZVJYdGN5d09XTlFCUTlqTUpOU2RQYTZnQ281ekZyNno5czdpd2RhTDQ3UkUyZkFBMDZQVU5QTUFxZFgwaTdWMTNjWUdHUDNEM1V4eTF4T0pLVXNvZ3dOZnlWLUt4UEZ1OV9JOC14X0pBQy1lX0xlWmNoYkx6WWxlWkc?oc=5"
+      }
+     ]
+    },
     {
      "title": "Pega Infinity bekommt Post-Quanten-Kryptografie, die Banken-IT muss nachziehen",
      "link": "https://www.it-finanzmagazin.de/post-quanten-kryptografie-pega-infinity-255915/",
@@ -873,132 +1034,6 @@
        "name": "IT-Finanzmagazin",
        "title": "Pega Infinity bekommt Post-Quanten-Kryptografie, die Banken-IT muss nachziehen",
        "link": "https://www.it-finanzmagazin.de/post-quanten-kryptografie-pega-infinity-255915/"
-      }
-     ]
-    },
-    {
-     "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T11:03:27+00:00",
-     "sources": [
-      {
-       "name": "Payment & Banking",
-       "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-     "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T07:50:09+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-       "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/"
-      }
-     ]
-    },
-    {
-     "title": "PEX 2027: Was das Klassentreffen der Payment-Branche ausmacht",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0pxZ29sUW83UmdRX1lmSlpkc3ZabmJaRnVjMVExbkwweFhsbW9aSFNRQm1ZRkh5QjVxWmM0OGQ5UDhPZWlpeURUa25aOFZrcnFjM2kwY0YwaEx3UU1FVjl2ZTgwZU1QMU5nMDVBd3ZDenhqRmVnZlBEdXJkZkdLcG9vZ280U2xJZDZocWVLTldqQ240N2c?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T07:03:42+00:00",
-     "sources": [
-      {
-       "name": "Payment & Banking",
-       "title": "PEX 2027: Was das Klassentreffen der Payment-Branche ausmacht",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0pxZ29sUW83UmdRX1lmSlpkc3ZabmJaRnVjMVExbkwweFhsbW9aSFNRQm1ZRkh5QjVxWmM0OGQ5UDhPZWlpeURUa25aOFZrcnFjM2kwY0YwaEx3UU1FVjl2ZTgwZU1QMU5nMDVBd3ZDenhqRmVnZlBEdXJkZkdLcG9vZ280U2xJZDZocWVLTldqQ240N2c?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "neonotu bringt DSGVO-konformen KI-Assistenten Yeta auf den Markt",
-     "link": "https://www.it-finanzmagazin.de/neonotu-launcht-dsgvo-konformen-ki-assistent-yeta-255895/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T07:00:50+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "neonotu bringt DSGVO-konformen KI-Assistenten Yeta auf den Markt",
-       "link": "https://www.it-finanzmagazin.de/neonotu-launcht-dsgvo-konformen-ki-assistent-yeta-255895/"
-      }
-     ]
-    },
-    {
-     "title": "Trade Republic bringt zwei neue Varianten vom Altersvorsorge-Depot",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm8yWE41VGFYVXh6cGFwR0JmT1YwSDVRSndtUmRwN0RULTAtSHplRDNEdWZ5czJjTG1JMmRRVXp2SzR6T2hDc0ZzN09udnpvTFpqbDhLdUxyRUNaYWN2S0swUkp4dUhqaFlWQmcxSDhNTXlwMkdWZTVjVjVEazNkaFR4UEYtRC1tUUJXa1hjMGtfVEVUbXNLWkxwb3NwWGZJ?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:37:15+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Trade Republic bringt zwei neue Varianten vom Altersvorsorge-Depot",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm8yWE41VGFYVXh6cGFwR0JmT1YwSDVRSndtUmRwN0RULTAtSHplRDNEdWZ5czJjTG1JMmRRVXp2SzR6T2hDc0ZzN09udnpvTFpqbDhLdUxyRUNaYWN2S0swUkp4dUhqaFlWQmcxSDhNTXlwMkdWZTVjVjVEazNkaFR4UEYtRC1tUUJXa1hjMGtfVEVUbXNLWkxwb3NwWGZJ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Von Gewinnern und Verlierern – zehn Thesen zum nahenden Start des AV-Depots",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2RRM2FJeGVtUE5IRF9zdzVKTmxuSGhZMkZPa2NKMnJydGtjQnRJUXh6ckdoem9LUzBqZmF1VmZVUFBIajBESUlDVWxZZHhlNWdaX0xYME15MmhVQnRZNHFmQXQybDFkQVprTUthNHVDcTdZUTJOZzRONHhIazVpUkxSS0ltMk9sazZPTi1SRzR2MkhxM3V6OFUxVUpmZ2R6U1Z5amVJbTVPUQ?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:32:15+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Von Gewinnern und Verlierern – zehn Thesen zum nahenden Start des AV-Depots",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2RRM2FJeGVtUE5IRF9zdzVKTmxuSGhZMkZPa2NKMnJydGtjQnRJUXh6ckdoem9LUzBqZmF1VmZVUFBIajBESUlDVWxZZHhlNWdaX0xYME15MmhVQnRZNHFmQXQybDFkQVprTUthNHVDcTdZUTJOZzRONHhIazVpUkxSS0ltMk9sazZPTi1SRzR2MkhxM3V6OFUxVUpmZ2R6U1Z5amVJbTVPUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Der seltsame Fall der Merkur Privatbank – unser großes FAQ zum Bail-out",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2dKaHVkUGpYMXlmS0F4VlFXLXI1aDJkZmNVVzBkNlF2VC1xOHJaMlU1aWFvck5mbjh3VlNZWVJUbENEcXBxaks4bFAwOFpGSTg1QlVCdHUteHliclVfMkVqd1JGUzZEMzllVldUVDhyLXdUSVBrdUFnVllwT0NHaElvbF9IWTBFeUZMRUhfcERtSWE5S2dyZTRpWEEyN19LLVBjbTB3?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:07:11+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Der seltsame Fall der Merkur Privatbank – unser großes FAQ zum Bail-out",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2dKaHVkUGpYMXlmS0F4VlFXLXI1aDJkZmNVVzBkNlF2VC1xOHJaMlU1aWFvck5mbjh3VlNZWVJUbENEcXBxaks4bFAwOFpGSTg1QlVCdHUteHliclVfMkVqd1JGUzZEMzllVldUVDhyLXdUSVBrdUFnVllwT0NHaElvbF9IWTBFeUZMRUhfcERtSWE5S2dyZTRpWEEyN19LLVBjbTB3?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "KI in der Finanzbranche: Whitepaper Proof of Practice",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDhBSElReS13Y2Juc3RGVXF0RUtqNFpvZTIyRlNQX3dRWWoxZVNTNElKblVQX3d6UEVWaDVmWk5DdG9oUjRQNFoyOTNfZG9WTVZKcTA4VWZBRGs1T1l1TXVKRkVIOW5lcnFmN0R5NFV0T3dOZmc2Q1FuVzR4dmFicnhB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:03:27+00:00",
-     "sources": [
-      {
-       "name": "Payment & Banking",
-       "title": "KI in der Finanzbranche: Whitepaper Proof of Practice",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDhBSElReS13Y2Juc3RGVXF0RUtqNFpvZTIyRlNQX3dRWWoxZVNTNElKblVQX3d6UEVWaDVmWk5DdG9oUjRQNFoyOTNfZG9WTVZKcTA4VWZBRGs1T1l1TXVKRkVIOW5lcnFmN0R5NFV0T3dOZmc2Q1FuVzR4dmFicnhB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Kreditwirtschaft will CADA-Artikel 31 streichen, neue Rechenzentren brauchen 56 Monate",
-     "link": "https://www.it-finanzmagazin.de/kurz-notiert-cada-rechenzentren-ki-agenten-255889/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-14T18:51:28+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Kreditwirtschaft will CADA-Artikel 31 streichen, neue Rechenzentren brauchen 56 Monate",
-       "link": "https://www.it-finanzmagazin.de/kurz-notiert-cada-rechenzentren-ki-agenten-255889/"
       }
      ]
     }
@@ -1043,114 +1078,114 @@
      ]
     },
     {
-     "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5",
-     "image": "",
+     "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+     "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html",
+     "image": "https://images.handelsblatt.com/47d5QgD3gb49/cover/900/506/0/0/0/0/0.5/0.5/sven-prange.png",
      "n_sources": 1,
-     "time": "2026-12-15T11:03:27+00:00",
+     "time": "2026-12-16T05:22:26+00:00",
      "sources": [
       {
-       "name": "Payment & Banking",
-       "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5"
+       "name": "Handelsblatt",
+       "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+       "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html"
       }
      ]
     },
     {
-     "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-     "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/",
+     "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T07:50:09+00:00",
+     "time": "2026-12-16T05:02:34+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Wackelt bei der deutschen BBVA inzwischen die Einlagenbasis?",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEloMFNMdm1rakpMOTdzZW0zX3pxMmtNcVJGOWFfNjlRT2RkMUZrRlFmdDZ3c1h4cUlLMTJCOXhzY19rZzBKdktrckNVVF9oLXFCVGlwT05aZU9FbnVsY1JFbmQ1YlJSMFVLSnBMa01CLTZCU0RjWFg2eFNPUkhRX25nMHN3ZUtnQmg5QjVNMV9rZmxKSm1GNDlQV3VldkUtQnc?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:52:30+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Wackelt bei der deutschen BBVA inzwischen die Einlagenbasis?",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEloMFNMdm1rakpMOTdzZW0zX3pxMmtNcVJGOWFfNjlRT2RkMUZrRlFmdDZ3c1h4cUlLMTJCOXhzY19rZzBKdktrckNVVF9oLXFCVGlwT05aZU9FbnVsY1JFbmQ1YlJSMFVLSnBMa01CLTZCU0RjWFg2eFNPUkhRX25nMHN3ZUtnQmg5QjVNMV9rZmxKSm1GNDlQV3VldkUtQnc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Angriffswellen gehen weiter – Cyber-Attacke trifft drei Beteiligungen der Apobank",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXBWeUNjZlRscnVMNlMxTUFvTW9uLVVrZ0NBMDU4eHdDRktseU1nYU1xck0xWktZWjlUYVZfU1NvUk00cE9lSjAyWGIteXdDUFVUel9HNnBFb0hmVDJzN1p3LWJ2Y0xmaHVnN0xuS1E3THduWmlaREV4ZWVpZ2ZYOEtBTXlvbXFORmxwN0hnVDZRbzB6U0k1ZWVxaTlGb0VnNHdHb1hFWlhHVmlhMHZoaldoLVd4c2VhUlFQMw?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:47:31+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Angriffswellen gehen weiter – Cyber-Attacke trifft drei Beteiligungen der Apobank",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXBWeUNjZlRscnVMNlMxTUFvTW9uLVVrZ0NBMDU4eHdDRktseU1nYU1xck0xWktZWjlUYVZfU1NvUk00cE9lSjAyWGIteXdDUFVUel9HNnBFb0hmVDJzN1p3LWJ2Y0xmaHVnN0xuS1E3THduWmlaREV4ZWVpZ2ZYOEtBTXlvbXFORmxwN0hnVDZRbzB6U0k1ZWVxaTlGb0VnNHdHb1hFWlhHVmlhMHZoaldoLVd4c2VhUlFQMw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Crédit Agricole steigt mit Zukauf in die Top-10 im deutschen Leasing-Markt auf",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUF9VRFA1bjN6RGo4OTN1R0x0LU02clZlc3liRm94YmJFc3JZVGs4TmlZbXRzdjVZQTF5Z1F0QlUzSW0wZWhwUzRwRXltT2xJY1otYkJWb05pTkhtRTdHaGpSVXdHSTBGNFdoMk80WG9QVXFOdVVPWVp6d2hhR2EwRGFnRFFNNFA3VnVDUUtMY3I0Z1BWa2NjbzZnTjFEajlwaERBMFBubXdtaXNOZ2hj?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T04:47:31+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Crédit Agricole steigt mit Zukauf in die Top-10 im deutschen Leasing-Markt auf",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUF9VRFA1bjN6RGo4OTN1R0x0LU02clZlc3liRm94YmJFc3JZVGs4TmlZbXRzdjVZQTF5Z1F0QlUzSW0wZWhwUzRwRXltT2xJY1otYkJWb05pTkhtRTdHaGpSVXdHSTBGNFdoMk80WG9QVXFOdVVPWVp6d2hhR2EwRGFnRFFNNFA3VnVDUUtMY3I0Z1BWa2NjbzZnTjFEajlwaERBMFBubXdtaXNOZ2hj?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Bezahldienst: Klarna zahlt 16 Millionen Dollar im Streit um Käuferschutz",
+     "link": "https://www.handelsblatt.com/unternehmen/dienstleister/bezahldienst-klarna-zahlt-16-millionen-dollar-im-streit-um-kaeuferschutz/100278160.html",
+     "image": "https://images.handelsblatt.com/IEIzftNk5UbA/cover/900/506/0/0/106/105/0.5/0.5/klarna.jpg",
+     "n_sources": 1,
+     "time": "2026-12-16T03:23:58+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Bezahldienst: Klarna zahlt 16 Millionen Dollar im Streit um Käuferschutz",
+       "link": "https://www.handelsblatt.com/unternehmen/dienstleister/bezahldienst-klarna-zahlt-16-millionen-dollar-im-streit-um-kaeuferschutz/100278160.html"
+      }
+     ]
+    },
+    {
+     "title": "BeyondTrust warnt vor KI-Agenten, Trade Republic ergänzt Vorsorgedepot um Versicherung",
+     "link": "https://www.it-finanzmagazin.de/kurz-notiert-ki-agenten-trade-republic-255955/",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-15T18:10:50+00:00",
      "sources": [
       {
        "name": "IT-Finanzmagazin",
-       "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-       "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/"
+       "title": "BeyondTrust warnt vor KI-Agenten, Trade Republic ergänzt Vorsorgedepot um Versicherung",
+       "link": "https://www.it-finanzmagazin.de/kurz-notiert-ki-agenten-trade-republic-255955/"
       }
      ]
     },
     {
-     "title": "PEX 2027: Was das Klassentreffen der Payment-Branche ausmacht",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0pxZ29sUW83UmdRX1lmSlpkc3ZabmJaRnVjMVExbkwweFhsbW9aSFNRQm1ZRkh5QjVxWmM0OGQ5UDhPZWlpeURUa25aOFZrcnFjM2kwY0YwaEx3UU1FVjl2ZTgwZU1QMU5nMDVBd3ZDenhqRmVnZlBEdXJkZkdLcG9vZ280U2xJZDZocWVLTldqQ240N2c?oc=5",
-     "image": "",
+     "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
+     "link": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-1759722f9ae26448.jpeg",
      "n_sources": 1,
-     "time": "2026-12-15T07:03:42+00:00",
+     "time": "2026-12-15T16:54:00+00:00",
      "sources": [
       {
-       "name": "Payment & Banking",
-       "title": "PEX 2027: Was das Klassentreffen der Payment-Branche ausmacht",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0pxZ29sUW83UmdRX1lmSlpkc3ZabmJaRnVjMVExbkwweFhsbW9aSFNRQm1ZRkh5QjVxWmM0OGQ5UDhPZWlpeURUa25aOFZrcnFjM2kwY0YwaEx3UU1FVjl2ZTgwZU1QMU5nMDVBd3ZDenhqRmVnZlBEdXJkZkdLcG9vZ280U2xJZDZocWVLTldqQ240N2c?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "neonotu bringt DSGVO-konformen KI-Assistenten Yeta auf den Markt",
-     "link": "https://www.it-finanzmagazin.de/neonotu-launcht-dsgvo-konformen-ki-assistent-yeta-255895/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T07:00:50+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "neonotu bringt DSGVO-konformen KI-Assistenten Yeta auf den Markt",
-       "link": "https://www.it-finanzmagazin.de/neonotu-launcht-dsgvo-konformen-ki-assistent-yeta-255895/"
-      }
-     ]
-    },
-    {
-     "title": "Trade Republic bringt zwei neue Varianten vom Altersvorsorge-Depot",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm8yWE41VGFYVXh6cGFwR0JmT1YwSDVRSndtUmRwN0RULTAtSHplRDNEdWZ5czJjTG1JMmRRVXp2SzR6T2hDc0ZzN09udnpvTFpqbDhLdUxyRUNaYWN2S0swUkp4dUhqaFlWQmcxSDhNTXlwMkdWZTVjVjVEazNkaFR4UEYtRC1tUUJXa1hjMGtfVEVUbXNLWkxwb3NwWGZJ?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:37:15+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Trade Republic bringt zwei neue Varianten vom Altersvorsorge-Depot",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm8yWE41VGFYVXh6cGFwR0JmT1YwSDVRSndtUmRwN0RULTAtSHplRDNEdWZ5czJjTG1JMmRRVXp2SzR6T2hDc0ZzN09udnpvTFpqbDhLdUxyRUNaYWN2S0swUkp4dUhqaFlWQmcxSDhNTXlwMkdWZTVjVjVEazNkaFR4UEYtRC1tUUJXa1hjMGtfVEVUbXNLWkxwb3NwWGZJ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Von Gewinnern und Verlierern – zehn Thesen zum nahenden Start des AV-Depots",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2RRM2FJeGVtUE5IRF9zdzVKTmxuSGhZMkZPa2NKMnJydGtjQnRJUXh6ckdoem9LUzBqZmF1VmZVUFBIajBESUlDVWxZZHhlNWdaX0xYME15MmhVQnRZNHFmQXQybDFkQVprTUthNHVDcTdZUTJOZzRONHhIazVpUkxSS0ltMk9sazZPTi1SRzR2MkhxM3V6OFUxVUpmZ2R6U1Z5amVJbTVPUQ?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:32:15+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Von Gewinnern und Verlierern – zehn Thesen zum nahenden Start des AV-Depots",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2RRM2FJeGVtUE5IRF9zdzVKTmxuSGhZMkZPa2NKMnJydGtjQnRJUXh6ckdoem9LUzBqZmF1VmZVUFBIajBESUlDVWxZZHhlNWdaX0xYME15MmhVQnRZNHFmQXQybDFkQVprTUthNHVDcTdZUTJOZzRONHhIazVpUkxSS0ltMk9sazZPTi1SRzR2MkhxM3V6OFUxVUpmZ2R6U1Z5amVJbTVPUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Der seltsame Fall der Merkur Privatbank – unser großes FAQ zum Bail-out",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2dKaHVkUGpYMXlmS0F4VlFXLXI1aDJkZmNVVzBkNlF2VC1xOHJaMlU1aWFvck5mbjh3VlNZWVJUbENEcXBxaks4bFAwOFpGSTg1QlVCdHUteHliclVfMkVqd1JGUzZEMzllVldUVDhyLXdUSVBrdUFnVllwT0NHaElvbF9IWTBFeUZMRUhfcERtSWE5S2dyZTRpWEEyN19LLVBjbTB3?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:07:11+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Der seltsame Fall der Merkur Privatbank – unser großes FAQ zum Bail-out",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2dKaHVkUGpYMXlmS0F4VlFXLXI1aDJkZmNVVzBkNlF2VC1xOHJaMlU1aWFvck5mbjh3VlNZWVJUbENEcXBxaks4bFAwOFpGSTg1QlVCdHUteHliclVfMkVqd1JGUzZEMzllVldUVDhyLXdUSVBrdUFnVllwT0NHaElvbF9IWTBFeUZMRUhfcERtSWE5S2dyZTRpWEEyN19LLVBjbTB3?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "KI in der Finanzbranche: Whitepaper Proof of Practice",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDhBSElReS13Y2Juc3RGVXF0RUtqNFpvZTIyRlNQX3dRWWoxZVNTNElKblVQX3d6UEVWaDVmWk5DdG9oUjRQNFoyOTNfZG9WTVZKcTA4VWZBRGs1T1l1TXVKRkVIOW5lcnFmN0R5NFV0T3dOZmc2Q1FuVzR4dmFicnhB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T05:03:27+00:00",
-     "sources": [
-      {
-       "name": "Payment & Banking",
-       "title": "KI in der Finanzbranche: Whitepaper Proof of Practice",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDhBSElReS13Y2Juc3RGVXF0RUtqNFpvZTIyRlNQX3dRWWoxZVNTNElKblVQX3d6UEVWaDVmWk5DdG9oUjRQNFoyOTNfZG9WTVZKcTA4VWZBRGs1T1l1TXVKRkVIOW5lcnFmN0R5NFV0T3dOZmc2Q1FuVzR4dmFicnhB?oc=5"
+       "name": "Heise",
+       "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
+       "link": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ]
     }
@@ -1309,30 +1344,30 @@
      ]
     },
     {
-     "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5",
-     "image": "",
+     "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+     "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html",
+     "image": "https://images.handelsblatt.com/47d5QgD3gb49/cover/900/506/0/0/0/0/0.5/0.5/sven-prange.png",
      "n_sources": 1,
-     "time": "2026-12-15T11:03:27+00:00",
+     "time": "2026-12-16T05:22:26+00:00",
      "sources": [
       {
-       "name": "Payment & Banking",
-       "title": "Neue Euro-Scheine, Trade Republic Expansion und KI-Agenten im Finanzsektor",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlF0VFl4R0xqa0RaMGd0NkpGbWJsTmRIYnMwRVg5MUtXLXVaWlZoRDhYU2VNN1FUZ2NjLUNUSU1zYnV4SUtNZmVuLVpTT3BORHI2VFp2VmxpX09pSVVPS0RTN092MVQxSDFfWnFPYWY3eF9TOExaMnJLR2JONVpld01vdDFlUFc2ZlVhbUEyeUJnbGlTRGhnY05TaEEwTFJ5T0ZFWXQwTQ?oc=5"
+       "name": "Handelsblatt",
+       "title": "Morning Briefing: Hier ruht die Illusion eines bezahlbaren Gesundheitssystems",
+       "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-hier-ruht-die-illusion-eines-bezahlbaren-gesundheitssystems/100278125.html"
       }
      ]
     },
     {
-     "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-     "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/",
+     "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T07:50:09+00:00",
+     "time": "2026-12-16T05:02:34+00:00",
      "sources": [
       {
-       "name": "IT-Finanzmagazin",
-       "title": "Der digitale Euro kommt: „Politischer Wille ist kein Geschäftsmodell“ – Kommentar von Thorsten Hahn",
-       "link": "https://www.it-finanzmagazin.de/digitaler-euro-wero-kommentar-255858/"
+       "name": "Finanz-Szene",
+       "title": "Wie viel Solaris mit dem ADAC verdient – und wie wenig mit Provisionen insgesamt",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmR1ei1EWmZhQW1LYjduTW1kdmVIOE9JM3M0d251YzRtTHk0cG9jdk5DQ0YwbHkzck9LcEVWVXd5UnBsTDJMYWZudU5zWmJMbmdWSjN3cGVXSUdXREYzeW9IcFZHT3ZUTUZsbmZnWGdHUHJnRlVqOGJzbkc3ckxmRHFid1FKck9oY2dnSE1DblphQThHT2pOUkpILUx6bDdDeWVsWGpzVDdydkIwWTMyQg?oc=5"
       }
      ]
     }
@@ -1341,7 +1376,27 @@
   "eu": {
    "24h": [
     {
-     "title": "NALA acquires FCA-authorised UK payment firm Mon Remit",
+     "title": "Das Europäische Parlament billigt neue Zahlungsregeln zum Schutz vor Betrug",
+     "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-15T19:56:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "European Parliament approves new payment rules to protect against fraud",
+       "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "The Paypers",
+       "title": "EU Parliament approves PSR and PSD3 fraud rules",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEdOeTVJWjVycHRZTGRja0NwNXFsQTJyQjVpOUtFNXpXU1BYRVRmRjZCZXAzOFVMZU5DSjB2MWhQY0VwX1l3eTRhOG90bUd2ejB4cnBYR21jSnNxTzh4Nk9pS25idFZfMmtDcUl3cGNQMFhhaVRZMzVLbDVqUUpuellrd0Q3bjc3V3lzM25xSS13YzN1OVBURXZQTlpNallUNE1mRkJVRQ?oc=5"
+      }
+     ],
+     "title_orig": "European Parliament approves new payment rules to protect against fraud"
+    },
+    {
+     "title": "NALA erwirbt das von der FCA zugelassene britische Zahlungsunternehmen Mon Remit",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhUUEZzM2VHa1U4UlJUcTA1bk81NlhNN3ZDOWplTDBiZlZ1aEU4b3B3WjlzdFBaZUI1X1VkYVltSGJqLUQzWTk5cE5ZVS1GRnBoWjFWM2FUcmw1WmhzQ3hkZ0Q1MlJRQXNMOE91VzhmMkNHbVRFWmVQSTJqQmZvb3ZiLUhrWHhRNmVDbGh3anN6WUlGYzQ4cHltYWZwT1RkMUkwTjdZNjY5bVZWWmwwMjdOVVdLTUJXYnQ1ZHBUNA?oc=5",
      "image": "",
      "n_sources": 2,
@@ -1357,145 +1412,153 @@
        "title": "Nala buys UK remittance firm Mon Remit in first M&A deal",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0td043c2xNMEhwSDVZRl94b3lHamR1RGhaRDdxc0QtUUhLalBweXZqQUJlcXlDNmMtQmpfUnZ1ekUyb2c0amhMYmtpWVhlaUJGZVVpR0dPUFpvWUFUWGpjMDRoLTVPd3hVRUxvUEowNGIyVkRmZm1rMUpGdEVpUQ?oc=5"
       }
-     ]
-    },
-    {
-     "title": "Mesh übernimmt Aurex, um Stablecoins und Pix in Brasilien zu verbinden",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzVYU2Q3OWVFWUdxclYySDFWeHB5YkhTMU12WEJPdzhmVXVMZGtjNkhHRDdlZmFLS1V0aXZUdVdsVTRscFpveXhIQnZlbnRkUjcyYjdKQUFoR3ozbW5HWFZaLTctakpqUHgwY1JNWF9TMUtiNnRyTDA1NU1oRjJDVHNJS3FsYXhJWmVPNmdTY0hwUnBDMk5hbDZqTUxPYXhKSUl4TmFNZms0MFRLcUg2QXQyMXl1dm8zaGFIaEc1OVNNUQ?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-14T13:25:27+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Mesh acquires Aurex to connect stablecoins and Pix in Brazil",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzVYU2Q3OWVFWUdxclYySDFWeHB5YkhTMU12WEJPdzhmVXVMZGtjNkhHRDdlZmFLS1V0aXZUdVdsVTRscFpveXhIQnZlbnRkUjcyYjdKQUFoR3ozbW5HWFZaLTctakpqUHgwY1JNWF9TMUtiNnRyTDA1NU1oRjJDVHNJS3FsYXhJWmVPNmdTY0hwUnBDMk5hbDZqTUxPYXhKSUl4TmFNZms0MFRLcUg2QXQyMXl1dm8zaGFIaEc1OVNNUQ?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "Mesh enters Brazil with Aurex Capital acquisition",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWZDZlVKXzZuZ2JZVUpMWFJsN0VEUHp6Rk5TUDRFNGlTb3BhLUdkb1NjNEFBek9EY1JfNUhoTlJYU0hRTVRJMGxLeGF2azNRekRJeWhyVHptd0tHX2NLUzhheC1Kd3ZEWEZKSE5WaUFlUEJDeThWOXFPTTJIa1JFNEVGcGhMTl9SQV9OaA?oc=5"
-      }
      ],
-     "title_orig": "Mesh acquires Aurex to connect stablecoins and Pix in Brazil"
+     "title_orig": "NALA acquires FCA-authorised UK payment firm Mon Remit"
     },
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUW9KV3gwNGpXUG9VNk5Bclg1WWtWb1VpcUdkRXJPZWN1M29UanhDUXZITjVOYUdCZGVCcWZIOUxad1ZSemFVMUVlNGRhWk1tTEttOVZaQ0FlN1Rrd0RMZ0hhd0l2ZFIyTlRKaTF4Tjl4b0wwTm5HbHd4Rk90Z3pVM21scnFwb2dRMnoyWFdkX0JPaGJ3VGFtVzhSbUxCX28?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbE1xZkppakNuLUdJSGZNbVliNUJJVFUyZ29kbFNKaXBIVjBTdE02bWJFZHYtVE1oV3NsOGxKZHVhVGEzdjJfLThRYmhLRE4zY0tGaHV6VE9zbDlheFF1dkVmNmpZMURXRHhLcmpja3VJVFhvVW5ocllJeDJTUWtMUHhtZGJlaTNQUXl4YzNCOWpTTzZWSk5XNzB1U1o5NUE?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T09:33:14+00:00",
+     "time": "2026-12-16T01:45:48+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUW9KV3gwNGpXUG9VNk5Bclg1WWtWb1VpcUdkRXJPZWN1M29UanhDUXZITjVOYUdCZGVCcWZIOUxad1ZSemFVMUVlNGRhWk1tTEttOVZaQ0FlN1Rrd0RMZ0hhd0l2ZFIyTlRKaTF4Tjl4b0wwTm5HbHd4Rk90Z3pVM21scnFwb2dRMnoyWFdkX0JPaGJ3VGFtVzhSbUxCX28?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbE1xZkppakNuLUdJSGZNbVliNUJJVFUyZ29kbFNKaXBIVjBTdE02bWJFZHYtVE1oV3NsOGxKZHVhVGEzdjJfLThRYmhLRE4zY0tGaHV6VE9zbDlheFF1dkVmNmpZMURXRHhLcmpja3VJVFhvVW5ocllJeDJTUWtMUHhtZGJlaTNQUXl4YzNCOWpTTzZWSk5XNzB1U1o5NUE?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
     },
     {
-     "title": "Zocks becomes available on Anthropic's Claude Marketplace",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE9iWFNxOWNRMmduWEYyUU9kaklvRFYxNFVTUjQzclptbFZZZnAyc1ZvOFgycWdxeFBfSjJWX05LWkdoVzU3ZUVvcGJsSURnMGk5MkRJajZWVGNMXzJlOWFLOUNFT3gxTXY2T1BmRnlNcXBfemtDVFVFdUNMa2ZNYzRjWC1SVmZiY3pnUnY4VWxySzE5cnZV?oc=5",
+     "title": "Ein Gehirn und ein Herz",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRmY0b2dJa1ZpZ0tUVHV1aUFWNm51bTRLOXpWZmpoTjd5Y2VjbnE3SFpZS1E3Zml6R2l6TEpMWDZaZmpoMWVianhacS0tdEVZZTRNalJoYTlLaGgtaDl3V2trQVJZNWN0RUctZ0QyZw?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T11:50:53+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Zocks becomes available on Anthropic's Claude Marketplace",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE9iWFNxOWNRMmduWEYyUU9kaklvRFYxNFVTUjQzclptbFZZZnAyc1ZvOFgycWdxeFBfSjJWX05LWkdoVzU3ZUVvcGJsSURnMGk5MkRJajZWVGNMXzJlOWFLOUNFT3gxTXY2T1BmRnlNcXBfemtDVFVFdUNMa2ZNYzRjWC1SVmZiY3pnUnY4VWxySzE5cnZV?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Latvijas Banka grants Payset e-money and MiCA crypto licences",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWlGaVF5YmFjVVVGeW51cDd6VWtOcTAzWlhOVmJLZmRmaHZvSndhcGRGOXdBcTZwRUdyVUoyVVlBUGtNN3lmVmppUlZZcTZYVXZGU0VBTkZ2Rk5KcHpUUU1IckhVaG5YNklnRFRJYTc2VzgxMFdDX0c2ekxrbkloMnd1Ym82VXJEZHoyclZaYWJwNkpGVXF3QXJoUjVxRmJ2YloxeWhvR2RKLWtZaVVVbw?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T11:45:52+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Latvijas Banka grants Payset e-money and MiCA crypto licences",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWlGaVF5YmFjVVVGeW51cDd6VWtOcTAzWlhOVmJLZmRmaHZvSndhcGRGOXdBcTZwRUdyVUoyVVlBUGtNN3lmVmppUlZZcTZYVXZGU0VBTkZ2Rk5KcHpUUU1IckhVaG5YNklnRFRJYTc2VzgxMFdDX0c2ekxrbkloMnd1Ym82VXJEZHoyclZaYWJwNkpGVXF3QXJoUjVxRmJ2YloxeWhvR2RKLWtZaVVVbw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Koho names leadership team for proposed Koho Bank",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWo3bnF0VFctMV9FV2NMbnZuaTBBdHVWQ2tkNlpURmhlbnBOZXVuME52b18wLW13NWxHcVNyZHVMaE5kd3k0WVZoTjhheWNncmwyVjF1d2VUcjNaVWtRVjRRSmIxVW5PWE1qam5lSmdHcEd6ZC1XNXQtRk01YnJPUE1tTkpTeENlaUFZbkdMVW9NQUpQdFlSQ0QwYmIxZUxB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-15T11:36:44+00:00",
+     "time": "2026-12-16T05:32:30+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
-       "title": "Koho names leadership team for proposed Koho Bank",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWo3bnF0VFctMV9FV2NMbnZuaTBBdHVWQ2tkNlpURmhlbnBOZXVuME52b18wLW13NWxHcVNyZHVMaE5kd3k0WVZoTjhheWNncmwyVjF1d2VUcjNaVWtRVjRRSmIxVW5PWE1qam5lSmdHcEd6ZC1XNXQtRk01YnJPUE1tTkpTeENlaUFZbkdMVW9NQUpQdFlSQ0QwYmIxZUxB?oc=5"
+       "title": "A brain and a heart",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRmY0b2dJa1ZpZ0tUVHV1aUFWNm51bTRLOXpWZmpoTjd5Y2VjbnE3SFpZS1E3Zml6R2l6TEpMWDZaZmpoMWVianhacS0tdEVZZTRNalJoYTlLaGgtaDl3V2trQVJZNWN0RUctZ0QyZw?oc=5"
       }
-     ]
+     ],
+     "title_orig": "A brain and a heart"
     },
     {
-     "title": "Quidax gets full SEC approval as Nigeria digital assets exchange",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0VqM0VXaHotX3pKZGJvMlBwYi12T3Z1dHFDYVg5YlhGcU9rdmNRdEJ4UW1qa2xLbUl3MmtKemlkclVTTEJUYVZfU3piZEt1amFRMXEtSjdaWF9SYW9IdElXbUFhRUtYQnBrajZ6TGV4ZnQycmNzcTlVeXI0OVpIR09TT3Q2TkJoTDlHSG5GbnFWOFZXT3ZZZDVoU0dmU0Iwck93bkZTVXdlZi1HYzQ4UzJJcG02bWJJMWc?oc=5",
+     "title": "Das Reward-Unternehmen Yonder sammelt Mittel für seine Expansion in Europa",
+     "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T11:36:10+00:00",
+     "time": "2026-12-16T00:01:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "Rewards challenger Yonder raises funds for European push",
+       "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed"
+      }
+     ],
+     "title_orig": "Rewards challenger Yonder raises funds for European push"
+    },
+    {
+     "title": "Die Kraken-Muttergesellschaft Payward wird wegen angeblicher Datenweitergabe an Belarus verklagt",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm4wNzNxb2hQbVpqek1NYzlJSWpLTW9zWm90TTRxQVhNRWZ3WDJ4M3F4TEoxZTJlSHdJSVJsZjZkVEJtRS1DXzZnZjlGZ3k3UUJ0TnFWaUVzVlVRenJHQmY3Z1k4RWdOc2dzUFluRi1VeTZ6MzhFM3J0U0JQRHE0UnlYY2l3NmJybHJuYmwtMUQyZm0wb25NQ1RGTERtSGxtMmNwbmNJWEJwbFh3d3R2YVJ1UWo?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-15T17:47:31+00:00",
      "sources": [
       {
        "name": "The Paypers",
-       "title": "Quidax gets full SEC approval as Nigeria digital assets exchange",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0VqM0VXaHotX3pKZGJvMlBwYi12T3Z1dHFDYVg5YlhGcU9rdmNRdEJ4UW1qa2xLbUl3MmtKemlkclVTTEJUYVZfU3piZEt1amFRMXEtSjdaWF9SYW9IdElXbUFhRUtYQnBrajZ6TGV4ZnQycmNzcTlVeXI0OVpIR09TT3Q2TkJoTDlHSG5GbnFWOFZXT3ZZZDVoU0dmU0Iwck93bkZTVXdlZi1HYzQ4UzJJcG02bWJJMWc?oc=5"
+       "title": "Kraken parent Payward sued over alleged data sharing with Belarus",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm4wNzNxb2hQbVpqek1NYzlJSWpLTW9zWm90TTRxQVhNRWZ3WDJ4M3F4TEoxZTJlSHdJSVJsZjZkVEJtRS1DXzZnZjlGZ3k3UUJ0TnFWaUVzVlVRenJHQmY3Z1k4RWdOc2dzUFluRi1VeTZ6MzhFM3J0U0JQRHE0UnlYY2l3NmJybHJuYmwtMUQyZm0wb25NQ1RGTERtSGxtMmNwbmNJWEJwbFh3d3R2YVJ1UWo?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Kraken parent Payward sued over alleged data sharing with Belarus"
     },
     {
-     "title": "PhonePe to buy Flipkart Finance for about USD 6.1 mln",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUswSm96RWRKMzl0WEVnRG1XZmlQUDlWaUR1R290SVZpSjJKREVvWnlXZ1pISXVDeUo1ZllncjR0NzVBVGNnbDI1UzRob1c3QXJOLXZWT3duSG1RNDZOZ09IQzFwYjh0UnN4bUFNdUh4QkFPNHRJLTJKRDVSNm5wMUNxUDNvU3JhOUlmeGNLc0VFS1U3c2p0dmQ3UlVUeWdSX1hiUUxmckg5d1diMTRuamJFNzdxWTJpR3FZeW1qX1o2LVk?oc=5",
+     "title": "Hongkong verabschiedet Steueränderungen für Fonds und Family Offices",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWRLTEtUbVIxeEg4OEhqT2twUm9GTl9Mdkk3RlZXQzZ3NkxOcGVzZWk5U1gtdkNleWtUbHZaTFJmeHhraEV5S09tT2tLcDVpWkg0TnVZVDF0cGZ5UVR5YXVZTDd4RDctSnc1RjV2a01fSGpyampMVWxFMzk3T0UyTEg5WHRQdVJhb2kyd3p0anV5X0xNOHVmVHVQOUxucTA?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T11:31:03+00:00",
+     "time": "2026-12-15T17:47:31+00:00",
      "sources": [
       {
        "name": "The Paypers",
-       "title": "PhonePe to buy Flipkart Finance for about USD 6.1 mln",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUswSm96RWRKMzl0WEVnRG1XZmlQUDlWaUR1R290SVZpSjJKREVvWnlXZ1pISXVDeUo1ZllncjR0NzVBVGNnbDI1UzRob1c3QXJOLXZWT3duSG1RNDZOZ09IQzFwYjh0UnN4bUFNdUh4QkFPNHRJLTJKRDVSNm5wMUNxUDNvU3JhOUlmeGNLc0VFS1U3c2p0dmQ3UlVUeWdSX1hiUUxmckg5d1diMTRuamJFNzdxWTJpR3FZeW1qX1o2LVk?oc=5"
+       "title": "Hong Kong passes tax changes for funds and family offices",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWRLTEtUbVIxeEg4OEhqT2twUm9GTl9Mdkk3RlZXQzZ3NkxOcGVzZWk5U1gtdkNleWtUbHZaTFJmeHhraEV5S09tT2tLcDVpWkg0TnVZVDF0cGZ5UVR5YXVZTDd4RDctSnc1RjV2a01fSGpyampMVWxFMzk3T0UyTEg5WHRQdVJhb2kyd3p0anV5X0xNOHVmVHVQOUxucTA?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Hong Kong passes tax changes for funds and family offices"
     },
     {
-     "title": "Orange Money and Arab Bank launch digital microloans in Jordan",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGM1NFNnWnlYZkpVN3FSS2tRSXJRMXJOSFF1VmF4WVdtTnVtU21iWFZPUkZhTXlxZy0zS1JUc3E2TUR5ZHpBZ1F3UTUxdG5VclZJSkdYbUZXS04yZll4SGlOUy1rcm53cWJkVm5iVFUtMlByY21rRGU4QnBkTWpZZlhCdHMyQmZ3enlSOEZRRFpFRjFZeGRDc0M3LTJUbzVUa1E?oc=5",
+     "title": "Bericht von Group-IB zeigt, dass KI-Agenten in Finanzunternehmen eindringen",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFhIT2hGYU12NUVmZGExZVZEUGZONnptZFRZcnlzeDdObkRXY1BJa0c4akhRQWNMa1JLMVE4SXBtc19EdGFReDNXLUZad1V1N0o4WWstdDBpUTMyblF2UjFJY2lid3A4aHNkVy1LUHgyZkJoNlR1bTZBZ0U4LWJ5cFg0aW9kUC1aRi1VYmwzSm8yWUMzWmsxLXg3enROdDRIV0s2X1lOTm5wRk9hSVZEY3ZB?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T11:30:49+00:00",
+     "time": "2026-12-15T17:47:31+00:00",
      "sources": [
       {
        "name": "The Paypers",
-       "title": "Orange Money and Arab Bank launch digital microloans in Jordan",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGM1NFNnWnlYZkpVN3FSS2tRSXJRMXJOSFF1VmF4WVdtTnVtU21iWFZPUkZhTXlxZy0zS1JUc3E2TUR5ZHpBZ1F3UTUxdG5VclZJSkdYbUZXS04yZll4SGlOUy1rcm53cWJkVm5iVFUtMlByY21rRGU4QnBkTWpZZlhCdHMyQmZ3enlSOEZRRFpFRjFZeGRDc0M3LTJUbzVUa1E?oc=5"
+       "title": "Group-IB report finds AI agents breaching financial firms",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFhIT2hGYU12NUVmZGExZVZEUGZONnptZFRZcnlzeDdObkRXY1BJa0c4akhRQWNMa1JLMVE4SXBtc19EdGFReDNXLUZad1V1N0o4WWstdDBpUTMyblF2UjFJY2lid3A4aHNkVy1LUHgyZkJoNlR1bTZBZ0U4LWJ5cFg0aW9kUC1aRi1VYmwzSm8yWUMzWmsxLXg3enROdDRIV0s2X1lOTm5wRk9hSVZEY3ZB?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Group-IB report finds AI agents breaching financial firms"
     },
     {
-     "title": "Karta raises USD 50 mln for US credit cards for non-residents",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnJyVEgxNEYwX0xKRVV6bDQtMXJnbmdjNm5KbmRYTzRtSGdLUXlEbEYxeHhVVVJpOEp3UkIyc3pETkl0N0dYZEs0Rnd0UTNjOUVTZDhKVVhTT043bDZLVG0xOGxKamFGN2RxeDVLQVg3NnVEMVBBb0Fna2ZaTjU5Vk9pclBMWjRrM2N6SXVySldrWGFPdGdmX21iTDlkM1BnTHo5cTJOR3Q?oc=5",
+     "title": "Capitec und Mama Money erweitern das Angebot für Geldüberweisungen auf 26 Länder",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXRKQlJhYmlmOEoyVHc0dXBRb0hwQzExeFBfYnM5U3VtRmdKdmhBRHlmbmFlZTNBZXY0YjFRSlRZZlFQUTZzUzRoSEgtYlB3eHd2d0xOcF92N1NkWWRfUHRmRHNKT05oYnVDemhpVnFBYmJ2RDhpTmVySzg3T0s4TWtES1JCTnFVMTFqMzFTUjFfVnNMTzN6TkFkemRiWFVob2pid1pB?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T11:25:56+00:00",
+     "time": "2026-12-15T17:47:31+00:00",
      "sources": [
       {
        "name": "The Paypers",
-       "title": "Karta raises USD 50 mln for US credit cards for non-residents",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnJyVEgxNEYwX0xKRVV6bDQtMXJnbmdjNm5KbmRYTzRtSGdLUXlEbEYxeHhVVVJpOEp3UkIyc3pETkl0N0dYZEs0Rnd0UTNjOUVTZDhKVVhTT043bDZLVG0xOGxKamFGN2RxeDVLQVg3NnVEMVBBb0Fna2ZaTjU5Vk9pclBMWjRrM2N6SXVySldrWGFPdGdmX21iTDlkM1BnTHo5cTJOR3Q?oc=5"
+       "title": "Capitec and Mama Money extend remittances to 26 countries",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXRKQlJhYmlmOEoyVHc0dXBRb0hwQzExeFBfYnM5U3VtRmdKdmhBRHlmbmFlZTNBZXY0YjFRSlRZZlFQUTZzUzRoSEgtYlB3eHd2d0xOcF92N1NkWWRfUHRmRHNKT05oYnVDemhpVnFBYmJ2RDhpTmVySzg3T0s4TWtES1JCTnFVMTFqMzFTUjFfVnNMTzN6TkFkemRiWFVob2pid1pB?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Capitec and Mama Money extend remittances to 26 countries"
+    },
+    {
+     "title": "Rakbank gibt in den VAE eine Co-Badged-Kreditkarte von Jaywan-Mastercard heraus",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRG5ZQnVfV2s3RFpKNDFvcGhXMkdfem5Dd2syWW9CQXFUWEFFZUp6TjZMcUZTWENGN3V2WjBLM1dIeDZaQ2JHckhfd0hLVUZzTE5jTW1EbzBaM01KN0JxLTNhZmpLX0p2dHhGZUtsRU1ZLVFYVUVCX0poeWJ4dHNMdFVTZndTNFJHQkJ0UFRRcHlJZURVQS1URTQxMnM3dkVPU2c?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-15T17:22:26+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Rakbank to issue Jaywan-Mastercard co-badged credit card in UAE",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRG5ZQnVfV2s3RFpKNDFvcGhXMkdfem5Dd2syWW9CQXFUWEFFZUp6TjZMcUZTWENGN3V2WjBLM1dIeDZaQ2JHckhfd0hLVUZzTE5jTW1EbzBaM01KN0JxLTNhZmpLX0p2dHhGZUtsRU1ZLVFYVUVCX0poeWJ4dHNMdFVTZndTNFJHQkJ0UFRRcHlJZURVQS1URTQxMnM3dkVPU2c?oc=5"
+      }
+     ],
+     "title_orig": "Rakbank to issue Jaywan-Mastercard co-badged credit card in UAE"
     }
    ],
    "7d": [
     {
-     "title": "NALA acquires FCA-authorised UK payment firm Mon Remit",
+     "title": "Das Europäische Parlament billigt neue Zahlungsregeln zum Schutz vor Betrug",
+     "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-15T19:56:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "European Parliament approves new payment rules to protect against fraud",
+       "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "The Paypers",
+       "title": "EU Parliament approves PSR and PSD3 fraud rules",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEdOeTVJWjVycHRZTGRja0NwNXFsQTJyQjVpOUtFNXpXU1BYRVRmRjZCZXAzOFVMZU5DSjB2MWhQY0VwX1l3eTRhOG90bUd2ejB4cnBYR21jSnNxTzh4Nk9pS25idFZfMmtDcUl3cGNQMFhhaVRZMzVLbDVqUUpuellrd0Q3bjc3V3lzM25xSS13YzN1OVBURXZQTlpNallUNE1mRkJVRQ?oc=5"
+      }
+     ],
+     "title_orig": "European Parliament approves new payment rules to protect against fraud"
+    },
+    {
+     "title": "NALA erwirbt das von der FCA zugelassene britische Zahlungsunternehmen Mon Remit",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhUUEZzM2VHa1U4UlJUcTA1bk81NlhNN3ZDOWplTDBiZlZ1aEU4b3B3WjlzdFBaZUI1X1VkYVltSGJqLUQzWTk5cE5ZVS1GRnBoWjFWM2FUcmw1WmhzQ3hkZ0Q1MlJRQXNMOE91VzhmMkNHbVRFWmVQSTJqQmZvb3ZiLUhrWHhRNmVDbGh3anN6WUlGYzQ4cHltYWZwT1RkMUkwTjdZNjY5bVZWWmwwMjdOVVdLTUJXYnQ1ZHBUNA?oc=5",
      "image": "",
      "n_sources": 2,
@@ -1511,7 +1574,8 @@
        "title": "Nala buys UK remittance firm Mon Remit in first M&A deal",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0td043c2xNMEhwSDVZRl94b3lHamR1RGhaRDdxc0QtUUhLalBweXZqQUJlcXlDNmMtQmpfUnZ1ekUyb2c0amhMYmtpWVhlaUJGZVVpR0dPUFpvWUFUWGpjMDRoLTVPd3hVRUxvUEowNGIyVkRmZm1rMUpGdEVpUQ?oc=5"
       }
-     ]
+     ],
+     "title_orig": "NALA acquires FCA-authorised UK payment firm Mon Remit"
     },
     {
      "title": "Mesh übernimmt Aurex, um Stablecoins und Pix in Brasilien zu verbinden",
@@ -1594,46 +1658,6 @@
      "title_orig": "Brazil central bank authorises Ant-linked direct credit company"
     },
     {
-     "title": "Fire führt SEPA-Sofortzahlungen ein",
-     "link": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-10T12:03:12+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Fire launches Sepa instant payments",
-       "link": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "The Paypers",
-       "title": "Fire launches SEPA Instant payments for all customers",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlZQWkl6RGY3OFFLN0RjeUx5c0ZlSDdoaHctX1JPMG9pcExoS3oydWNxT1U1QmR2UjhYQjE4dnMxVzF3VWZCRFRVQzgySjVfOXppdWtsYWlTWC03dEtIeXNYcFhhdnRCSW0xWmItRFBiRjFYTXJVRWppMnJtYmVRTHg4VWRYcEd4bFQ1TURWTEJjdGVF?oc=5"
-      }
-     ],
-     "title_orig": "Fire launches Sepa instant payments"
-    },
-    {
-     "title": "Die Zentralbank von Katar erlässt eine Verordnung zum Open Banking",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0FQNjZlbmpwVGlzemlqdjJ2UWVnTk5WWXVFVjI0V1hiWm1oOExKQm16VVh0eF9od29BdEt5Qmw2am1qMG1LWmJjTF9zOHJpekcxbHNUOW5MYjlJRzA2RXpVSi1IX3pmVDlqTDJ1a3NrOWVOdTBGS095SnFpLVQxamRPTTNlaXpJTUR2RU1PNmlFcmc?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-10T11:51:00+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Qatar Central Bank issues Open Banking Regulation",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0FQNjZlbmpwVGlzemlqdjJ2UWVnTk5WWXVFVjI0V1hiWm1oOExKQm16VVh0eF9od29BdEt5Qmw2am1qMG1LWmJjTF9zOHJpekcxbHNUOW5MYjlJRzA2RXpVSi1IX3pmVDlqTDJ1a3NrOWVOdTBGS095SnFpLVQxamRPTTNlaXpJTUR2RU1PNmlFcmc?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "Qatar Central Bank rolls out open banking framework",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEtxUHFCTUlYdUI2ZFcyY3JhdDQwRXZfWkZjZUFWSGJOOXVQTWJSUkF3TmJpZkFMWFRGR05BbHZhbnhnTFJFMDRGalJQb2FtN2dHcDlmUS1UeUdhTWduTHk0c3d4N3hDeG4tM0xLalFMblUxbjN4RDgtQTgzdGItbndmc1c1S3BIc1BsaVNNNVQzdFB5cHpzSXlzaw?oc=5"
-      }
-     ],
-     "title_orig": "Qatar Central Bank issues Open Banking Regulation"
-    },
-    {
      "title": "Clearstream und Euroclear bereiten europäisches Netzwerk für digitale Assets vor",
      "link": "https://www.finextra.com/pressarticle/111918/clearstream-and-euroclear-prep-european-network-for-digital-assets?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
@@ -1674,7 +1698,7 @@
      "title_orig": "FCA and Bank of England unveil UK tokenisation roadmap"
     },
     {
-     "title": "Arva AI recent news",
+     "title": "Aktuelle Nachrichten zu Arva AI",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80Q21WNFlsVWZ4dWpnaWFZQ0pLbU5VZ1FVNVh2SVZDbkVfUGMtOV9UN2FTaUxwYjdSZEs2WEZjajczQzVtdHk1eFh4Yl85UFM3R2RWYjRmMHFVQQ?oc=5",
      "image": "",
      "n_sources": 1,
@@ -1685,7 +1709,23 @@
        "title": "Arva AI recent news",
        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80Q21WNFlsVWZ4dWpnaWFZQ0pLbU5VZ1FVNVh2SVZDbkVfUGMtOV9UN2FTaUxwYjdSZEs2WEZjajczQzVtdHk1eFh4Yl85UFM3R2RWYjRmMHFVQQ?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Arva AI recent news"
+    },
+    {
+     "title": "Ein Gehirn und ein Herz",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRmY0b2dJa1ZpZ0tUVHV1aUFWNm51bTRLOXpWZmpoTjd5Y2VjbnE3SFpZS1E3Zml6R2l6TEpMWDZaZmpoMWVianhacS0tdEVZZTRNalJoYTlLaGgtaDl3V2trQVJZNWN0RUctZ0QyZw?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-16T05:32:30+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "A brain and a heart",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRmY0b2dJa1ZpZ0tUVHV1aUFWNm51bTRLOXpWZmpoTjd5Y2VjbnE3SFpZS1E3Zml6R2l6TEpMWDZaZmpoMWVianhacS0tdEVZZTRNalJoYTlLaGgtaDl3V2trQVJZNWN0RUctZ0QyZw?oc=5"
+      }
+     ],
+     "title_orig": "A brain and a heart"
     }
    ],
    "30d": [
@@ -1740,7 +1780,7 @@
      "title_orig": "CBI, Bancomat and Nexi to build Italian digital euro infrastructure"
     },
     {
-     "title": "Karta raises USD 50 mln for US credit cards for non-residents",
+     "title": "Karta sammelt 50 Mio. USD für US-Kreditkarten für Nichtansässige",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnJyVEgxNEYwX0xKRVV6bDQtMXJnbmdjNm5KbmRYTzRtSGdLUXlEbEYxeHhVVVJpOEp3UkIyc3pETkl0N0dYZEs0Rnd0UTNjOUVTZDhKVVhTT043bDZLVG0xOGxKamFGN2RxeDVLQVg3NnVEMVBBb0Fna2ZaTjU5Vk9pclBMWjRrM2N6SXVySldrWGFPdGdmX21iTDlkM1BnTHo5cTJOR3Q?oc=5",
      "image": "",
      "n_sources": 2,
@@ -1756,7 +1796,8 @@
        "title": "Payhawk raises $280m in Series C funding round at $2bn valuation",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlAwX3B2WWMtZ3JCaF9iOWlmbjR0TzBQbWlCTmozR0VQYWtFdS16eDhFWmRhYXBxREYxUzZ5NkcyV0kwa3hLUHhmSTVtWkI5QkNsR3FGZ2toQWxDbm1pZWtwQVFIZTRyX2UzS250THVmQ2NVNzNVZE95M3lTMFZDbFIxMUV0cG9ScTlPb2xfMW5OakxYaWlIUnVhZExYbE0?oc=5"
       }
-     ]
+     ],
+     "title_orig": "Karta raises USD 50 mln for US credit cards for non-residents"
     },
     {
      "title": "Mesh übernimmt Aurex, um Stablecoins und Pix in Brasilien zu verbinden",
@@ -1779,7 +1820,47 @@
      "title_orig": "Mesh acquires Aurex to connect stablecoins and Pix in Brazil"
     },
     {
-     "title": "NALA acquires FCA-authorised UK payment firm Mon Remit",
+     "title": "Das Europäische Parlament billigt neue Zahlungsregeln zum Schutz vor Betrug",
+     "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-15T19:56:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "European Parliament approves new payment rules to protect against fraud",
+       "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "The Paypers",
+       "title": "EU Parliament approves PSR and PSD3 fraud rules",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEdOeTVJWjVycHRZTGRja0NwNXFsQTJyQjVpOUtFNXpXU1BYRVRmRjZCZXAzOFVMZU5DSjB2MWhQY0VwX1l3eTRhOG90bUd2ejB4cnBYR21jSnNxTzh4Nk9pS25idFZfMmtDcUl3cGNQMFhhaVRZMzVLbDVqUUpuellrd0Q3bjc3V3lzM25xSS13YzN1OVBURXZQTlpNallUNE1mRkJVRQ?oc=5"
+      }
+     ],
+     "title_orig": "European Parliament approves new payment rules to protect against fraud"
+    },
+    {
+     "title": "Die Kraken-Muttergesellschaft Payward wird wegen angeblicher Datenweitergabe an Belarus verklagt",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm4wNzNxb2hQbVpqek1NYzlJSWpLTW9zWm90TTRxQVhNRWZ3WDJ4M3F4TEoxZTJlSHdJSVJsZjZkVEJtRS1DXzZnZjlGZ3k3UUJ0TnFWaUVzVlVRenJHQmY3Z1k4RWdOc2dzUFluRi1VeTZ6MzhFM3J0U0JQRHE0UnlYY2l3NmJybHJuYmwtMUQyZm0wb25NQ1RGTERtSGxtMmNwbmNJWEJwbFh3d3R2YVJ1UWo?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-15T17:47:31+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Kraken parent Payward sued over alleged data sharing with Belarus",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm4wNzNxb2hQbVpqek1NYzlJSWpLTW9zWm90TTRxQVhNRWZ3WDJ4M3F4TEoxZTJlSHdJSVJsZjZkVEJtRS1DXzZnZjlGZ3k3UUJ0TnFWaUVzVlVRenJHQmY3Z1k4RWdOc2dzUFluRi1VeTZ6MzhFM3J0U0JQRHE0UnlYY2l3NmJybHJuYmwtMUQyZm0wb25NQ1RGTERtSGxtMmNwbmNJWEJwbFh3d3R2YVJ1UWo?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "Kraken parent Payward to acquire Tribe Capital",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUnRVZ0VBS292b2hqY3M5eWlxbHNjUVJCZjJVZ1JpZUVQcjkyeU1HdkctQWdYaG0yWUMwX0xRVzlEWkxaOVl6TU1YeVhvbWVhLUZUTGVaU1RoQlVhejdYN1haNGVYVkFjZTBHRWNrc1FHdHhIRUE?oc=5"
+      }
+     ],
+     "title_orig": "Kraken parent Payward sued over alleged data sharing with Belarus"
+    },
+    {
+     "title": "NALA erwirbt das von der FCA zugelassene britische Zahlungsunternehmen Mon Remit",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhUUEZzM2VHa1U4UlJUcTA1bk81NlhNN3ZDOWplTDBiZlZ1aEU4b3B3WjlzdFBaZUI1X1VkYVltSGJqLUQzWTk5cE5ZVS1GRnBoWjFWM2FUcmw1WmhzQ3hkZ0Q1MlJRQXNMOE91VzhmMkNHbVRFWmVQSTJqQmZvb3ZiLUhrWHhRNmVDbGh3anN6WUlGYzQ4cHltYWZwT1RkMUkwTjdZNjY5bVZWWmwwMjdOVVdLTUJXYnQ1ZHBUNA?oc=5",
      "image": "",
      "n_sources": 2,
@@ -1795,7 +1876,8 @@
        "title": "Nala buys UK remittance firm Mon Remit in first M&A deal",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0td043c2xNMEhwSDVZRl94b3lHamR1RGhaRDdxc0QtUUhLalBweXZqQUJlcXlDNmMtQmpfUnZ1ekUyb2c0amhMYmtpWVhlaUJGZVVpR0dPUFpvWUFUWGpjMDRoLTVPd3hVRUxvUEowNGIyVkRmZm1rMUpGdEVpUQ?oc=5"
       }
-     ]
+     ],
+     "title_orig": "NALA acquires FCA-authorised UK payment firm Mon Remit"
     },
     {
      "title": "Belize Bank wählt Aqua Global und StoneX für Zahlungen",
@@ -1856,190 +1938,160 @@
       }
      ],
      "title_orig": "Highnote applies for US national bank charter"
-    },
-    {
-     "title": "ACI Worldwide bringt Agentic Commerce Suite für Händler auf den Markt",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFV0TEZlTGZLZEtib2ktTXUyYl96dGhEbFNadERodHNpNUxBZ0ZTYmtQNmZuTFh6R0VoTmtVSERuRmFHSjFLdldxOGxzNE53Yml5REZkUHlONUxKcWl3dnpHOUF1STFDV1U4QXI4aXVzTjhqRHFaMnE2OUZhbURnSmVCQ0w2NFZ6RGV0OGpPQk1iMW9KUUdaSHE1a3Q?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-09T15:15:39+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "ACI Worldwide launches agentic commerce suite for merchants",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFV0TEZlTGZLZEtib2ktTXUyYl96dGhEbFNadERodHNpNUxBZ0ZTYmtQNmZuTFh6R0VoTmtVSERuRmFHSjFLdldxOGxzNE53Yml5REZkUHlONUxKcWl3dnpHOUF1STFDV1U4QXI4aXVzTjhqRHFaMnE2OUZhbURnSmVCQ0w2NFZ6RGV0OGpPQk1iMW9KUUdaSHE1a3Q?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "OpenAI launches ChatGPT Wallet for agentic commerce",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmxHZTMydHlfcjBoaGJtS2NCT3BTN1ctYlpYMnNja1ZOUDJLMEZ2cW5Uc29BX1hYWDdmWENCMFpqMTVZOTZUNDFiT2Z1Zi0xRHg4dTNuTThpZlhaamlGcWdqOVM2WXl2S0hZaF9uUFV5cW9ENHEyRUFLNzZ3X0VJbjhn?oc=5"
-      }
-     ],
-     "title_orig": "ACI Worldwide launches agentic commerce suite for merchants"
-    },
-    {
-     "title": "Atome sichert sich eine Kreditfazilität in Höhe von 170 Mio. USD für das Wachstum in Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT29EVjlCUVFQWkhJYkdsdHpFUklQcmsydld0LWU0Q3lEbmVWNVZsVmJZQ0lpa3RmMHB1MFlSTFlHMzdBMGxIeHd6c1dxUmc3RjB4WDgxZS1WOE8wV2VjdzlIV2JndjFxclZQRmx4aGMwNHBrT0tqbXhtbUVJRFVWVnlLOTktWl9pVzFLMi0yc0tBTElreW1aV25mMUVYUQ?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-10T16:10:42+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Atome secures USD 170 mln credit facility for Malaysia growth",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT29EVjlCUVFQWkhJYkdsdHpFUklQcmsydld0LWU0Q3lEbmVWNVZsVmJZQ0lpa3RmMHB1MFlSTFlHMzdBMGxIeHd6c1dxUmc3RjB4WDgxZS1WOE8wV2VjdzlIV2JndjFxclZQRmx4aGMwNHBrT0tqbXhtbUVJRFVWVnlLOTktWl9pVzFLMi0yc0tBTElreW1aV25mMUVYUQ?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "FX risk management fintech Bound lands $50m Viola Credit debt facility",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3dWNndaeDNSaElxVEpYTVRKYld6c0tTWG9iN0k3SmpMd2NuMDdjMjdaRTRCV1pkX3BaOFU3WWcxWTdkNDI4N2lFcDAwcUpPeUV5a24wSkVoSGlCcWVwNHZCNDAyXzFkVnMtTEZDTENWbHRBUTlQRGdmYlZEcTFFTlBGZ1ItMC1uVGZUNC1QQmo0ZGQzVzZjOGNmRU5lTUJaXzJqc09Sb2k3RWpwN0NF?oc=5"
-      }
-     ],
-     "title_orig": "Atome secures USD 170 mln credit facility for Malaysia growth"
     }
    ]
   },
   "world": {
    "24h": [
     {
-     "title": "Visa’s Tap to Phone Tops 1 Billion Payments as Checkout Goes Mobile",
-     "link": "https://www.pymnts.com/mobile/2026/visa-tap-to-phone-tops-1-billion-payments-checkout-goes-mobile/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB1-Visa-tap-to-pay-1.png?w=457&quality=82",
+     "title": "Klarna zahlt 16 Millionen US-Dollar, um Ansprüche der FTC im Zusammenhang mit dem Käuferschutz beizulegen",
+     "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/01/Klarna-peer-to-peer1.jpg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T12:00:18+00:00",
+     "time": "2026-12-16T02:31:44+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Visa’s Tap to Phone Tops 1 Billion Payments as Checkout Goes Mobile",
-       "link": "https://www.pymnts.com/mobile/2026/visa-tap-to-phone-tops-1-billion-payments-checkout-goes-mobile/"
+       "title": "Klarna Pays $16 Million to Settle FTC Buyer Protection Claims",
+       "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/"
       }
-     ]
+     ],
+     "title_orig": "Klarna Pays $16 Million to Settle FTC Buyer Protection Claims"
     },
     {
-     "title": "AI Pays Off More When Companies Let It Do the Work",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB2-the-prompt-economy-AI-work-1.jpeg?w=457",
+     "title": "Bankenaufsichtsbehörden erklären dem Senat, dass Einlagen trotz KI- und Quantenbedrohungen sicher sind",
+     "link": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Banks-cyberattacks-AI-quantum-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:02:18+00:00",
+     "time": "2026-12-16T01:30:23+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "AI Pays Off More When Companies Let It Do the Work",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/"
+       "title": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
+       "link": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/"
       }
-     ]
+     ],
+     "title_orig": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats"
     },
     {
-     "title": "Spreedly CEO Says Payment Data Can Cut Costly Retry Attempts",
-     "link": "https://www.pymnts.com/news/payments-innovation/2026/spreedly-ceo-says-payment-data-can-cut-costly-retry-attempts/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB3-Spreedly-transaction-declined-with-overlay.png?w=457&quality=82",
+     "title": "Microsoft verdoppelt die Zahl der Copilot-Nutzer im Geschäftsbereich, während sich der KI-Wettbewerb unter den Unternehmen verschärft",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2024/11/Microsoft-AI-Copilot-1.jpg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:01:35+00:00",
+     "time": "2026-12-16T00:37:53+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Spreedly CEO Says Payment Data Can Cut Costly Retry Attempts",
-       "link": "https://www.pymnts.com/news/payments-innovation/2026/spreedly-ceo-says-payment-data-can-cut-costly-retry-attempts/"
+       "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
       }
-     ]
+     ],
+     "title_orig": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up"
     },
     {
-     "title": "Why Restaurants Want Marketing and AI Built Into Their Payments",
-     "link": "https://www.pymnts.com/partnerships/2026/why-restaurants-want-marketing-and-ai-built-into-their-payments/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/restaurants-software-payments-partnerships.jpeg?w=457",
+     "title": "Der Vergleich im Fall Synapse deckt eine Schwachstelle im FinTech-Finanzwesen auf",
+     "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Synapse-Evolve-Bank-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:00:37+00:00",
+     "time": "2026-12-16T00:09:12+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Why Restaurants Want Marketing and AI Built Into Their Payments",
-       "link": "https://www.pymnts.com/partnerships/2026/why-restaurants-want-marketing-and-ai-built-into-their-payments/"
+       "title": "Synapse Settlement Exposes a Blind Spot in FinTech Finance",
+       "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/"
       }
-     ]
+     ],
+     "title_orig": "Synapse Settlement Exposes a Blind Spot in FinTech Finance"
     },
     {
-     "title": "21% of Middle Market Firms Want More Advice From Their Banks",
-     "link": "https://www.pymnts.com/loans/working-capital/2026/21percent-of-middle-market-firms-want-more-advice-from-their-banks/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/data-brief-banks-12-15-26.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-15T09:00:26+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "21% of Middle Market Firms Want More Advice From Their Banks",
-       "link": "https://www.pymnts.com/loans/working-capital/2026/21percent-of-middle-market-firms-want-more-advice-from-their-banks/"
-      }
-     ]
-    },
-    {
-     "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
-     "link": "https://www.pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB4-Whats-Next-Tungsten-Automation-Andrew-Ng-1-1.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-15T09:00:22+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
-       "link": "https://www.pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/"
-      }
-     ]
-    },
-    {
-     "title": "Umnia Bank partners Atos and Backbase for digital transformation",
-     "link": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "title": "Das Reward-Unternehmen Yonder sammelt Mittel für seine Expansion in Europa",
+     "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T09:00:00+00:00",
+     "time": "2026-12-16T00:01:00+00:00",
      "sources": [
       {
        "name": "Finextra",
-       "title": "Umnia Bank partners Atos and Backbase for digital transformation",
-       "link": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "title": "Rewards challenger Yonder raises funds for European push",
+       "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed"
       }
-     ]
+     ],
+     "title_orig": "Rewards challenger Yonder raises funds for European push"
     },
     {
-     "title": "Ready to Partner: How Credit Unions Can Capitalize on Growing FinTech Interest",
-     "link": "https://www.pymnts.com/report/tracker/ready-to-partner-how-credit-unions-can-capitalize-on-growing-fintech-interest/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/2026-Pub-Graphic-Velera-Hero-Mockup-Slanted.jpeg?w=457",
+     "title": "Doppel sammelt 150 Millionen US-Dollar, um sich gegen Social-Engineering-Betrug zu schützen",
+     "link": "https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/scams-fraud-prevention.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:00:00+00:00",
+     "time": "2026-12-15T23:47:10+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Ready to Partner: How Credit Unions Can Capitalize on Growing FinTech Interest",
-       "link": "https://www.pymnts.com/report/tracker/ready-to-partner-how-credit-unions-can-capitalize-on-growing-fintech-interest/"
+       "title": "Doppel Raises $150 Million to Defend Against Social Engineering Scams",
+       "link": "https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/"
       }
-     ]
+     ],
+     "title_orig": "Doppel Raises $150 Million to Defend Against Social Engineering Scams"
     },
     {
-     "title": "Senate Bill Would Give Washington Power to Pause Frontier AI Models",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-Congress-Senate-bill-1.jpeg?w=457",
+     "title": "ESMA fordert EU-Verbraucher auf, Gelder von nicht lizenzierten Krypto-Plattformen abzuziehen",
+     "link": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-European-Union.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T01:48:31+00:00",
+     "time": "2026-12-15T23:00:05+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Senate Bill Would Give Washington Power to Pause Frontier AI Models",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/"
+       "title": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms",
+       "link": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/"
       }
-     ]
+     ],
+     "title_orig": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms"
     },
     {
-     "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
-     "link": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/B2B-AI-costs.jpeg?w=457",
+     "title": "Autonome Mobilität findet ihren Platz in der Smokestack-Wirtschaft",
+     "link": "https://www.pymnts.com/transportation/2026/why-autonomous-mobility-is-finding-its-footing-in-the-smokestack-economy/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/self-driving-automation-transport.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T00:58:27+00:00",
+     "time": "2026-12-15T22:01:35+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
-       "link": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/"
+       "title": "Autonomous Mobility Finds Its Footing in the Smokestack Economy",
+       "link": "https://www.pymnts.com/transportation/2026/why-autonomous-mobility-is-finding-its-footing-in-the-smokestack-economy/"
       }
-     ]
+     ],
+     "title_orig": "Autonomous Mobility Finds Its Footing in the Smokestack Economy"
+    },
+    {
+     "title": "Die KI von Waystar zielt auf Rückforderungen von Versicherern in Höhe von 40 Milliarden US-Dollar ab",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/waystar-ai-targets-40-billion-dollars-insurer-takebacks/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-healthcare-insurance-payments.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-15T21:47:44+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Waystar’s AI Targets $40 Billion in Insurer Takebacks",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/waystar-ai-targets-40-billion-dollars-insurer-takebacks/"
+      }
+     ],
+     "title_orig": "Waystar’s AI Targets $40 Billion in Insurer Takebacks"
+    },
+    {
+     "title": "Chime rekrutiert Intuit-CFO vor der geplanten Übernahme der Stride Bank",
+     "link": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Chime-Intuit-CFO.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-15T21:38:53+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Chime Recruits Intuit CFO Ahead of Planned Stride Bank Acquisition",
+       "link": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/"
+      }
+     ],
+     "title_orig": "Chime Recruits Intuit CFO Ahead of Planned Stride Bank Acquisition"
     }
    ],
    "7d": [
@@ -2089,116 +2141,124 @@
      "title_orig": "PayPal brings BNPL options to Apple Pay"
     },
     {
-     "title": "Visa’s Tap to Phone Tops 1 Billion Payments as Checkout Goes Mobile",
-     "link": "https://www.pymnts.com/mobile/2026/visa-tap-to-phone-tops-1-billion-payments-checkout-goes-mobile/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB1-Visa-tap-to-pay-1.png?w=457&quality=82",
+     "title": "Exa sammelt 500 Millionen US-Dollar für eine auf Agenten ausgerichtete Suchmaschine",
+     "link": "https://www.pymnts.com/news/investment-tracker/2026/exa-raises-500-million-for-agent-focused-search-engine/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/AI-agents-internet-agentic-commerce.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T12:00:18+00:00",
+     "time": "2026-12-15T21:11:39+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Visa’s Tap to Phone Tops 1 Billion Payments as Checkout Goes Mobile",
-       "link": "https://www.pymnts.com/mobile/2026/visa-tap-to-phone-tops-1-billion-payments-checkout-goes-mobile/"
+       "title": "Exa Raises $500 Million for Agent-Focused Search Engine",
+       "link": "https://www.pymnts.com/news/investment-tracker/2026/exa-raises-500-million-for-agent-focused-search-engine/"
       }
-     ]
+     ],
+     "title_orig": "Exa Raises $500 Million for Agent-Focused Search Engine"
     },
     {
-     "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
-     "link": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/B2B-AI-costs.jpeg?w=457",
+     "title": "Klarna zahlt 16 Millionen US-Dollar, um Ansprüche der FTC im Zusammenhang mit dem Käuferschutz beizulegen",
+     "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/01/Klarna-peer-to-peer1.jpg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T00:58:27+00:00",
+     "time": "2026-12-16T02:31:44+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
-       "link": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/"
+       "title": "Klarna Pays $16 Million to Settle FTC Buyer Protection Claims",
+       "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/"
       }
-     ]
+     ],
+     "title_orig": "Klarna Pays $16 Million to Settle FTC Buyer Protection Claims"
     },
     {
-     "title": "AI Pays Off More When Companies Let It Do the Work",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB2-the-prompt-economy-AI-work-1.jpeg?w=457",
+     "title": "Bankenaufsichtsbehörden erklären dem Senat, dass Einlagen trotz KI- und Quantenbedrohungen sicher sind",
+     "link": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Banks-cyberattacks-AI-quantum-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:02:18+00:00",
+     "time": "2026-12-16T01:30:23+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "AI Pays Off More When Companies Let It Do the Work",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-pays-off-more-when-companies-let-it-do-the-work/"
+       "title": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
+       "link": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/"
       }
-     ]
+     ],
+     "title_orig": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats"
     },
     {
-     "title": "Spreedly CEO Says Payment Data Can Cut Costly Retry Attempts",
-     "link": "https://www.pymnts.com/news/payments-innovation/2026/spreedly-ceo-says-payment-data-can-cut-costly-retry-attempts/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB3-Spreedly-transaction-declined-with-overlay.png?w=457&quality=82",
+     "title": "Microsoft verdoppelt die Zahl der Copilot-Nutzer im Geschäftsbereich, während sich der KI-Wettbewerb unter den Unternehmen verschärft",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2024/11/Microsoft-AI-Copilot-1.jpg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:01:35+00:00",
+     "time": "2026-12-16T00:37:53+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Spreedly CEO Says Payment Data Can Cut Costly Retry Attempts",
-       "link": "https://www.pymnts.com/news/payments-innovation/2026/spreedly-ceo-says-payment-data-can-cut-costly-retry-attempts/"
+       "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
       }
-     ]
+     ],
+     "title_orig": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up"
     },
     {
-     "title": "Why Restaurants Want Marketing and AI Built Into Their Payments",
-     "link": "https://www.pymnts.com/partnerships/2026/why-restaurants-want-marketing-and-ai-built-into-their-payments/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/restaurants-software-payments-partnerships.jpeg?w=457",
+     "title": "Der Vergleich im Fall Synapse deckt eine Schwachstelle im FinTech-Finanzwesen auf",
+     "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Synapse-Evolve-Bank-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-15T09:00:37+00:00",
+     "time": "2026-12-16T00:09:12+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Why Restaurants Want Marketing and AI Built Into Their Payments",
-       "link": "https://www.pymnts.com/partnerships/2026/why-restaurants-want-marketing-and-ai-built-into-their-payments/"
+       "title": "Synapse Settlement Exposes a Blind Spot in FinTech Finance",
+       "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/"
       }
-     ]
+     ],
+     "title_orig": "Synapse Settlement Exposes a Blind Spot in FinTech Finance"
     },
     {
-     "title": "21% of Middle Market Firms Want More Advice From Their Banks",
-     "link": "https://www.pymnts.com/loans/working-capital/2026/21percent-of-middle-market-firms-want-more-advice-from-their-banks/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/data-brief-banks-12-15-26.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-15T09:00:26+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "21% of Middle Market Firms Want More Advice From Their Banks",
-       "link": "https://www.pymnts.com/loans/working-capital/2026/21percent-of-middle-market-firms-want-more-advice-from-their-banks/"
-      }
-     ]
-    },
-    {
-     "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
-     "link": "https://www.pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB4-Whats-Next-Tungsten-Automation-Andrew-Ng-1-1.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-15T09:00:22+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Tungsten Automation Weighs Where AI and Stablecoins Belong in 2027",
-       "link": "https://www.pymnts.com/news/payments-innovation/2026/tungsten-automation-weighs-where-ai-and-stablecoins-belong-in-2027/"
-      }
-     ]
-    },
-    {
-     "title": "Umnia Bank partners Atos and Backbase for digital transformation",
-     "link": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "title": "Das Reward-Unternehmen Yonder sammelt Mittel für seine Expansion in Europa",
+     "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-15T09:00:00+00:00",
+     "time": "2026-12-16T00:01:00+00:00",
      "sources": [
       {
        "name": "Finextra",
-       "title": "Umnia Bank partners Atos and Backbase for digital transformation",
-       "link": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "title": "Rewards challenger Yonder raises funds for European push",
+       "link": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed"
       }
-     ]
+     ],
+     "title_orig": "Rewards challenger Yonder raises funds for European push"
+    },
+    {
+     "title": "Doppel sammelt 150 Millionen US-Dollar, um sich gegen Social-Engineering-Betrug zu schützen",
+     "link": "https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/scams-fraud-prevention.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-15T23:47:10+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Doppel Raises $150 Million to Defend Against Social Engineering Scams",
+       "link": "https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/"
+      }
+     ],
+     "title_orig": "Doppel Raises $150 Million to Defend Against Social Engineering Scams"
+    },
+    {
+     "title": "ESMA fordert EU-Verbraucher auf, Gelder von nicht lizenzierten Krypto-Plattformen abzuziehen",
+     "link": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-European-Union.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-15T23:00:05+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms",
+       "link": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/"
+      }
+     ],
+     "title_orig": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms"
     }
    ],
    "30d": [
@@ -2278,7 +2338,7 @@
      "title_orig": "Fed finalises rule for FedNow cross-border payments"
     },
     {
-     "title": "Intermex granted temporary restraining order in Western Union merger transaction suit",
+     "title": "Intermex erhält einstweilige Verfügung im Rahmen der Klage gegen die Fusion mit Western Union",
      "link": "https://www.finextra.com/pressarticle/111960/intermex-granted-temporary-restraining-order-in-western-union-merger-transaction-suit?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "https://imgproxy.divecdn.com/8rYymsYlLPzcUrfx6jCMpXYDaAidDKQJJHCDMm7RsSg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTQzMTY5OTE1LmpwZw==.webp",
      "n_sources": 2,
@@ -2294,27 +2354,8 @@
        "title": "Intermex sues Western Union",
        "link": "https://www.paymentsdive.com/news/intermex-sues-western-union/875625/"
       }
-     ]
-    },
-    {
-     "title": "Agentive KI, zunehmender Betrug und der nächste regulatorische Kampf im Bankensektor: Wer kontrolliert das Geld?",
-     "link": "https://www.finextra.com/blogposting/33713/agentic-ai-rising-fraud-and-the-next-banking-regulatory-battle-who-controls-the-money?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://imgproxy.divecdn.com/UDnTBozrglIMubBnWICp1Z1RG0-1p0v9Evq4mXkJBlw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUxNTQyMTkwLmpwZw==.webp",
-     "n_sources": 2,
-     "time": "2026-12-09T13:54:11+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Agentic AI, Rising Fraud and the Next Banking Regulatory Battle: Who Controls the Money?",
-       "link": "https://www.finextra.com/blogposting/33713/agentic-ai-rising-fraud-and-the-next-banking-regulatory-battle-who-controls-the-money?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "Payments Dive",
-       "title": "Agentic fraud creeps into holidays",
-       "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
-      }
      ],
-     "title_orig": "Agentic AI, Rising Fraud and the Next Banking Regulatory Battle: Who Controls the Money?"
+     "title_orig": "Intermex granted temporary restraining order in Western Union merger transaction suit"
     },
     {
      "title": "PayPal führt BNPL-Optionen für Apple Pay ein",
@@ -2337,26 +2378,6 @@
      "title_orig": "PayPal brings BNPL options to Apple Pay"
     },
     {
-     "title": "Visa und Airwallex ermöglichen grenzüberschreitende Zahlungen in den Frachtnetzwerken von NAP und Aero",
-     "link": "https://www.finextra.com/pressarticle/111890/visa-and-airwallex-bring-cross-border-payments-to-nap-and-aero-freight-networks?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Visa-APAC-stablecoins.jpeg?w=457",
-     "n_sources": 2,
-     "time": "2026-12-08T13:33:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Visa and Airwallex bring cross-border payments to NAP and Aero freight networks",
-       "link": "https://www.finextra.com/pressarticle/111890/visa-and-airwallex-bring-cross-border-payments-to-nap-and-aero-freight-networks?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "Visa Direct Brings Cross-Border Payment Stablecoins to APAC",
-       "link": "https://www.pymnts.com/news/cross-border-payments/2026/visa-direct-brings-cross-border-payment-stablecoins-to-apac/"
-      }
-     ],
-     "title_orig": "Visa and Airwallex bring cross-border payments to NAP and Aero freight networks"
-    },
-    {
      "title": "Mollie entwickelt ein KI-Modell, das 27 % mehr Zahlungsbetrug aufdeckt",
      "link": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "https://www.pymnts.com/wp-content/uploads/2025/10/JPMorgan-Dimon.jpg?w=457",
@@ -2375,6 +2396,26 @@
       }
      ],
      "title_orig": "Mollie builds AI model that detects 27% more payment fraud"
+    },
+    {
+     "title": "Agentive KI, zunehmender Betrug und der nächste regulatorische Kampf im Bankensektor: Wer kontrolliert das Geld?",
+     "link": "https://www.finextra.com/blogposting/33713/agentic-ai-rising-fraud-and-the-next-banking-regulatory-battle-who-controls-the-money?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://imgproxy.divecdn.com/UDnTBozrglIMubBnWICp1Z1RG0-1p0v9Evq4mXkJBlw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUxNTQyMTkwLmpwZw==.webp",
+     "n_sources": 2,
+     "time": "2026-12-09T13:54:11+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "Agentic AI, Rising Fraud and the Next Banking Regulatory Battle: Who Controls the Money?",
+       "link": "https://www.finextra.com/blogposting/33713/agentic-ai-rising-fraud-and-the-next-banking-regulatory-battle-who-controls-the-money?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "Payments Dive",
+       "title": "Agentic fraud creeps into holidays",
+       "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
+      }
+     ],
+     "title_orig": "Agentic AI, Rising Fraud and the Next Banking Regulatory Battle: Who Controls the Money?"
     },
     {
      "title": "Silq sammelt 43 Mio. USD ein, um seine integrierte B2B-Commerce-Plattform zu skalieren",
@@ -2415,6 +2456,26 @@
       }
      ],
      "title_orig": "JPMorgan cards chief to depart"
+    },
+    {
+     "title": "Lloyds führt private Wallet für digitale Assets für Firmenkunden ein",
+     "link": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/09/Lloyds-Visa-stablecoins-1.jpg?w=457",
+     "n_sources": 2,
+     "time": "2026-12-07T14:38:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "Lloyds launches private digital asset wallet for corporate clients",
+       "link": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "PYMNTS",
+       "title": "Lloyds Lets Clients Explore Tokenization Via Digital Wallet",
+       "link": "https://www.pymnts.com/news/banking/2026/lloyds-lets-clients-explore-tokenization-via-digital-wallet/"
+      }
+     ],
+     "title_orig": "Lloyds launches private digital asset wallet for corporate clients"
     }
    ]
   }
@@ -2426,54 +2487,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "basf",
-      "link": "https://www.welt.de/finanzen/boerse/article6b1fbe5b0a225cf940a80ae3/basf-aktie-es-geht-wieder-bergauf.html",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "airbus a330",
-      "link": "https://www.aerotelegraph.com/flugzeuge/airbus-baut-den-letzten-airbus-a330-der-ersten-generation/wnmsfcv",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "эмманюэль макрон",
-      "link": "https://unn.ua/ru/news/kallas-schitaet-chto-zelenskii-dolzhen-prisutstvovat-na-sammite-g20",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "sepp kuss",
-      "link": "https://www.wielerflits.nl/nieuws/sepp-kuss-en-visma-lease-a-bike-zijn-inmiddels-in-gesprek-over-toekomst/",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "salzgitter",
-      "link": "https://www.braunschweiger-zeitung.de/niedersachsen/salzgitter/article413940453/foltervorwuerfe-in-salzgitter-ermittlerin-und-fruehere-mitgefangene-sagen-aus.html",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "norddeutscher rundfunk",
-      "link": "https://www.ndr.de/kultur/kunst/der-wanderer-ueber-dem-nebelmeer-zweifel-an-urheberschaft,nebelmeer-102.html",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "benito raman",
-      "link": "https://www.kicker.de/nach-vertragsaufloesung-ex-schalker-raman-in-belgien-festgenommen-1281318/artikel",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "калининград",
-      "link": "https://www.currenttime.tv/a/v-kaliningrad-za-chetyre-dnya-pribyli-ne-menee-20-voenno-transportnyh-samolyotov/33919758.html",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "kreisliga",
-      "link": "https://www.nw.de/sport/lokalsport/sport_im_kreis_herford/sport_in_herford/24485298_Aufstiegskampf-in-der-Kreisliga-Bruchmuehlen-bleibt-auf-Kurs.html",
+      "title": "microsoft xbox game pass ultimate",
+      "link": "https://kotaku.com/the-state-of-xbox-and-game-pass-in-2026-2001009391",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "tesla cybertruck",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kommt-elon-musk-nach-magdeburg-wie-ulrich-siegmund-um-ihn-als-investor-wirbt-201771646.html",
+      "title": "sidney bauer sucht frau",
+      "link": "https://plus.rtl.de/bauer-sucht-frau-p_2412/video/folge-12-c_2229807",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "gesundheitsreform",
+      "link": "https://www.rnd.de/politik/krankenversicherung-kommission-empfiehlt-hoehere-selbstbeteiligung-und-notaufnahme-gebuehr-INEAGIPEUFDVRMCO2H7KKWAGRE.html",
       "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "vereinigtes königreich",
+      "link": "https://www.deutsche-handwerks-zeitung.de/brexit-buerokratie-3-betriebe-3-entscheidungen-387205/",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "wdr2",
+      "link": "https://www1.wdr.de/radio/wdr2/aktionen/weihnachtswunder/livestream-198.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "michael bay",
+      "link": "https://people.com/netflix-ordered-to-pay-joke-about-michelangelo-david-in-ryan-reynolds-6-underground-12295564",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "stars – capitals",
+      "link": "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "betriebsrat",
+      "link": "https://live.vodafone.de/news/ratgeber/job/arbeitszeiterfassung-betriebsrat-darf-mitbestimmen/13304744",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "trail blazers – nuggets",
+      "link": "https://russellstreetreport.com/2026/12/15/sports-betting/thescore-bet-promo-code-russell-get-1000-bonus-for-nuggets-trail-blazers/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "carl-benz-schule",
+      "link": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/carl-benz-schule-das-soll-sich-aendern-100.html",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2482,54 +2543,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "Lee Majors",
-      "link": "https://de.wikipedia.org/wiki/Lee_Majors",
-      "meta": "80.526 Aufrufe am 14.12."
-     },
-     {
-      "title": "Die verlorene Ehre der Katharina Blum (Film)",
-      "link": "https://de.wikipedia.org/wiki/Die_verlorene_Ehre_der_Katharina_Blum_(Film)",
-      "meta": "48.036 Aufrufe am 14.12."
-     },
-     {
-      "title": "Die verlorene Ehre der Katharina Blum",
-      "link": "https://de.wikipedia.org/wiki/Die_verlorene_Ehre_der_Katharina_Blum",
-      "meta": "34.396 Aufrufe am 14.12."
-     },
-     {
-      "title": "Liste der größten Auslegerbrücken",
-      "link": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken",
-      "meta": "33.734 Aufrufe am 14.12."
+      "title": "Hayal Kaya",
+      "link": "https://de.wikipedia.org/wiki/Hayal_Kaya",
+      "meta": "50.778 Aufrufe am 15.12."
      },
      {
       "title": "Ulrich Siegmund",
       "link": "https://de.wikipedia.org/wiki/Ulrich_Siegmund",
-      "meta": "32.872 Aufrufe am 14.12."
+      "meta": "37.317 Aufrufe am 15.12."
      },
      {
-      "title": "Richard Oetker",
-      "link": "https://de.wikipedia.org/wiki/Richard_Oetker",
-      "meta": "28.673 Aufrufe am 14.12."
+      "title": "Liste der größten Auslegerbrücken",
+      "link": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken",
+      "meta": "32.910 Aufrufe am 15.12."
      },
      {
-      "title": "Roland Seidler",
-      "link": "https://de.wikipedia.org/wiki/Roland_Seidler",
-      "meta": "28.625 Aufrufe am 14.12."
+      "title": "Rigaer 94",
+      "link": "https://de.wikipedia.org/wiki/Rigaer_94",
+      "meta": "28.710 Aufrufe am 15.12."
      },
      {
-      "title": "Theo Müller (Unternehmer)",
-      "link": "https://de.wikipedia.org/wiki/Theo_M%C3%BCller_(Unternehmer)",
-      "meta": "24.476 Aufrufe am 14.12."
+      "title": "Raoni Metuktire",
+      "link": "https://de.wikipedia.org/wiki/Raoni_Metuktire",
+      "meta": "27.425 Aufrufe am 15.12."
      },
      {
-      "title": "Angela Winkler",
-      "link": "https://de.wikipedia.org/wiki/Angela_Winkler",
-      "meta": "23.929 Aufrufe am 14.12."
+      "title": "Bea Fiedler",
+      "link": "https://de.wikipedia.org/wiki/Bea_Fiedler",
+      "meta": "25.068 Aufrufe am 15.12."
      },
      {
       "title": "JonBenét Ramsey",
       "link": "https://de.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-      "meta": "22.923 Aufrufe am 14.12."
+      "meta": "21.554 Aufrufe am 15.12."
+     },
+     {
+      "title": "Invictibellatrix",
+      "link": "https://de.wikipedia.org/wiki/Invictibellatrix",
+      "meta": "21.078 Aufrufe am 15.12."
+     },
+     {
+      "title": "Berlin",
+      "link": "https://de.wikipedia.org/wiki/Berlin",
+      "meta": "17.556 Aufrufe am 15.12."
+     },
+     {
+      "title": "Baiheliang",
+      "link": "https://de.wikipedia.org/wiki/Baiheliang",
+      "meta": "17.268 Aufrufe am 15.12."
      }
     ]
    }
@@ -2540,29 +2601,32 @@
     "lang": "fr",
     "items": [
      {
-      "title": "antonio banderas",
-      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237254.html",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "château de crussol",
-      "link": "https://www.ledauphine.com/faits-divers-justice/2026/12/13/une-personne-perd-la-vie-apres-une-chute-de-plusieurs-dizaines-de-metres-depuis-le-site-touristique-du-chateau-de-crussol",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "autoroute",
-      "link": "https://www.marianne.net/economie/autoroutes-bercy-tenait-enfin-la-bonne-taxe-il-est-en-train-de-la-saborder",
-      "meta": "1000+ Suchanfragen"
-     },
-     {
-      "title": "josé mourinho",
-      "link": "https://www.footmercato.net/a6428211252851963273-lagacement-curieux-de-kylian-mbappe-contre-jose-mourinho-les-coupables-de-la-crise-au-bayern-munich",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "michael douglas",
-      "link": "https://people.com/michael-douglas-says-3-kids-will-learn-things-i-am-not-proud-of-in-memoir-exclusive-12364908",
+      "title": "stade toulousain",
+      "link": "https://www.rugbyrama.fr/2026/12/14/top-14-pourquoi-stade-francais-toulouse-delocalise-au-stade-de-france-ne-sera-pas-diffuse-sur-canal-13702725.php",
       "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Eine so strahlende Sonne",
+      "link": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000237331.html",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "un si grand soleil"
+     },
+     {
+      "title": "3. Liga",
+      "link": "https://www.footmercato.net/a1237171598381219244-de-grands-bouleversements-a-venir-pour-la-ligue-3",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "ligue 3"
+     },
+     {
+      "title": "mercedes grand prix",
+      "link": "https://fr.motorsport.com/f1/news/toto-wolff-2018-commence-croire-kimi-antonelli-champion-monde/10882950/",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "Rugby Union",
+      "link": "https://www.lequipe.fr/Rugby/Article/-il-est-beaucoup-moins-dans-le-compromis-fabien-galthie-un-management-de-plus-en-plus-tranchant-a-la-tete-des-bleus/1751005",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "rugby à xv"
      }
     ]
    },
@@ -2571,30 +2635,33 @@
     "lang": "it",
     "items": [
      {
-      "title": "palermotoday",
-      "link": "https://www.palermotoday.it/cronaca/mafia/arresti-blitz-droga-palermo-brancaccio-corso-mille.html",
-      "meta": "2000+ Suchanfragen"
+      "title": "Benzinpreise Slowenien",
+      "link": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/14/slovenia-governo-abolisce-il-tetto-ai-prezzi-dei-carburanti_4806441f-53bb-4ab6-ae10-c4fe89706958.html",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "prezzi benzina slovenia"
      },
      {
-      "title": "testamento warren buffett",
-      "link": "https://www.corriere.it/economia/finanza/26_dicembre_14/il-testamento-di-warren-buffett-20-milioni-ai-figli-100-alla-moglie-ma-da-investire-la-donazione-alla-compagna-di-bridge-preferita-22dcc550-6ebb-4f14-8f5c-ee81fa00axlk.shtml",
-      "meta": "200+ Suchanfragen"
+      "title": "Mr. Luiz Inácio Lula da Silva",
+      "link": "https://agenciabrasil.ebc.com.br/en/foto/2026-12/presidente-lula-durante-encontro-do-g20-1797374181",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "luiz inácio lula da silva"
      },
      {
-      "title": "fiat",
-      "link": "https://www.reuters.com/business/autos-transportation/stellantis-make-only-51000-fiat-500s-this-year-union-says-2026-12-14/",
-      "meta": "200+ Suchanfragen"
+      "title": "Flughafen",
+      "link": "https://www.rainews.it/tgr/campania/articoli/2026/12/rissa-tassista-turisti-in-aeroporto-ferito-un-cittadino-sudamericano-0eed9a06-8221-458d-bea3-8c2de0ae2a8a.html",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "aeroporto"
      },
      {
-      "title": "Alpine Skiweltmeisterschaft",
-      "link": "https://www.olympics.com/it/notizie/alta-badia-coppa-mondo-sci-alpino-2026-2027-uomini-programma-orario-dove-vedere-italiani",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "coppa del mondo di sci alpino"
+      "title": "cesc fàbregas",
+      "link": "https://comofootball.com/en/como-1907-bologna-2-1-match-report-serie-a-enilive/",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "corea del nord",
-      "link": "https://www.agi.it/estero/news/2026-12-15/corea-nord-scudo-nucleare-giappone-40426534/",
-      "meta": "500+ Suchanfragen"
+      "title": "Einkaufszentrum",
+      "link": "https://tg24.sky.it/cronaca/2026/12/15/centro-commerciale-savona-malore",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "centro commerciale"
      }
     ]
    },
@@ -2603,29 +2670,33 @@
     "lang": "es",
     "items": [
      {
-      "title": "jorge lorenzo",
-      "link": "https://www.lasexta.com/noticias/deportes/motor/jorge-lorenzo-pasa-ataque-rossi-guerra-marc-marquez_202612156b20f556ecb81f0eaeebb875.html",
-      "meta": "1000+ Suchanfragen"
+      "title": "Trail Blazers – Nuggets",
+      "link": "https://russellstreetreport.com/2026/12/15/sports-betting/thescore-bet-promo-code-russell-get-1000-bonus-for-nuggets-trail-blazers/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "trail blazers - nuggets"
      },
      {
-      "title": "aston martin",
-      "link": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
-      "meta": "500+ Suchanfragen"
+      "title": "Das Wetter in Sevilla",
+      "link": "https://www.elconfidencial.com/el-tiempo/2026-12-16/el-tiempo-en-huelva-miercoles_4485175/",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "el tiempo en sevilla"
      },
      {
-      "title": "pedro sanchez navidad",
-      "link": "https://www.elconfidencial.com/espana/2026-12-15/sanchez-despide-su-mandato-con-unas-vacaciones-en-quintos-de-mora-tras-viajar-a-bruselas-y-barcelona_4484269/",
-      "meta": "500+ Suchanfragen"
+      "title": "Bonoloto heute",
+      "link": "https://www.rtve.es/rtve/20261215/sorteo-bonoloto-primitiva-del-lunes-14-diciembre/17357831.shtml",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "bonoloto hoy"
      },
      {
-      "title": "mindfulness",
-      "link": "https://www.dvidshub.net/image/10158200/mindfulness-deckplate-two-cnrh-sailors-use-headspace-reset-and-lead",
+      "title": "Britischer Botschafter in den Vereinigten Staaten",
+      "link": "https://www.elmundo.es/internacional/2026/12/16/6b21e5b3e9cf4a91118b45b5.html",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "embajador británico en estados unidos"
+     },
+     {
+      "title": "josé miguel viñas",
+      "link": "https://as.com/actualidad/sociedad/jose-miguel-vinas-meteorologo-lo-que-va-a-pasar-en-verano-hace-anos-era-excepcional-f202612-n/",
       "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "condena",
-      "link": "https://www.rtve.es/noticias/20261215/luis-rubiales-jenni-hermoso-tribunal-supremo-examina-condena/17357817.shtml",
-      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2634,29 +2705,32 @@
     "lang": "en",
     "items": [
      {
-      "title": "how has inflation affected uk pensioner perks like the christmas bonus and winter fuel assistance?",
-      "link": "https://www.telegraph.co.uk/money/pensions/news/how-britain-pensioners-lost-600-a-year-to-inflation/",
-      "meta": "100+ Suchanfragen"
+      "title": "David Beckham übernimmt Manchester United",
+      "link": "https://www.espn.co.uk/football/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "david beckham man utd takeover"
      },
      {
-      "title": "line of duty",
-      "link": "https://www.bbc.co.uk/mediacentre/2026/line-of-duty-series-7-teaser-the-final-fight",
-      "meta": "100+ Suchanfragen"
+      "title": "Darts-Ergebnisse",
+      "link": "https://www.espn.co.uk/darts/story/_/id/50789996/world-darts-championship-live-first-round-updates-jonny-clayton",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "darts results"
      },
      {
-      "title": "bt group",
-      "link": "https://uk.finance.yahoo.com/news/bt-sells-less-did-two-073000251.html",
+      "title": "cormoran strike",
+      "link": "https://www.independent.co.uk/bulletin/culture/mark-wildish-strike-series-bbc-death-b3102428.html",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "Trail Blazers gegen Nuggets",
+      "link": "https://www.syracuse.com/betting/2026/12/new-25-polymarket-promo-code-cuse-launched-for-nuggets-trail-blazers-nba.html",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "trail blazers vs nuggets"
+     },
+     {
+      "title": "william hill",
+      "link": "https://www.live-darts.com/betting-offers/william-hill-world-darts-championship-boost-offer-dec/",
       "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "johnson wallace burnham russia dispute",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "presenter exits bbc weather after decades",
-      "link": "https://www.independent.co.uk/arts-entertainment/tv/news/bbc-weather-presenter-luke-walton-exit-b3102860.html",
-      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2665,29 +2739,33 @@
     "lang": "pl",
     "items": [
      {
-      "title": "szczyt g20 putin",
-      "link": "https://wiadomosci.onet.pl/swiat/putin-zakpil-z-europy-na-szczycie-g20-przywodcy-byli-gotowi-do-konfrontacji-kreml/c3g4mct",
-      "meta": "200+ Suchanfragen"
+      "title": "Schnalstal",
+      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/bambino-di-11-anni-muore-mentre-scia-con-il-padre-in-alto-adige_e3e14503-f6e7-4905-b72c-eb94e27d5d27.html",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "val senales"
      },
      {
-      "title": "lpg",
-      "link": "https://www.rmf24.pl/fakty/ekonomia/news-co-dalej-z-cenami-lpg-ministerstwo-energii-zapowiada,nIdn,1030340",
-      "meta": "200+ Suchanfragen"
+      "title": "Gnadenbefugnis",
+      "link": "https://wiadomosci.onet.pl/tylko-w-onecie/ulaskawienie-za-wplate-na-fundacje-marty-nawrockiej-prokuratura-ma-nowego-swiadka/s6bfe35",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "ułaskawienie"
      },
      {
-      "title": "intel",
-      "link": "https://www.windowslatest.com/2026/12/15/exclusive-lenovos-first-intel-gaming-handheld-is-a-legion-go-gen-2-with-up-to-arc-g3-extreme-the-same-8-8-inch-oled-and-new-tmr-sticks/",
-      "meta": "200+ Suchanfragen"
+      "title": "Farben des Glücks",
+      "link": "https://vod.tvp.pl/seriale,18/barwy-szczescia-odcinki,273595/odcinek-3462,S35E3462,3613164",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "barwy szczęścia"
      },
      {
-      "title": "mateusz morawiecki",
-      "link": "https://wiadomosci.onet.pl/kraj/mateusz-morawiecki-krytykuje-premiera-kurczak-bez-glowy/1e84tx8",
-      "meta": "200+ Suchanfragen"
+      "title": "motor lublin",
+      "link": "https://www.widzew.com/pl/w/wygrana-na-koniec-roku-%7C-kulisy-meczu-motor-lublin-widzew-%C5%82%C3%B3d%C5%BA",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "agencja restrukturyzacji i modernizacji rolnictwa",
-      "link": "https://www.farmer.pl/produkcja-roslinna/nawozy/kolejna-pomoc-na-paliwa-i-nawozy-rolnicy-apeluja-o-uruchomienie-naboru,188659.html",
-      "meta": "500+ Suchanfragen"
+      "title": "Elektromobilität",
+      "link": "https://pilot.wp.pl/program-tv/program/jezdze-na-prad-86c7fc3e6bfe788236f8be1e66c6a582",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "elektromobilność"
      }
     ]
    },
@@ -2696,30 +2774,31 @@
     "lang": "fr",
     "items": [
      {
-      "title": "David Lisnard",
-      "link": "https://fr.wikipedia.org/wiki/David_Lisnard",
-      "meta": "83.444 Aufrufe am 14.12."
-     },
-     {
       "title": "Liste der Umfragen zur französischen Präsidentschaftswahl 2027",
       "link": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "meta": "57.592 Aufrufe am 14.12.",
+      "meta": "55.533 Aufrufe am 15.12.",
       "title_orig": "Liste de sondages sur l'élection présidentielle française de 2027"
      },
      {
-      "title": "Lee Majors",
-      "link": "https://fr.wikipedia.org/wiki/Lee_Majors",
-      "meta": "45.792 Aufrufe am 14.12."
+      "title": "David Lisnard",
+      "link": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "meta": "42.947 Aufrufe am 15.12."
      },
      {
-      "title": "Shana Mendes",
-      "link": "https://fr.wikipedia.org/wiki/Shana_Mendes",
-      "meta": "41.762 Aufrufe am 14.12."
+      "title": "General Sherman (Baum)",
+      "link": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+      "meta": "39.524 Aufrufe am 15.12.",
+      "title_orig": "General Sherman (arbre)"
      },
      {
-      "title": "Le Vieil Homme et l'Enfant (film, 1967)",
-      "link": "https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_l'Enfant_(film,_1967)",
-      "meta": "39.342 Aufrufe am 14.12."
+      "title": "Ginette Kolinka",
+      "link": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "meta": "31.805 Aufrufe am 15.12."
+     },
+     {
+      "title": "Sarah Knafo",
+      "link": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "meta": "31.009 Aufrufe am 15.12."
      }
     ]
    },
@@ -2728,30 +2807,30 @@
     "lang": "it",
     "items": [
      {
-      "title": "Adriano Galliani",
-      "link": "https://it.wikipedia.org/wiki/Adriano_Galliani",
-      "meta": "27.752 Aufrufe am 14.12."
-     },
-     {
-      "title": "Una storia più grande di noi",
-      "link": "https://it.wikipedia.org/wiki/Una_storia_pi%C3%B9_grande_di_noi",
-      "meta": "24.452 Aufrufe am 14.12."
+      "title": "Luca Cordero di Montezemolo",
+      "link": "https://it.wikipedia.org/wiki/Luca_Cordero_di_Montezemolo",
+      "meta": "18.454 Aufrufe am 15.12."
      },
      {
       "title": "Mord an JonBenét Ramsey",
       "link": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey",
-      "meta": "17.520 Aufrufe am 14.12.",
+      "meta": "15.122 Aufrufe am 15.12.",
       "title_orig": "Omicidio di JonBenét Ramsey"
      },
      {
-      "title": "Impresa di Fiume",
-      "link": "https://it.wikipedia.org/wiki/Impresa_di_Fiume",
-      "meta": "15.738 Aufrufe am 14.12."
+      "title": "Eros Ramazzotti",
+      "link": "https://it.wikipedia.org/wiki/Eros_Ramazzotti",
+      "meta": "12.498 Aufrufe am 15.12."
      },
      {
-      "title": "Giovanni Malagò",
-      "link": "https://it.wikipedia.org/wiki/Giovanni_Malag%C3%B2",
-      "meta": "14.848 Aufrufe am 14.12."
+      "title": "Francesco Acerbi",
+      "link": "https://it.wikipedia.org/wiki/Francesco_Acerbi",
+      "meta": "11.580 Aufrufe am 15.12."
+     },
+     {
+      "title": "Adriano Galliani",
+      "link": "https://it.wikipedia.org/wiki/Adriano_Galliani",
+      "meta": "11.230 Aufrufe am 15.12."
      }
     ]
    }
@@ -2762,29 +2841,29 @@
     "lang": "en",
     "items": [
      {
-      "title": "cameo",
-      "link": "https://www.usatoday.com/story/entertainment/music/2026/12/14/nathan-leftenant-dead-cameo-member/93235997007/",
+      "title": "pluribus",
+      "link": "https://www.yahoo.com/entertainment/tv/articles/apple-tvs-9-episode-sci-234112752.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "donald trump g20 summit",
-      "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "title": "jake paul",
+      "link": "https://sports.yahoo.com/boxing/article/jake-paul-offers-to-forfeit-entire-fight-purse-and-retire-from-boxing-if-cedric-doumbe-beats-him-012407741.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "fitness",
+      "link": "https://athletechnews.com/trainer-talks-peloton-jess-sims-on-having-a-coach-staying-consistent-and-keeping-fitness-personal-exclusive-interview/",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "nvidia jensen huang",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
       "meta": "5000+ Suchanfragen"
      },
      {
-      "title": "aeropuerto internacional john f. kennedy",
-      "link": "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "jacky liang suspects",
-      "link": "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "crime",
-      "link": "https://www.usatoday.com/story/travel/destinations/2026/12/14/barbados-travel-advisory-raised-crime/93232520007/",
-      "meta": "200+ Suchanfragen"
+      "title": "cole hutson",
+      "link": "https://www.espn.com/video/clip/_/id/50795886/cole-hutson-nets-goal-capitals",
+      "meta": "500+ Suchanfragen"
      }
     ]
    },
@@ -2793,29 +2872,31 @@
     "lang": "en",
     "items": [
      {
-      "title": "వాహన బీమా",
-      "link": "https://www.eenadu.net/telugu-news/business/new-motor-insurance-rules-from-dec-15/0101/126228339",
+      "title": "",
+      "link": "https://www.divyabhaskar.co.in/business/news/gold-price-hike-silver-rate-drop-india-bullion-market-update-2026-139992292.html",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "કેરેટ"
+     },
+     {
+      "title": "jio",
+      "link": "https://telecom.economictimes.indiatimes.com/news/industry/jio-launches-smart-school-programme-to-drive-affordable-technology-adoption/136756575",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "పోలవరం",
+      "link": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126228760",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "ఆది పినిశెట్టి",
-      "link": "https://www.eenadu.net/telugu-news/movies/aadhi-pinisetty-emotional-on-nandi-award/0201/126228387",
-      "meta": "200+ Suchanfragen"
+      "title": "Indien gegen Sri Lanka (16. Dezember 2026) Vorschau und Analyse des International Cricket Council vor dem Spiel",
+      "link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "india vs sri lanka (dec 16, 2026) international cricket council pre match breakdown and analysis"
      },
      {
-      "title": "రవీంద్ర జడేజా",
-      "link": "https://www.sakshi.com/telugu-news/sports/shubman-gill-refuses-guarantee-world-cup-spots-jadeja-sundar-and-axar-patel",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "bse sensex",
-      "link": "https://www.telegraphindia.com/business/us-india-interim-trade-deal-fails-to-enthuse-stock-market-sensex-nifty-both-decline/cid/2194515",
-      "meta": "10000+ Suchanfragen"
-     },
-     {
-      "title": "xiaomi hyperos 4",
-      "link": "https://nokiapoweruser.com/xiaomi-hyperos-4-rollout-xiaomi-17-ultra-features/",
-      "meta": "200+ Suchanfragen"
+      "title": "आदिवासी",
+      "link": "https://navbharatlive.com/chhattisgarh/raipur/chhattisgarh-assembly-protest-amit-kumar-ips-police-injured-rkb06",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2824,29 +2905,33 @@
     "lang": "pt",
     "items": [
      {
-      "title": "the town",
-      "link": "https://oglobo.globo.com/cultura/musica/noticia/2026/12/15/the-town-2027-abre-venda-de-ingressos-saiba-valores-e-como-comprar.ghtml",
-      "meta": "500+ Suchanfragen"
+      "title": "Carlos Alberto",
+      "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-dispensa-todo-o-elenco-de-a-praca-e-nossa-exceto-humorista-que-e-jurada-do-ratinho.shtml",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "carlos alberto sbt"
      },
      {
-      "title": "ibaneis rocha",
-      "link": "https://www.cnnbrasil.com.br/politica/ibaneis-rocha-ex-governador-do-df-e-alvo-de-buscas-da-pf-no-caso-master/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "sydney sweeney",
-      "link": "https://people.com/sydney-sweeney-transforms-her-home-into-glistening-winter-wonderland-12381347",
+      "title": "alos3",
+      "link": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/allos-anuncia-r-438-milhoes-em-dividendos-com-tres-chances-de-garantir-os-pagamentos/",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "caf",
-      "link": "https://beninwebtv.com/en/caf-awards-2026-pape-thiaw-regrets-the-vote-of-the-senegalese-representatives/",
-      "meta": "100+ Suchanfragen"
+      "title": "SOFT",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/video-trump-tenta-encerrar-reuniao-do-g20-mas-lula-pede-a-palavra.ghtml",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "gov"
      },
      {
-      "title": "2028",
-      "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-      "meta": "100+ Suchanfragen"
+      "title": "Rauls Besetzung",
+      "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/do-coral-das-quebradas-a-rauls-na-netflix-mc-chaverin-chega-as-telas-como-lukinha.ghtml",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "rauls elenco"
+     },
+     {
+      "title": "Strumpf",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-propoe-retirar-r-1-bilhao-do-farmacia-popular-em-projeto-do-orcamento-de-2027.shtml",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "pe de meia"
      }
     ]
    },
@@ -2855,29 +2940,33 @@
     "lang": "ja",
     "items": [
      {
-      "title": "キテレツ",
-      "link": "https://diamond.jp/articles/image/405865",
-      "meta": "5000+ Suchanfragen"
-     },
-     {
-      "title": "epic games",
-      "link": "https://www.notebookcheck.net/Epic-Games-COO-says-generative-AI-could-have-made-GTA-6-map-in-months.1478946.0.html",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "サンドウィッチマン",
-      "link": "https://tver.jp/live/simul/lehi4pxux5",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "岡村信悟",
-      "link": "https://www.yomiuri.co.jp/election/20261214-GYT1T00528/",
+      "title": "anan",
+      "link": "https://ananweb.jp/categories/covers/120666",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "日本女子プロゴルフ協会",
-      "link": "https://news.yahoo.co.jp/articles/937183bc3f9e33f9acab51101a17cac66f657e1b",
-      "meta": "1000+ Suchanfragen"
+      "title": "Green Boyz Matautai Tai",
+      "link": "https://news.yahoo.co.jp/articles/242412d85e471b90fb16660f406fe774d34f7d86",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "gre4n boyz マタウタイタイ"
+     },
+     {
+      "title": "- Kate?",
+      "link": "https://news.yahoo.co.jp/articles/2066325df2d0f4da31b5f3374f6a4afe000b11f1",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "大統領"
+     },
+     {
+      "title": "Beamter",
+      "link": "https://news.yahoo.co.jp/articles/c1e32c07770ece791dd969639b8f705a3caee8ed",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "職員"
+     },
+     {
+      "title": "Imane Khelif",
+      "link": "https://news.yahoo.co.jp/articles/dc68c5116667e3a5b28bc71bbf5010513206b820",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "イマネ・ケリフ"
      }
     ]
    },
@@ -2886,58 +2975,59 @@
     "lang": "en",
     "items": [
      {
-      "title": "Lee Majors",
-      "link": "https://en.wikipedia.org/wiki/Lee_Majors",
-      "meta": "385.034 Aufrufe am 14.12."
-     },
-     {
       "title": "Ermordung von JonBenét Ramsey",
       "link": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "meta": "275.118 Aufrufe am 14.12.",
+      "meta": "238.596 Aufrufe am 15.12.",
       "title_orig": "Killing of JonBenét Ramsey"
-     },
-     {
-      "title": "Deen Castronovo",
-      "link": "https://en.wikipedia.org/wiki/Deen_Castronovo",
-      "meta": "162.964 Aufrufe am 14.12."
      },
      {
       "title": "Todesfälle im Jahr 2026",
       "link": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "meta": "156.043 Aufrufe am 14.12.",
+      "meta": "144.993 Aufrufe am 15.12.",
       "title_orig": "Deaths in 2026"
-     },
-     {
-      "title": "Dick Van Dyke",
-      "link": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-      "meta": "119.991 Aufrufe am 14.12."
      },
      {
       "title": "Tötung von Jacky Jie Cai Liang",
       "link": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "meta": "119.127 Aufrufe am 14.12.",
+      "meta": "133.012 Aufrufe am 15.12.",
       "title_orig": "Killing of Jacky Jie Cai Liang"
+     },
+     {
+      "title": "Jeff Bezos",
+      "link": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+      "meta": "124.754 Aufrufe am 15.12."
+     },
+     {
+      "title": "Lee Majors",
+      "link": "https://en.wikipedia.org/wiki/Lee_Majors",
+      "meta": "121.015 Aufrufe am 15.12."
      },
      {
       "title": "G20",
       "link": "https://en.wikipedia.org/wiki/G20",
-      "meta": "107.176 Aufrufe am 14.12."
+      "meta": "114.516 Aufrufe am 15.12."
      },
      {
-      "title": "Paul Martin",
-      "link": "https://en.wikipedia.org/wiki/Paul_Martin",
-      "meta": "105.055 Aufrufe am 14.12."
+      "title": "King (Film aus dem Jahr 2026)",
+      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "meta": "108.216 Aufrufe am 15.12.",
+      "title_orig": "King (2026 film)"
      },
      {
-      "title": "Patsy Ramsey",
-      "link": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-      "meta": "86.761 Aufrufe am 14.12."
+      "title": "Raoni Metuktire",
+      "link": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+      "meta": "85.061 Aufrufe am 15.12."
      },
      {
-      "title": "Ramayana (Film aus dem Jahr 2026)",
-      "link": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "meta": "84.349 Aufrufe am 14.12.",
-      "title_orig": "Ramayana (2026 film)"
+      "title": "xyz",
+      "link": "https://en.wikipedia.org/wiki/.xyz",
+      "meta": "82.752 Aufrufe am 15.12.",
+      "title_orig": ".xyz"
+     },
+     {
+      "title": "Warren Buffett",
+      "link": "https://en.wikipedia.org/wiki/Warren_Buffett",
+      "meta": "81.524 Aufrufe am 15.12."
      }
     ]
    },
@@ -2946,31 +3036,34 @@
     "lang": "en",
     "items": [
      {
-      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-      "link": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
-      "meta": "404 Media · 268 Personen teilen"
-     },
-     {
-      "title": "Der Chef von Anthropic sagt: „Wir wissen nicht, wie“ KI-Modelle funktionieren",
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-      "meta": "BBC News · 208 Personen teilen",
-      "title_orig": "Anthropic boss says 'we don't know how' AI models work"
-     },
-     {
-      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-      "meta": "The Guardian · 172 Personen teilen"
-     },
-     {
-      "title": "ChatGPT’s Advice to Cut Her Seizure Drug Led to Devastating Consequences",
+      "title": "Der Rat von ChatGPT, ihr Medikament gegen Anfälle abzusetzen, führte zu verheerenden Folgen",
       "link": "https://www.nytimes.com/2026/10/27/well/ai-chatgpt-medication-epilepsy-death.html",
-      "meta": "The New York Times · 71 Personen teilen"
+      "meta": "The New York Times · 152 Personen teilen",
+      "title_orig": "ChatGPT’s Advice to Cut Her Seizure Drug Led to Devastating Consequences"
      },
      {
-      "title": "Deutschland: Die AfD-Regierung in Sachsen-Anhalt will den Vertrag mit dem regionalen öffentlich-rechtlichen Rundfunk anstreben",
-      "link": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804",
-      "meta": "Deutsche Welle · 123 Personen teilen",
-      "title_orig": "Germany: AfD government in Saxony-Anhalt moves to cancel regional public broadcaster contract"
+      "title": "Jensen Huang, CEO von Nvidia, gab zu, Sex mit mehreren ausländischen Frauen gehabt zu haben, was Bedenken aufkommen ließ",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "meta": "The New York Times · 106 Personen teilen",
+      "title_orig": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns"
+     },
+     {
+      "title": "Dr. Joseph Mercola widerruft seine Artikel, in denen er Vitamin-K-Injektionen kritisiert, nachdem ProPublica neue Fragen gestellt hat",
+      "link": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
+      "meta": "ProPublica · 156 Personen teilen",
+      "title_orig": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions"
+     },
+     {
+      "title": "Zwei CBP-Beamte im Zusammenhang mit der Schießerei auf Alex Pretti identifiziert",
+      "link": "https://www.propublica.org/article/alex-pretti-shooting-cbp-agents-identified-jesus-ochoa-raymundo-gutierrez",
+      "meta": "ProPublica · 125 Personen teilen",
+      "title_orig": "Two CBP Agents Identified in Alex Pretti Shooting"
+     },
+     {
+      "title": "So wollte Meta Millionen von Büchern kaufen und vernichten, um KI zu trainieren",
+      "link": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "meta": "404 Media · 61 Personen teilen",
+      "title_orig": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI"
      }
     ]
    }
@@ -2981,7 +3074,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 58,
+   "count": 55,
    "error": ""
   },
   {
@@ -3002,7 +3095,7 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 172,
+   "count": 170,
    "error": ""
   },
   {
@@ -3037,21 +3130,21 @@
    "source": "Handelsblatt",
    "category": "pay_de",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
    "source": "Heise",
    "category": "pay_de",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
    "source": "Finextra",
    "category": "pay_eu",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": ""
   },
   {
@@ -3197,10 +3290,10 @@
   {
    "source": "Übersetzung",
    "category": "translate",
-   "ok": false,
-   "count": 42,
-   "info": "42 von 115 Überschriften übersetzt (neu in diesem Lauf: keine). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt. Hinweise: MyMemory: Tageslimit erreicht",
-   "error": "73 Überschriften noch ohne Übersetzung. MyMemory: Tageslimit erreicht"
+   "ok": true,
+   "count": 113,
+   "info": "113 von 113 Überschriften übersetzt (neu in diesem Lauf: MyMemory 73). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
 }
