@@ -1,34 +1,68 @@
 {
- "generated": "2026-12-18T21:58:44+00:00",
+ "generated": "2026-12-19T05:11:15+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
    {
-    "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-    "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-18T19:25:47+00:00",
+    "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
+    "image": "https://images.tagesschau.de/image/85fcaee0-38f7-46f1-ad46-8b04309a2c44/AAABoosYAQs/AAABnSSvrFg/16x9-big/sendungsbild-1845180.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-18T21:39:05+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+      "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html"
      },
      {
       "name": "Spiegel",
-      "title": "AfD: Ist das jetzt der erste Schritt zu einem Verbot?",
-      "link": "https://www.spiegel.de/politik/afd-verbot-was-hinter-der-neuen-bundesratsinitiative-steckt-a-8e563953-e7f9-422c-a07c-b31793443ce8#ref=rss"
+      "title": "Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält",
+      "link": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Designierte SPD-Chefin: Schwesig weist Sorgen vor Linksruck der SPD zurück",
+      "link": "https://www.zeit.de/news/2026-12/18/schwesig-weist-sorgen-vor-linksruck-der-spd-zurueck"
      },
      {
       "name": "FAZ",
-      "title": "Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot",
-      "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ein-verbotsverfahren-koennte-die-afd-maessigen-201781635.html"
+      "title": "SPD-Vorsitz: Schwesig und Heil bekennen sich zur Koalition mit der Union",
+      "link": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-und-hubertus-heil-bekennen-sich-zur-koalition-mit-der-union-201789848.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
-      "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
+      "title": "SPD: Schwesig: „Wir werden nicht als Parteispitze in Regierungsarbeit reinregieren“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
+     }
+    ]
+   },
+   {
+    "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+    "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+    "image": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-19T01:06:33+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+      "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
+     },
+     {
+      "name": "FAZ",
+      "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
+      "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+      "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
      }
     ]
    },
@@ -37,7 +71,7 @@
     "link": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
     "image": "https://images.sportschau.de/image/b42bcf2a-e517-4e84-93a7-50ef02d3f86a/AAABooo_ls0/AAABnSSvrFg/16x9-big/handball-ger-100.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-18T19:10:00+00:00",
+    "time": "2026-12-18T22:22:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
@@ -46,8 +80,8 @@
      },
      {
       "name": "Spiegel",
-      "title": "Handball-EM der Frauen 2026: Deutschland siegt über Ungarn und steht im Finale",
-      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-siegt-ueber-ungarn-und-steht-im-finale-a-389976a1-a58b-4d36-86de-b5a1db333274#ref=rss"
+      "title": "Handball-EM der Frauen 2026: Deutschland trifft im Finale auf Frankreich",
+      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -62,26 +96,50 @@
     ]
    },
    {
-    "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-    "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/8b5ad44c-098c-4f4b-88d9-10d8b57b855b_w520_r2.08_fpx57_fpy52.jpg",
+    "title": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
+    "link": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/0e77252c-7d35-4710-9689-fa96b4fe5def_w520_r2.08_fpx58.03_fpy54.98.jpg",
     "n_sources": 3,
-    "time": "2026-12-18T21:44:26+00:00",
+    "time": "2026-12-19T04:16:00+00:00",
     "sources": [
      {
       "name": "Spiegel",
-      "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-      "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Tödlicher Angriff in New York: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-      "link": "https://www.zeit.de/news/2026-12/18/nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet"
+      "title": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
+      "link": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
-      "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html"
+      "title": "„Bürokratie- und Formular-Wahnsinn“: Hausärzte kritisieren Teilkrankschreibung als realitätsfern",
+      "link": "https://www.faz.net/aktuell/gesellschaft/gesundheit/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-accg-201790971.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Gesundheit: Hausärzte kritisieren Regeln zur Teilkrankschreibung als „realitätsfern“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern/100279107.html"
+     }
+    ]
+   },
+   {
+    "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+    "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-18T19:25:47+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+     },
+     {
+      "name": "FAZ",
+      "title": "Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot",
+      "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ein-verbotsverfahren-koennte-die-afd-maessigen-201781635.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
+      "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
      }
     ]
    },
@@ -134,133 +192,85 @@
     ]
    },
    {
-    "title": "Reservisten können künftig zu Wehrübungen verpflichtet werden",
-    "link": "https://www.tagesschau.de/video/video-1703690.html",
-    "image": "https://images.tagesschau.de/image/5de964e4-9256-42ba-a0ab-b3110123d0e7/AAABoonzZ5U/AAABnSSvrFg/16x9-big/sendungsbild-1845002.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-18T16:19:29+00:00",
+    "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+    "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+    "image": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-19T05:03:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Reservisten können künftig zu Wehrübungen verpflichtet werden",
-      "link": "https://www.tagesschau.de/video/video-1703690.html"
+      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
-      "link": "https://www.spiegel.de/politik/deutschland/bundeswehr-bundestag-beschliesst-pflichtuebungen-fuer-reservisten-a-0fdace72-2e89-4514-a8ab-183e0b4554a3#ref=rss"
+      "title": "News: Zehn Jahre Terroranschlag Breitscheidplatz, Aiwanger-Nachfolge bei Freien Wählern, Alkoholkonsum, Manuela Schwesig",
+      "link": "https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss"
+     }
+    ]
+   },
+   {
+    "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+    "image": "https://images.tagesschau.de/image/8573ee3d-d604-4537-9f8d-c76da2250e8c/AAABooxgx0I/AAABnSSvrFg/16x9-big/ice-brandenburg-100.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-19T03:31:37+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html"
      },
+     {
+      "name": "Spiegel",
+      "title": "Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss"
+     }
+    ]
+   },
+   {
+    "title": "Fernsehen: Böhmermann verabschiedet sich mit einer Endabrechnung",
+    "link": "https://www.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung",
+    "image": "https://img.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung-image-group/original__640x360",
+    "n_sources": 2,
+    "time": "2026-12-19T01:53:33+00:00",
+    "sources": [
      {
       "name": "Zeit Online",
-      "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-reserve-gesetz-wehruebung-reservisten-doppelte-freiwilligkeit-nato"
-     }
-    ]
-   },
-   {
-    "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
-    "link": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html",
-    "image": "https://images.sportschau.de/image/22df9b0f-07c5-4bc5-81bd-ce23009c5099/AAABooZN4uU/AAABnSSvrFg/16x9-big/swr-grifo-und-ginter-bejubeln-einen-freiburger-treffer-gegen-kauno-zalgiris-100.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-18T07:29:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
-      "link": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Conference League: SC Freiburg nach Schockmoment um gegnerischen Torwart im Achtelfinale",
-      "link": "https://www.spiegel.de/sport/fussball/conference-league-sc-freiburg-nach-schockmoment-um-gegnerischen-torwart-im-achtelfinale-a-08eabbdf-a77d-4071-91ca-7ae65874c5af#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Conference League: Nach Schockmoment: Freiburg sichert sich Achtelfinaleinzug",
-      "link": "https://www.zeit.de/news/2026-12/17/nach-schockmoment-freiburg-sichert-sich-achtelfinaleinzug"
-     }
-    ]
-   },
-   {
-    "title": "Die Linke schlägt Seda Basay-Yildiz als Bundespräsidentin vor",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703858.html",
-    "image": "https://images.tagesschau.de/image/d998330d-1a92-4dba-9c8d-bbe6b53f7740/AAABooqVpEg/AAABnSSvrFg/16x9-big/sendungsbild-1845116.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-18T19:16:47+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Die Linke schlägt Seda Basay-Yildiz als Bundespräsidentin vor",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703858.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Seda Başay-Yıldız: Linke will NSU-Opfer-Anwältin als Bundespräsidentin",
-      "link": "https://www.spiegel.de/politik/deutschland/seda-basay-yildiz-linke-will-nsu-opfer-anwaeltin-als-bundespraesidentin-a-8cb3cc8d-9504-455e-8845-f652e5e19b62#ref=rss"
-     }
-    ]
-   },
-   {
-    "title": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-    "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/34a84c16-df74-4cf7-9632-76f52430e0af_w520_r2.08_fpx43.98_fpy49.99.jpg",
-    "n_sources": 2,
-    "time": "2026-12-18T21:15:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
-      "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html"
-     }
-    ]
-   },
-   {
-    "title": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html",
-    "image": "https://images.tagesschau.de/image/330aa922-e156-47c9-95b9-7dbb81b72673/AAABooqS9IU/AAABnSSvrFg/16x9-big/sendungsbild-1845104.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-18T19:13:49+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html"
+      "title": "Fernsehen: Böhmermann verabschiedet sich mit einer Endabrechnung",
+      "link": "https://www.zeit.de/news/2026-12/18/boehmermann-verabschiedet-sich-mit-einer-endabrechnung"
      },
      {
       "name": "FAZ",
-      "title": "Internetkriminalität: Was die neue Speicherpflicht für IP-Adressen bedeutet",
-      "link": "https://www.faz.net/aktuell/politik/inland/bundestag-beschliesst-ip-speicherung-fdp-kuendigt-verfassungsbeschwerde-an-201788678.html"
+      "title": "ZDF: Böhmermann verabschiedet sich mit einer Endabrechnung",
+      "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/jan-boehmermann-verabschiedet-sich-mit-einer-endabrechnung-accg-201790919.html"
      }
     ]
    }
   ],
   "7d": [
    {
-    "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-    "image": "https://images.tagesschau.de/image/4cf4840c-717e-4c84-aa75-349ebf656fe6/AAABooRrJQ0/AAABnSSvrFg/16x9-big/schwesig-482.jpg?width=1920",
+    "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
+    "image": "https://images.tagesschau.de/image/85fcaee0-38f7-46f1-ad46-8b04309a2c44/AAABoosYAQs/AAABnSSvrFg/16x9-big/sendungsbild-1845180.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-18T14:55:02+00:00",
+    "time": "2026-12-18T21:39:05+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html"
+      "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html"
      },
      {
       "name": "Spiegel",
-      "title": "Manuela Schwesig: Neue SPD-Vorsitzende soll Kanzlerkandidatin werden",
-      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-neue-spd-vorsitzende-soll-kanzlerkandidatin-werden-a-eab19353-7d47-4c57-b3de-66e55ffb99fa#ref=rss"
+      "title": "Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält",
+      "link": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "SPD-Führung: SPD mit Heil und Schwesig. Zurück? Oder in die Zukunft?",
-      "link": "https://www.zeit.de/politik/2026-12/spd-fuehrung-manuela-schwesig-hubertus-heil-doppelspitze-nachrichtenpodcast"
+      "title": "Designierte SPD-Chefin: Schwesig weist Sorgen vor Linksruck der SPD zurück",
+      "link": "https://www.zeit.de/news/2026-12/18/schwesig-weist-sorgen-vor-linksruck-der-spd-zurueck"
      },
      {
       "name": "FAZ",
@@ -269,8 +279,42 @@
      },
      {
       "name": "Handelsblatt",
-      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
+      "title": "SPD: Schwesig: „Wir werden nicht als Parteispitze in Regierungsarbeit reinregieren“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
+     }
+    ]
+   },
+   {
+    "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+    "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-18T19:25:47+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Alexander Dobrindt: Innenminister schlägt neues Vorgehen bei Prüfung von AfD-Verbotsantrag vor",
+      "link": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "AfD: Wüst gegen Schnellschuss bei Prüfung von Verbotsverfahren",
+      "link": "https://www.zeit.de/news/2026-12/17/wuest-gegen-schnellschuss-bei-pruefung-von-verbotsverfahren"
+     },
+     {
+      "name": "FAZ",
+      "title": "Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot",
+      "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ein-verbotsverfahren-koennte-die-afd-maessigen-201781635.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
+      "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
      }
     ]
    },
@@ -339,6 +383,40 @@
       "name": "Handelsblatt",
       "title": "Maut-Prozess: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
       "link": "https://www.handelsblatt.com/politik/deutschland/maut-prozess-scheuer-wegen-falschaussage-verurteilt/100278288.html"
+     }
+    ]
+   },
+   {
+    "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+    "image": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-17T15:04:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
+      "link": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
+      "link": "https://www.zeit.de/news/2026-12/16/wer-beerbt-bas-und-klingbeil-an-der-spd-spitze"
+     },
+     {
+      "name": "FAZ",
+      "title": "Schwesigs Kurs: Erst kommt die SPD, dann die Koalition",
+      "link": "https://www.faz.net/aktuell/politik/inland/schwesigs-kurs-erst-kommt-die-spd-dann-die-koalition-201784780.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
      }
     ]
    },
@@ -411,6 +489,40 @@
     ]
    },
    {
+    "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html",
+    "image": "https://images.tagesschau.de/image/f3d62e84-42fb-459a-8220-490ff9ab822f/AAABonu-2Eg/AAABnSSvrFg/16x9-big/sendungsbild-1843544.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-15T22:13:51+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Regierungserklärung in Sachsen-Anhalt: Schulze warnt vor »wohlklingender Rhetorik« Siegmunds",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog"
+     },
+     {
+      "name": "FAZ",
+      "title": "Sachsen Anhalt: Regierungschef kündigt Kurswechsel und Sparmaßnahmen an",
+      "link": "https://www.faz.net/video/regierungschef-kuendigt-kurswechsel-und-sparmassnahmen-an-201778499.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
+      "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
+     }
+    ]
+   },
+   {
     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
     "image": "https://images.tagesschau.de/image/d003f220-443d-480a-9204-5bfe13b1df33/AAABommr9CE/AAABnSSvrFg/16x9-big/feuer-zerstoerter-gebauedekomplex-100.jpg?width=1920",
@@ -477,96 +589,43 @@
       "link": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html"
      }
     ]
-   },
-   {
-    "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-    "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-18T19:25:47+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Alexander Dobrindt: Innenminister schlägt neues Vorgehen bei Prüfung von AfD-Verbotsantrag vor",
-      "link": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Debatte um Verbotsverfahren: Alles spricht für ein AfD-Verbot",
-      "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/ein-verbotsverfahren-koennte-die-afd-maessigen-201781635.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
-      "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
-     }
-    ]
-   },
-   {
-    "title": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-    "link": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
-    "image": "https://images.sportschau.de/image/b42bcf2a-e517-4e84-93a7-50ef02d3f86a/AAABooo_ls0/AAABnSSvrFg/16x9-big/handball-ger-100.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-18T19:10:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-      "link": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Handball-EM der Frauen 2026: Deutschland siegt über Ungarn und steht im Finale",
-      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-siegt-ueber-ungarn-und-steht-im-finale-a-389976a1-a58b-4d36-86de-b5a1db333274#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
-      "link": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb"
-     },
-     {
-      "name": "FAZ",
-      "title": "Sieg gegen Ungarn: Deutsche Handballerinnen ziehen ins EM-Finale ein",
-      "link": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-frauen-handballnationalmannschaft-steht-im-em-finale-201790555.html"
-     }
-    ]
-   },
-   {
-    "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
-    "link": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
-    "image": "https://images.tagesschau.de/image/baf6065b-4aa4-4306-b201-81d8e6efe322/AAABooRdPyQ/AAABnSSvrFg/16x9-big/serbien-296.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-18T18:33:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Serbien: Zahl der Toten nach Explosion in serbischer Rüstungsfabrik steigt auf 16",
-      "link": "https://www.spiegel.de/ausland/serbien-zahl-der-toten-nach-explosion-in-serbischer-ruestungsfabrik-steigt-auf-16-a-63511af0-b732-401c-964d-2da2fbaa5053#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Feuer in Sprengstoffwerk: Explosion in serbischer Fabrik: Zahl der Toten steigt auf 16",
-      "link": "https://www.zeit.de/news/2026-12/18/explosion-in-serbischer-fabrik-zahl-der-toten-steigt-auf-16"
-     },
-     {
-      "name": "FAZ",
-      "title": "Serbien: Die serbischen Studenten müssen sich entscheiden",
-      "link": "https://www.faz.net/aktuell/politik/ausland/serbiens-studenten-nach-den-explosionenen-jetzt-sind-schnelle-entscheidungen-gefragt-201751387.html"
-     }
-    ]
    }
   ],
   "30d": [
+   {
+    "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
+    "image": "https://images.tagesschau.de/image/85fcaee0-38f7-46f1-ad46-8b04309a2c44/AAABoosYAQs/AAABnSSvrFg/16x9-big/sendungsbild-1845180.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-18T21:39:05+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält",
+      "link": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Designierte SPD-Chefin: Schwesig weist Sorgen vor Linksruck der SPD zurück",
+      "link": "https://www.zeit.de/news/2026-12/18/schwesig-weist-sorgen-vor-linksruck-der-spd-zurueck"
+     },
+     {
+      "name": "FAZ",
+      "title": "SPD-Vorsitz: Schwesig und Heil bekennen sich zur Koalition mit der Union",
+      "link": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-und-hubertus-heil-bekennen-sich-zur-koalition-mit-der-union-201789848.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "SPD: Schwesig: „Wir werden nicht als Parteispitze in Regierungsarbeit reinregieren“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
+     }
+    ]
+   },
    {
     "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
     "link": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
@@ -591,8 +650,8 @@
      },
      {
       "name": "FAZ",
-      "title": "Serbien: Die serbischen Studenten müssen sich entscheiden",
-      "link": "https://www.faz.net/aktuell/politik/ausland/serbiens-studenten-nach-den-explosionenen-jetzt-sind-schnelle-entscheidungen-gefragt-201751387.html"
+      "title": "Provinz Gansu: Zahl der Toten bei Erdbeben im Nordwesten Chinas steigt auf 62",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-61-tote-bei-erdbeben-im-nordwesten-chinas-accg-201772754.html"
      },
      {
       "name": "Handelsblatt",
@@ -602,16 +661,16 @@
     ]
    },
    {
-    "title": "Marktbericht: Puma-Aktie bricht ein",
-    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html",
-    "image": "https://images.tagesschau.de/image/6847a12b-5712-440b-9e86-61a6ce0300d1/AAABonQOQIs/AAABnSSvrFg/16x9-big/puma-126.jpg?width=1920",
+    "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+    "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+    "image": "https://images.tagesschau.de/image/566cc412-8755-4cba-b3b6-41c0044a4ba3/AAABoYzxgjY/AAABnSSvrFg/16x9-big/euro-314.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-18T16:56:02+00:00",
+    "time": "2026-12-18T17:24:35+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Marktbericht: Puma-Aktie bricht ein",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html"
+      "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
      },
      {
       "name": "Spiegel",
@@ -620,18 +679,18 @@
      },
      {
       "name": "Zeit Online",
-      "title": "Börsengang in den USA: Anthropic-Aktie rutscht am zweiten Handelstag deutlich ab",
-      "link": "https://www.zeit.de/wirtschaft/2026-11/anthropic-boersengang-ki-unternehmen-aktie-nasdaq"
+      "title": "Arbeitsmarkt: Zahl der Arbeitslosen sinkt leicht",
+      "link": "https://www.zeit.de/wirtschaft/2026-11/arbeitslosenzahlen-arbeitslosenquote-arbeitslosigkeit-bundesagentur-fuer-arbeit-gxe"
      },
      {
       "name": "FAZ",
-      "title": "Deutsche Aktien: Der Dax ist nicht das, was er mal war",
-      "link": "https://www.faz.net/aktuell/finanzen/dax-im-wandel-autoaktien-von-vw-bmw-und-mercedes-auf-dem-rueckzug-accg-201758644.html"
+      "title": "Niedrigerer Ölpreis: Inflation im Euroraum sinkt auf 3,7 Prozent",
+      "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-im-euroraum-sinkt-auf-3-7-prozent-schaltet-die-ezb-jetzt-zurueck-accg-201732940.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Dax aktuell: Dax schließt im Plus – MTU-Aktie sackt ab",
-      "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-mtu-aktie-sackt-ab/100278870.html"
+      "title": "US-Börsen: Wall Street notiert im Plus – Micron-Aktie verliert zweistellig",
+      "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-plus-micron-aktie-verliert-zweistellig/100278991.html"
      }
     ]
    },
@@ -666,40 +725,6 @@
       "name": "Handelsblatt",
       "title": "Sachsen-Anhalt: Landtag in Sachsen-Anhalt beschließt Kündigung des Rundfunkstaatsvertrags",
       "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-landtag-beschliesst-kuendigung-des-rundfunkstaatsvertrags/100278212.html"
-     }
-    ]
-   },
-   {
-    "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-    "image": "https://images.tagesschau.de/image/4cf4840c-717e-4c84-aa75-349ebf656fe6/AAABooRrJQ0/AAABnSSvrFg/16x9-big/schwesig-482.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-18T14:55:02+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Manuela Schwesig: Neue SPD-Vorsitzende soll Kanzlerkandidatin werden",
-      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-neue-spd-vorsitzende-soll-kanzlerkandidatin-werden-a-eab19353-7d47-4c57-b3de-66e55ffb99fa#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "SPD-Führung: SPD mit Heil und Schwesig. Zurück? Oder in die Zukunft?",
-      "link": "https://www.zeit.de/politik/2026-12/spd-fuehrung-manuela-schwesig-hubertus-heil-doppelspitze-nachrichtenpodcast"
-     },
-     {
-      "name": "FAZ",
-      "title": "SPD-Vorsitz: Schwesig und Heil bekennen sich zur Koalition mit der Union",
-      "link": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-und-hubertus-heil-bekennen-sich-zur-koalition-mit-der-union-201789848.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
      }
     ]
    },
@@ -772,6 +797,40 @@
     ]
    },
    {
+    "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+    "image": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-17T15:04:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
+      "link": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
+      "link": "https://www.zeit.de/news/2026-12/16/wer-beerbt-bas-und-klingbeil-an-der-spd-spitze"
+     },
+     {
+      "name": "FAZ",
+      "title": "Schwesigs Kurs: Erst kommt die SPD, dann die Koalition",
+      "link": "https://www.faz.net/aktuell/politik/inland/schwesigs-kurs-erst-kommt-die-spd-dann-die-koalition-201784780.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
+     }
+    ]
+   },
+   {
     "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
     "image": "https://images.tagesschau.de/image/8a94af37-277e-41ed-8ebf-02ee0ad50a29/AAABooK2mlU/AAABnSSvrFg/16x9-big/google-gemini-100.jpg?width=1920",
@@ -802,40 +861,6 @@
       "name": "Handelsblatt",
       "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in US-Schulen",
       "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
-     }
-    ]
-   },
-   {
-    "title": "Nach G20-Gipfel in Miami: Kritik an Abschlusserklärung",
-    "link": "https://www.tagesschau.de/video/video-1702284.html",
-    "image": "https://images.tagesschau.de/image/412f6237-f642-470c-a305-460be20e9071/AAABon-WAEg/AAABnSSvrFg/16x9-big/trump-5486.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-17T05:05:05+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Nach G20-Gipfel in Miami: Kritik an Abschlusserklärung",
-      "link": "https://www.tagesschau.de/video/video-1702284.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
-      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "G20-Gipfel in Miami: Donald Trump und wie er die Welt ordnet",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-donald-trump-wahlkampf-praesidentschaft-2028-ok-america"
-     },
-     {
-      "name": "FAZ",
-      "title": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
-      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Putin nimmt nicht an G20-Gipfel Mitte Dezember in den USA teil",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-nimmt-nicht-an-g20-gipfel-in-den-usa-teil/27982126.html"
      }
     ]
    },
@@ -969,20 +994,6 @@
      ]
     },
     {
-     "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T07:16:35+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5"
-      }
-     ]
-    },
-    {
      "title": "Quirion setzt bei der Depoteröffnung per App auf Fourthline als Identifikationsdienst",
      "link": "https://www.it-finanzmagazin.de/identitaetspruefung-depoteroeffnung-quirion-256073/",
      "image": "",
@@ -993,6 +1004,20 @@
        "name": "IT-Finanzmagazin",
        "title": "Quirion setzt bei der Depoteröffnung per App auf Fourthline als Identifikationsdienst",
        "link": "https://www.it-finanzmagazin.de/identitaetspruefung-depoteroeffnung-quirion-256073/"
+      }
+     ]
+    },
+    {
+     "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-18T07:16:35+00:00",
+     "sources": [
+      {
+       "name": "Finanz-Szene",
+       "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5"
       }
      ]
     },
@@ -1021,34 +1046,6 @@
        "name": "Payment & Banking",
        "title": "Spiko: Cash Management für Unternehmen | Fintech Podcast",
        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0UlhPOURsYzdmemRxZW1OSFdCbjFEcHlYcUhMTWtoanJmVVQtOVZ0c1ZsNXVEUWE0YUJKbmw0anJSQmlSYlVUdFd4VlFUR0dpV1VjenRHUm5kcXlXRTFIOUFDYVdTVE9rTW9UaXkzTnk3WnhLeDNr?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Deutsche Banken bilden gemessen an den NPLs weiterhin eher wenig Risikovorsorge",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2VxSnRQZElRanRHTDlUU0x0ZmsxZTcxUnYyNEN2SkRYbmZDWWVyQlFoVy0zQlJIUDh2R2lOWGVlQTVvd0g0MEJjc3djSHBZYkl6d0UwTTlBSEtFb3VqYTM5TXBfWjZDSzlLWTBWNlZkVUUxajVSTUxUMy03UjduZnNxY3dHSUNCS05HUTRGRHh6N2lKQkR0TVNLUncxQ2JSMkREVjlCMm11THBDLVBHcmlB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T04:08:51+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Deutsche Banken bilden gemessen an den NPLs weiterhin eher wenig Risikovorsorge",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2VxSnRQZElRanRHTDlUU0x0ZmsxZTcxUnYyNEN2SkRYbmZDWWVyQlFoVy0zQlJIUDh2R2lOWGVlQTVvd0g0MEJjc3djSHBZYkl6d0UwTTlBSEtFb3VqYTM5TXBfWjZDSzlLWTBWNlZkVUUxajVSTUxUMy03UjduZnNxY3dHSUNCS05HUTRGRHh6N2lKQkR0TVNLUncxQ2JSMkREVjlCMm11THBDLVBHcmlB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "\"Filialbanken können heutzutage nicht mehr so tun, als gäbe es keine ETFs\"",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1ZITXQ4b1hUbWg1OWxaRHFlcTRtbkpuc2h4ZllQVmh2LWYwYUpzOHdsdjZXTlZ1bGhPR2toaDZXbktTR1R3LUtiUjdRSHlWU2xlbVNPY3RxbWhScDdISDBMSlFRWGMtc0RfV2xTSUZBWmtyaWprUmhxR1RVLXZKUEtScUIzWWVlbWFlblR6aU53TEZKMVMtOGMyYlV4VXBXaFgtRmdDWE1RZl9iX3dqMHdkUW9RVzl2aGJvZThKVHE?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T04:07:37+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "\"Filialbanken können heutzutage nicht mehr so tun, als gäbe es keine ETFs\"",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1ZITXQ4b1hUbWg1OWxaRHFlcTRtbkpuc2h4ZllQVmh2LWYwYUpzOHdsdjZXTlZ1bGhPR2toaDZXbktTR1R3LUtiUjdRSHlWU2xlbVNPY3RxbWhScDdISDBMSlFRWGMtc0RfV2xTSUZBWmtyaWprUmhxR1RVLXZKUEtScUIzWWVlbWFlblR6aU53TEZKMVMtOGMyYlV4VXBXaFgtRmdDWE1RZl9iX3dqMHdkUW9RVzl2aGJvZThKVHE?oc=5"
       }
      ]
     }
@@ -1397,15 +1394,15 @@
     },
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGprcmhpWVVVRzdOVFdja0ZpQUFud3ZDVk5NOTJEaDN2MGhtUy1sUUNuOGh4WUxXZFo5QnlLQ2MxbjV5bDREdHI3R0xmZ1gwdTR1c0JuQ0JLNnpIQXp2QW1hMzlTUm1UcGJvTTVsZlBwOTNVYk1peWd0Y2l5bkdwTEdVVmpybWhtSzN0Nm5uX3N6OWNFSi16bXVzRWhQV1U?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnNseFBMemFiX001Z3QyaUd4NS1yWjhndGhKdHNJY19TTVhXUlYteGFPTktTcGhHNl8tWEJFaDVhU0p6SmVVUG5UWXBidXF3NDZoQmhkelNGOTQ0NkhTQ3ZDcGloM1pWSHhXc3FIbUtITWR0cWFNU21zaEJ6RVlRNTdmTWtQNmNQUEFLTDlMZkhQV2RucEFjS29DTmozdlk?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-18T19:55:22+00:00",
+     "time": "2026-12-19T03:55:27+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGprcmhpWVVVRzdOVFdja0ZpQUFud3ZDVk5NOTJEaDN2MGhtUy1sUUNuOGh4WUxXZFo5QnlLQ2MxbjV5bDREdHI3R0xmZ1gwdTR1c0JuQ0JLNnpIQXp2QW1hMzlTUm1UcGJvTTVsZlBwOTNVYk1peWd0Y2l5bkdwTEdVVmpybWhtSzN0Nm5uX3N6OWNFSi16bXVzRWhQV1U?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnNseFBMemFiX001Z3QyaUd4NS1yWjhndGhKdHNJY19TTVhXUlYteGFPTktTcGhHNl8tWEJFaDVhU0p6SmVVUG5UWXBidXF3NDZoQmhkelNGOTQ0NkhTQ3ZDcGloM1pWSHhXc3FIbUtITWR0cWFNU21zaEJ6RVlRNTdmTWtQNmNQUEFLTDlMZkhQV2RucEFjS29DTmozdlk?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
@@ -1471,6 +1468,36 @@
      "title_orig": "RBI pilots stablecoin cross-border payments with Infobip"
     },
     {
+     "title": "Aplazo sagt, dass BNPL in Mexiko formelle Kredite ermöglicht",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzVoNGhoZkVKOTdwVGpXYnNUZWdMYWRmM1ZNUXlLcTdrM3VyaWxnckE3ZWdMbjB4MkpIS2NBODFQYlVoMHk0QVl5ZDJzVDRNWXI1LUNmN2VOb2JVWHZNV3BkZmVITm9pOF9XS1FpMjV5WEpGaU9qeXZ5VzBHUU5PYkdqRU5WQjFuSXdXaldOWWQ5MUp1dWQycXVuenpOQUZqSEE?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-18T16:10:43+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Aplazo says BNPL is opening formal credit in Mexico",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzVoNGhoZkVKOTdwVGpXYnNUZWdMYWRmM1ZNUXlLcTdrM3VyaWxnckE3ZWdMbjB4MkpIS2NBODFQYlVoMHk0QVl5ZDJzVDRNWXI1LUNmN2VOb2JVWHZNV3BkZmVITm9pOF9XS1FpMjV5WEpGaU9qeXZ5VzBHUU5PYkdqRU5WQjFuSXdXaldOWWQ5MUp1dWQycXVuenpOQUZqSEE?oc=5"
+      }
+     ],
+     "title_orig": "Aplazo says BNPL is opening formal credit in Mexico"
+    },
+    {
+     "title": "telebirr führt virtuelle Mastercard und Pay Local ein",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFkxa0VtYnRzWDhRcm4yRzVwSnBQTUxvWDAzOHR2eHBqZVdYUzhIRU5XbzB0VXVFZ1RoeHd2Rzd2bVN0NUNYbl90VWZqR1ZxdER1LTE0ZWZ1SG1jcC1FSThKR3lyaElUQnVSZWZmUGVHNnB0eHUwaFM2Rmk1U29zellLeEtXRzJEckE2SWhZdU9PZVRJZ1NPY1Y5aUxuVWNKV2lXbEU5RGZYdw?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-18T16:10:43+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "telebirr adds Mastercard virtual card and Pay Local",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFkxa0VtYnRzWDhRcm4yRzVwSnBQTUxvWDAzOHR2eHBqZVdYUzhIRU5XbzB0VXVFZ1RoeHd2Rzd2bVN0NUNYbl90VWZqR1ZxdER1LTE0ZWZ1SG1jcC1FSThKR3lyaElUQnVSZWZmUGVHNnB0eHUwaFM2Rmk1U29zellLeEtXRzJEckE2SWhZdU9PZVRJZ1NPY1Y5aUxuVWNKV2lXbEU5RGZYdw?oc=5"
+      }
+     ],
+     "title_orig": "telebirr adds Mastercard virtual card and Pay Local"
+    },
+    {
      "title": "AppZen erweitert Vereinbarung mit Mastercard für die Prüfung von Kartenausgaben mittels KI",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakVkZnU4R1BPWDB1ak9mSkNvQ1pBSHo5VFU2eUxLTm9lZ2paVzJfbmpBSzljazZLSjFwLU5XWWxlQjNXVTZidnNmVThyS2Itd3NkNlY1NFRiT2FIUm1xaFdLT2lGMEtMVmpJZUM1dFdpWGI3MXc3VHpoT19tb0JVaExOMmx3OFNqa1V3azMxTkRubFJiY01acGV6dzUzU2ZabjNN?oc=5",
      "image": "",
@@ -1499,36 +1526,6 @@
       }
      ],
      "title_orig": "Authvia names Full Commerce Solutions preferred Odoo partner"
-    },
-    {
-     "title": "Squarespace fügt dem Guthaben mit Stripe Bareinzahlungen hinzu",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0Ytb1pQUXYyWmk5a0RIZlJPWXFYTGkzbkhlWTJjbXVZNjBZVE1kOUxBcXBNTklyZGhGUXd0X2YweDFXYVpaMzFpNVhfM0xLV2JteEZtenpRbm04STAyOVFTUE11aDMyejR6YldVbTBQMEFsbGxTeTRYU0o0TUN5eW9yT0Rlc0hPdktEcG5tZmlQeWE1eGpWZTZCMUIwMFk?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T15:54:11+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Squarespace adds cash deposits to Balance with Stripe",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0Ytb1pQUXYyWmk5a0RIZlJPWXFYTGkzbkhlWTJjbXVZNjBZVE1kOUxBcXBNTklyZGhGUXd0X2YweDFXYVpaMzFpNVhfM0xLV2JteEZtenpRbm04STAyOVFTUE11aDMyejR6YldVbTBQMEFsbGxTeTRYU0o0TUN5eW9yT0Rlc0hPdktEcG5tZmlQeWE1eGpWZTZCMUIwMFk?oc=5"
-      }
-     ],
-     "title_orig": "Squarespace adds cash deposits to Balance with Stripe"
-    },
-    {
-     "title": "Precise Biometrics bringt aktualisierten PQC-fähigen FPC AllKey Ultra auf den Markt",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdueUpiQjN6aUl5aGp1WVltSjd6Z0hXbURjR2w3WEtsTjhCZ3dwd3g0Wm1vUmhNWldMMkhwMjBxMHBMY240SDBqei15QmxfM2xvZkV2TDhsVkhBVkozd05BT1pLVnVndXNlWUhIVG9kTlFRZG1Ma0FJV29JcWhkOTFfcTdtZ2xBVlotYUlhdWRKYkVqZzVBaFk0SWZEOUZhWDJYbWlVOGhtUy12U1E?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T15:43:35+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Precise Biometrics launches updated PQC-ready FPC AllKey Ultra",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdueUpiQjN6aUl5aGp1WVltSjd6Z0hXbURjR2w3WEtsTjhCZ3dwd3g0Wm1vUmhNWldMMkhwMjBxMHBMY240SDBqei15QmxfM2xvZkV2TDhsVkhBVkozd05BT1pLVnVndXNlWUhIVG9kTlFRZG1Ma0FJV29JcWhkOTFfcTdtZ2xBVlotYUlhdWRKYkVqZzVBaFk0SWZEOUZhWDJYbWlVOGhtUy12U1E?oc=5"
-      }
-     ],
-     "title_orig": "Precise Biometrics launches updated PQC-ready FPC AllKey Ultra"
     }
    ],
    "7d": [
@@ -1694,30 +1691,30 @@
     },
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGprcmhpWVVVRzdOVFdja0ZpQUFud3ZDVk5NOTJEaDN2MGhtUy1sUUNuOGh4WUxXZFo5QnlLQ2MxbjV5bDREdHI3R0xmZ1gwdTR1c0JuQ0JLNnpIQXp2QW1hMzlTUm1UcGJvTTVsZlBwOTNVYk1peWd0Y2l5bkdwTEdVVmpybWhtSzN0Nm5uX3N6OWNFSi16bXVzRWhQV1U?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnNseFBMemFiX001Z3QyaUd4NS1yWjhndGhKdHNJY19TTVhXUlYteGFPTktTcGhHNl8tWEJFaDVhU0p6SmVVUG5UWXBidXF3NDZoQmhkelNGOTQ0NkhTQ3ZDcGloM1pWSHhXc3FIbUtITWR0cWFNU21zaEJ6RVlRNTdmTWtQNmNQUEFLTDlMZkhQV2RucEFjS29DTmozdlk?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-18T19:55:22+00:00",
+     "time": "2026-12-19T03:55:27+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGprcmhpWVVVRzdOVFdja0ZpQUFud3ZDVk5NOTJEaDN2MGhtUy1sUUNuOGh4WUxXZFo5QnlLQ2MxbjV5bDREdHI3R0xmZ1gwdTR1c0JuQ0JLNnpIQXp2QW1hMzlTUm1UcGJvTTVsZlBwOTNVYk1peWd0Y2l5bkdwTEdVVmpybWhtSzN0Nm5uX3N6OWNFSi16bXVzRWhQV1U?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnNseFBMemFiX001Z3QyaUd4NS1yWjhndGhKdHNJY19TTVhXUlYteGFPTktTcGhHNl8tWEJFaDVhU0p6SmVVUG5UWXBidXF3NDZoQmhkelNGOTQ0NkhTQ3ZDcGloM1pWSHhXc3FIbUtITWR0cWFNU21zaEJ6RVlRNTdmTWtQNmNQUEFLTDlMZkhQV2RucEFjS29DTmozdlk?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
     },
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTZBQU5Wd2JzQkhkZngwaWZRSGJNV1RzdGZ0M013VEpIdVdkQUpVdVJ5WnUwYjFmZ3UyTmd4amNfRjN1VUdZeEpSZUFSZjFKSndmQ3VBUVJra0FxSjVTNjBicUhpNUh6RmJ1TGhCWmR4YVJVdkFuRm0tSFVMUEJoaXdVUjFuc2dqWnV4Q1Z6dTZqU0g1XzZIeUdHQ1dwalE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk5mMUIwYzRoSFlIU3VzX2k4aS1VSmdMUG5RbzZvOTdXNjlsOFV5Y3F2VjZVdW1mYnlWMVVXc0xEOVpaOUpPNDRIdllUYkJwQVBBelFYRVgwWG9Vb0p4N1Uxb0FUV3p4WXNEX3dxZkg5ejYzTS1tY2l1YkFzSmdJUzB5LTdocDFtWlVyaVJiM0szX2txeWpQWVJFNmlaZFE?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-18T19:16:15+00:00",
+     "time": "2026-12-19T02:38:58+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTZBQU5Wd2JzQkhkZngwaWZRSGJNV1RzdGZ0M013VEpIdVdkQUpVdVJ5WnUwYjFmZ3UyTmd4amNfRjN1VUdZeEpSZUFSZjFKSndmQ3VBUVJra0FxSjVTNjBicUhpNUh6RmJ1TGhCWmR4YVJVdkFuRm0tSFVMUEJoaXdVUjFuc2dqWnV4Q1Z6dTZqU0g1XzZIeUdHQ1dwalE?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk5mMUIwYzRoSFlIU3VzX2k4aS1VSmdMUG5RbzZvOTdXNjlsOFV5Y3F2VjZVdW1mYnlWMVVXc0xEOVpaOUpPNDRIdllUYkJwQVBBelFYRVgwWG9Vb0p4N1Uxb0FUV3p4WXNEX3dxZkg5ejYzTS1tY2l1YkFzSmdJUzB5LTdocDFtWlVyaVJiM0szX2txeWpQWVJFNmlaZFE?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
@@ -1750,6 +1747,26 @@
      "title_orig": "CBI, Bancomat and Nexi to build Italian digital euro infrastructure"
     },
     {
+     "title": "RBI testet grenzüberschreitende Stablecoin-Zahlungen mit Infobip",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT05YY2N2V2ZxcWkyY0I2czFWNGN4QmFXRm5qbmdPbUY1WV9WTVotbHRILTlDTnpYYUZhWndNMmhJNkhvMHd6bk9mTVdOU2VEbzJnblptUmJDZkNNWWk2Yi04NEVIRW5mNWFHQ3l2YzRLZG5aOG1EclNheUJqTjFjUWkxdnNMbUNGWjdvd1J2NDd6QllQR0JHeXVNWm5KZkd5eDJWUGpyeHg?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-18T16:10:43+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "RBI pilots stablecoin cross-border payments with Infobip",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT05YY2N2V2ZxcWkyY0I2czFWNGN4QmFXRm5qbmdPbUY1WV9WTVotbHRILTlDTnpYYUZhWndNMmhJNkhvMHd6bk9mTVdOU2VEbzJnblptUmJDZkNNWWk2Yi04NEVIRW5mNWFHQ3l2YzRLZG5aOG1EclNheUJqTjFjUWkxdnNMbUNGWjdvd1J2NDd6QllQR0JHeXVNWm5KZkd5eDJWUGpyeHg?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "SFF 2026: AI agents enter the cross-border payments market",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWFNand1QmZVYlpVSWNLZG15ckkyakF1Nk0zM2REcW5rUm1TTzNiVFZ1dVJfMXI2b3EzNWtYNWF2RWpZVVd1cnpzemFmXzZOT0RRWTBHQlQ0bDJ6cmRfbnNVQXRvV0ROQVoya0RvU2NKT2JVZEJkbEZGaXVEcHV1VUQ3ZU9WR1VJazZRbEJ0S1IxUmg5dDdDUEtwV21ycWJBOU1rZw?oc=5"
+      }
+     ],
+     "title_orig": "RBI pilots stablecoin cross-border payments with Infobip"
+    },
+    {
      "title": "Robinhood beantragt bei der OCC eine nationale Banklizenz für Treuhandbanken",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5",
      "image": "",
@@ -1770,26 +1787,6 @@
      "title_orig": "Robinhood files for OCC national trust bank charter"
     },
     {
-     "title": "Zand und Pyypl arbeiten bei grenzüberschreitenden Zahlungen in den VAE zusammen",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxtRW05UXJTdlgyZDl1OVlCLUoxdzJRbDZBaXBwVWJRLWk4eExqMEVMQWZGdF9aRHdqeGUzRDlxdTZpaGZhZTNNLWlZbFFPaWd1Mnd0YXZvV1hyLWdIQlowRnlxOGxldmpxYkRVVDNlcjRmbFFuUzZLWFR6Rzl6eV9yZzdBcnB4VEZJRDNESzE5eWotbVdnNV8tUzg3c01u?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-16T11:29:20+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Zand and Pyypl partner on UAE cross-border payments",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxtRW05UXJTdlgyZDl1OVlCLUoxdzJRbDZBaXBwVWJRLWk4eExqMEVMQWZGdF9aRHdqeGUzRDlxdTZpaGZhZTNNLWlZbFFPaWd1Mnd0YXZvV1hyLWdIQlowRnlxOGxldmpxYkRVVDNlcjRmbFFuUzZLWFR6Rzl6eV9yZzdBcnB4VEZJRDNESzE5eWotbVdnNV8tUzg3c01u?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "SFF 2026: AI agents enter the cross-border payments market",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWFNand1QmZVYlpVSWNLZG15ckkyakF1Nk0zM2REcW5rUm1TTzNiVFZ1dVJfMXI2b3EzNWtYNWF2RWpZVVd1cnpzemFmXzZOT0RRWTBHQlQ0bDJ6cmRfbnNVQXRvV0ROQVoya0RvU2NKT2JVZEJkbEZGaXVEcHV1VUQ3ZU9WR1VJazZRbEJ0S1IxUmg5dDdDUEtwV21ycWJBOU1rZw?oc=5"
-      }
-     ],
-     "title_orig": "Zand and Pyypl partner on UAE cross-border payments"
-    },
-    {
      "title": "Prognosen zu Zahlungen im Jahr 2027: Was KMU im Vereinigten Königreich wissen müssen",
      "link": "https://www.finextra.com/blogposting/33826/2027-payments-predictions-what-uk-smes-need-to-know?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
@@ -1808,26 +1805,6 @@
       }
      ],
      "title_orig": "2027 payments predictions: what UK SMEs need to know"
-    },
-    {
-     "title": "Tampa Bay Federal Credit Union entscheidet sich für die Plattform von Alkami",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaC16QXFYZmowc0RSWXZPY3RXWXlKTXVwWkQwRmgxbkE5NnQ5YTBtVVg3eXBjSjhsZ3hjWG4yRG5VY0k3MS1UektXc0dETmV3UFAyZXk4dXFmNXN3UWdQaWo0ZzFjZWFRa0R0QWhLX0FqYVJ3OUN2VTYwRGVhS3ctMV9FTzJZUEVDeWV3LUJmbFdzWGU5bUVvVnVjZ0tBNDRMOG9z?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-17T15:44:22+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Tampa Bay Federal Credit Union picks Alkami platform",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaC16QXFYZmowc0RSWXZPY3RXWXlKTXVwWkQwRmgxbkE5NnQ5YTBtVVg3eXBjSjhsZ3hjWG4yRG5VY0k3MS1UektXc0dETmV3UFAyZXk4dXFmNXN3UWdQaWo0ZzFjZWFRa0R0QWhLX0FqYVJ3OUN2VTYwRGVhS3ctMV9FTzJZUEVDeWV3LUJmbFdzWGU5bUVvVnVjZ0tBNDRMOG9z?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "Tampa Bay Federal Credit Union taps Alkami for digital banking upgrade",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFo0UmNrN3ZHWlBwcUl5ZTBxa3V3Q1FiM1FnMVFvR2ZBVTVQSzlBSFkxdjEtSE5qYUlNOFlkRk41UGNJVXdKb2RZTXRGZklVbm93NzlrS0FvMEZLYmRhNGc4Y3ZPb1FCR0UyYWNjcG1lXzBfOHV1Q2xMWnN5NmVnRGhaZDc4Z29wemFiVV9OcUVHbk1SYjAyVDVORnY4cGtMTnM2VGxIUkdHS1dzWVE?oc=5"
-      }
-     ],
-     "title_orig": "Tampa Bay Federal Credit Union picks Alkami platform"
     },
     {
      "title": "Umnia Bank setzt auf Atos und Backbase für digitales Banking",
@@ -1868,6 +1845,26 @@
       }
      ],
      "title_orig": "OceanFirst Bank picks FIS for commercial loan servicing"
+    },
+    {
+     "title": "Tampa Bay Federal Credit Union entscheidet sich für die Plattform von Alkami",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaC16QXFYZmowc0RSWXZPY3RXWXlKTXVwWkQwRmgxbkE5NnQ5YTBtVVg3eXBjSjhsZ3hjWG4yRG5VY0k3MS1UektXc0dETmV3UFAyZXk4dXFmNXN3UWdQaWo0ZzFjZWFRa0R0QWhLX0FqYVJ3OUN2VTYwRGVhS3ctMV9FTzJZUEVDeWV3LUJmbFdzWGU5bUVvVnVjZ0tBNDRMOG9z?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-17T15:44:22+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Tampa Bay Federal Credit Union picks Alkami platform",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaC16QXFYZmowc0RSWXZPY3RXWXlKTXVwWkQwRmgxbkE5NnQ5YTBtVVg3eXBjSjhsZ3hjWG4yRG5VY0k3MS1UektXc0dETmV3UFAyZXk4dXFmNXN3UWdQaWo0ZzFjZWFRa0R0QWhLX0FqYVJ3OUN2VTYwRGVhS3ctMV9FTzJZUEVDeWV3LUJmbFdzWGU5bUVvVnVjZ0tBNDRMOG9z?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "Tampa Bay Federal Credit Union taps Alkami for digital banking upgrade",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFo0UmNrN3ZHWlBwcUl5ZTBxa3V3Q1FiM1FnMVFvR2ZBVTVQSzlBSFkxdjEtSE5qYUlNOFlkRk41UGNJVXdKb2RZTXRGZklVbm93NzlrS0FvMEZLYmRhNGc4Y3ZPb1FCR0UyYWNjcG1lXzBfOHV1Q2xMWnN5NmVnRGhaZDc4Z29wemFiVV9OcUVHbk1SYjAyVDVORnY4cGtMTnM2VGxIUkdHS1dzWVE?oc=5"
+      }
+     ],
+     "title_orig": "Tampa Bay Federal Credit Union picks Alkami platform"
     },
     {
      "title": "Circle beantragt VASP-Lizenz für Brasilien und plant Büro in São Paulo",
@@ -1934,6 +1931,111 @@
   "world": {
    "24h": [
     {
+     "title": "Uber und Illumia ermöglichen es Studierenden, Campus-Guthaben für Mahlzeiten und Fahrten auszugeben",
+     "link": "https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Uber-Eats.jpg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-19T01:26:30+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides",
+       "link": "https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/"
+      }
+     ],
+     "title_orig": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides"
+    },
+    {
+     "title": "Amazon setzt auf Zipline, um Drohnenlieferungen ab 2027 auszuweiten",
+     "link": "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Amazon.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-19T01:07:57+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
+       "link": "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/"
+      }
+     ],
+     "title_orig": "Amazon Taps Zipline to Scale Drone Deliveries in 2027"
+    },
+    {
+     "title": "Wie 2026 B2B-Zahlungen in ein Vertriebsgeschäft verwandelt hat",
+     "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/b2b-payments-international-business.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-19T00:44:55+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+       "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/"
+      }
+     ],
+     "title_orig": "How 2026 Turned B2B Payments Into a Distribution Business"
+    },
+    {
+     "title": "Fiserv gründet eine Sicherheitsabteilung, um Banken bei der Bekämpfung von Cybersicherheitsbedrohungen zu unterstützen",
+     "link": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Fiserv.png?w=457&quality=82",
+     "n_sources": 1,
+     "time": "2026-12-18T23:41:06+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats",
+       "link": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/"
+      }
+     ],
+     "title_orig": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats"
+    },
+    {
+     "title": "Forscher stellt fest, dass herkömmliche Computer eines Tages die Internetverschlüsselung bedrohen könnten",
+     "link": "https://www.pymnts.com/cybersecurity/2026/researcher-finds-traditional-computers-could-one-day-threaten-internet-encryption/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/03/cybersecurity-cyberattack-security-fraud.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-18T22:52:45+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Researcher Finds Traditional Computers Could One Day Threaten Internet Encryption",
+       "link": "https://www.pymnts.com/cybersecurity/2026/researcher-finds-traditional-computers-could-one-day-threaten-internet-encryption/"
+      }
+     ],
+     "title_orig": "Researcher Finds Traditional Computers Could One Day Threaten Internet Encryption"
+    },
+    {
+     "title": "Die Verbreitung von Stablecoins schafft neue Geschäftsmöglichkeiten für Spezialisten für Finanzkriminalität",
+     "link": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2025/09/stablecoins.jpg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-18T22:32:45+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
+       "link": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/"
+      }
+     ],
+     "title_orig": "Stablecoin Expansion Creates New Business for Financial Crime Specialists"
+    },
+    {
+     "title": "Warner Bros. Discovery überträgt Rechnungsfehler an sieben KI-Agenten",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Warner-Bros.-Discovery.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-18T22:03:52+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/"
+      }
+     ],
+     "title_orig": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents"
+    },
+    {
      "title": "Zahl der kostenpflichtigen Microsoft-Copilot-Lizenzen sinkt auf Rekordtief",
      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Microsoft-Copilot.jpeg?w=457",
@@ -1977,111 +2079,6 @@
       }
      ],
      "title_orig": "Stripe Lets AI Shopping Agents Take a Cut of Sales"
-    },
-    {
-     "title": "Citigroup erwartet für 2027 keine Nettozuflüsse bei Krypto-ETFs",
-     "link": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2021/10/bitcoin-etf.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T19:23:54+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
-       "link": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/"
-      }
-     ],
-     "title_orig": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027"
-    },
-    {
-     "title": "Bunq erhält grünes Licht von den Aufsichtsbehörden in Kanada",
-     "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T18:49:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Bunq wins regulatory green light in Canada",
-       "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed"
-      }
-     ],
-     "title_orig": "Bunq wins regulatory green light in Canada"
-    },
-    {
-     "title": "Mitarbeiter der SEC sagen, dass einige Krypto-Kreditpools nicht unter die Wertpapiergesetze fallen",
-     "link": "https://www.pymnts.com/cryptocurrency/2026/sec-staff-says-some-crypto-lending-pools-fall-outside-securities-laws/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SEC-Securities-and-Exchange-Commission.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T18:39:22+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws",
-       "link": "https://www.pymnts.com/cryptocurrency/2026/sec-staff-says-some-crypto-lending-pools-fall-outside-securities-laws/"
-      }
-     ],
-     "title_orig": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws"
-    },
-    {
-     "title": "Anthropic fügt Claude Diktier- und Live-Übersetzungsfunktionen hinzu",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/09/one-Claude-Anthropic.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T18:35:42+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Anthropic Adds Dictation and Live Translation Features to Claude",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/"
-      }
-     ],
-     "title_orig": "Anthropic Adds Dictation and Live Translation Features to Claude"
-    },
-    {
-     "title": "Kreditgenossenschaften wollen die Kosten für tokenisierte Einlagen teilen",
-     "link": "https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/credit-unions-tokenized-deposits.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T17:56:54+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Credit Unions Look to Share the Cost of Tokenized Deposits",
-       "link": "https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/"
-      }
-     ],
-     "title_orig": "Credit Unions Look to Share the Cost of Tokenized Deposits"
-    },
-    {
-     "title": "Hat Ihre Branche eine eigene Zentralbank?",
-     "link": "https://www.pymnts.com/news/b2b-payments/2026/does-your-industry-have-its-own-central-bank/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/balance-sheet-B2B-payments.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T17:13:48+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Does Your Industry Have Its Own Central Bank?",
-       "link": "https://www.pymnts.com/news/b2b-payments/2026/does-your-industry-have-its-own-central-bank/"
-      }
-     ],
-     "title_orig": "Does Your Industry Have Its Own Central Bank?"
-    },
-    {
-     "title": "Meta zielt mit der Einführung von Muse for Enterprise im Jahr 2027 auf Großunternehmen ab",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Meta-digital-transformation.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-18T17:03:27+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Meta Targets Big Business With 2027 Muse for Enterprise Launch",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/"
-      }
-     ],
-     "title_orig": "Meta Targets Big Business With 2027 Muse for Enterprise Launch"
     }
    ],
    "7d": [
@@ -2191,79 +2188,79 @@
      "title_orig": "Robinhood files for OCC national trust bank charter in crypto custody move"
     },
     {
-     "title": "Zahl der kostenpflichtigen Microsoft-Copilot-Lizenzen sinkt auf Rekordtief",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Microsoft-Copilot.jpeg?w=457",
+     "title": "Uber und Illumia ermöglichen es Studierenden, Campus-Guthaben für Mahlzeiten und Fahrten auszugeben",
+     "link": "https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Uber-Eats.jpg?w=457",
      "n_sources": 1,
-     "time": "2026-12-18T21:24:35+00:00",
+     "time": "2026-12-19T01:26:30+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Microsoft Copilot Paid Seat Growth Hits Record Low",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/"
+       "title": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides",
+       "link": "https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/"
       }
      ],
-     "title_orig": "Microsoft Copilot Paid Seat Growth Hits Record Low"
+     "title_orig": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides"
     },
     {
-     "title": "Europäische Neobank Bunq erhält kanadische Lizenzen, um grenzüberschreitende Nutzer anzusprechen",
-     "link": "https://www.pymnts.com/news/banking/2026/european-neobank-bunq-secures-canadian-licenses-to-target-cross-border-users/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Bunq-Canada-licenses.jpeg?w=457",
+     "title": "Amazon setzt auf Zipline, um Drohnenlieferungen ab 2027 auszuweiten",
+     "link": "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Amazon.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-18T20:58:45+00:00",
+     "time": "2026-12-19T01:07:57+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "European Neobank Bunq Secures Canadian Licenses to Target Cross-Border Users",
-       "link": "https://www.pymnts.com/news/banking/2026/european-neobank-bunq-secures-canadian-licenses-to-target-cross-border-users/"
+       "title": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
+       "link": "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/"
       }
      ],
-     "title_orig": "European Neobank Bunq Secures Canadian Licenses to Target Cross-Border Users"
+     "title_orig": "Amazon Taps Zipline to Scale Drone Deliveries in 2027"
     },
     {
-     "title": "Stripe lässt KI-Shopping-Agenten an den Verkäufen partizipieren",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-agentic-commerce.jpeg?w=457",
+     "title": "Wie 2026 B2B-Zahlungen in ein Vertriebsgeschäft verwandelt hat",
+     "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/b2b-payments-international-business.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-18T19:53:01+00:00",
+     "time": "2026-12-19T00:44:55+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/"
+       "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+       "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/"
       }
      ],
-     "title_orig": "Stripe Lets AI Shopping Agents Take a Cut of Sales"
+     "title_orig": "How 2026 Turned B2B Payments Into a Distribution Business"
     },
     {
-     "title": "Citigroup erwartet für 2027 keine Nettozuflüsse bei Krypto-ETFs",
-     "link": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2021/10/bitcoin-etf.jpg?w=457",
+     "title": "Fiserv gründet eine Sicherheitsabteilung, um Banken bei der Bekämpfung von Cybersicherheitsbedrohungen zu unterstützen",
+     "link": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Fiserv.png?w=457&quality=82",
      "n_sources": 1,
-     "time": "2026-12-18T19:23:54+00:00",
+     "time": "2026-12-18T23:41:06+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
-       "link": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/"
+       "title": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats",
+       "link": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/"
       }
      ],
-     "title_orig": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027"
+     "title_orig": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats"
     },
     {
-     "title": "Bunq erhält grünes Licht von den Aufsichtsbehörden in Kanada",
-     "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
+     "title": "Forscher stellt fest, dass herkömmliche Computer eines Tages die Internetverschlüsselung bedrohen könnten",
+     "link": "https://www.pymnts.com/cybersecurity/2026/researcher-finds-traditional-computers-could-one-day-threaten-internet-encryption/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/03/cybersecurity-cyberattack-security-fraud.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-18T18:49:00+00:00",
+     "time": "2026-12-18T22:52:45+00:00",
      "sources": [
       {
-       "name": "Finextra",
-       "title": "Bunq wins regulatory green light in Canada",
-       "link": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "name": "PYMNTS",
+       "title": "Researcher Finds Traditional Computers Could One Day Threaten Internet Encryption",
+       "link": "https://www.pymnts.com/cybersecurity/2026/researcher-finds-traditional-computers-could-one-day-threaten-internet-encryption/"
       }
      ],
-     "title_orig": "Bunq wins regulatory green light in Canada"
+     "title_orig": "Researcher Finds Traditional Computers Could One Day Threaten Internet Encryption"
     }
    ],
    "30d": [
@@ -2368,44 +2365,24 @@
      "title_orig": "Fed finalises rule for FedNow cross-border payments"
     },
     {
-     "title": "Kalifornien verhängt Geldbuße von 2,7 Mio. $ gegen Afterpay",
-     "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
-     "image": "https://imgproxy.divecdn.com/NCl1QWJhqqjLJQFn6YLcA_xvw6eShCWjZMKAOfrXGK8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hZnRlcnBheS1sb2dvLWhvbGRpbmctcGhvbmUtc2NhbGVkLmpwZWc=.webp",
+     "title": "Wie sich B2B-Zahlungen entwickeln",
+     "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
+     "image": "https://imgproxy.divecdn.com/DCow0eW42v3OIo8MJPwNQLgwJmXD6l3iWOz9ztCWsUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4MDc3MzQ2X3B0Q2Z4aVcuanBn.webp",
      "n_sources": 2,
-     "time": "2026-12-18T03:01:03+00:00",
+     "time": "2026-12-19T00:44:55+00:00",
      "sources": [
       {
        "name": "Payments Dive",
-       "title": "California fines Afterpay $2.7M",
-       "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/"
+       "title": "How B2B payments are evolving",
+       "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/"
       },
       {
        "name": "PYMNTS",
-       "title": "Justice Department Fines Block $964 Million for Cash App Compliance Failures",
-       "link": "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures/"
+       "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+       "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/"
       }
      ],
-     "title_orig": "California fines Afterpay $2.7M"
-    },
-    {
-     "title": "Der End-to-End-Test für tokenisierte Einlagen",
-     "link": "https://www.finextra.com/blogposting/33526/the-end-to-end-test-for-tokenized-deposits?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/credit-unions-tokenized-deposits.jpeg?w=457",
-     "n_sources": 2,
-     "time": "2026-12-18T17:56:54+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "The End-to-End Test for Tokenized Deposits",
-       "link": "https://www.finextra.com/blogposting/33526/the-end-to-end-test-for-tokenized-deposits?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "Credit Unions Look to Share the Cost of Tokenized Deposits",
-       "link": "https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/"
-      }
-     ],
-     "title_orig": "The End-to-End Test for Tokenized Deposits"
+     "title_orig": "How B2B payments are evolving"
     },
     {
      "title": "American Express und Fiserv führen Clover-Kreditkarte für KMU ein",
@@ -2486,6 +2463,26 @@
       }
      ],
      "title_orig": "Coinflow raises $42m"
+    },
+    {
+     "title": "Intelligenz in die Tat umsetzen: KI-gestützte Betrugsprävention im Zeitalter des Agentic Commerce",
+     "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://imgproxy.divecdn.com/UDnTBozrglIMubBnWICp1Z1RG0-1p0v9Evq4mXkJBlw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUxNTQyMTkwLmpwZw==.webp",
+     "n_sources": 2,
+     "time": "2026-12-16T17:13:45+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
+       "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "Payments Dive",
+       "title": "Agentic fraud creeps into holidays",
+       "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
+      }
+     ],
+     "title_orig": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce"
     }
    ]
   }
@@ -2497,54 +2494,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "chris hemsworth",
-      "link": "https://people.com/all-about-chris-hemsworth-elsa-pataky-kids-12385520",
-      "meta": "200+ Suchanfragen"
+      "title": "thomas müller",
+      "link": "https://www.bild.de/sport/fussball/thomas-mueller-feiert-historischen-titel-triumph-mit-vancouver-6b25f33c8046f03a1d38d027",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "luigi mangione",
-      "link": "https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "senne lynen",
-      "link": "https://www.werder.de/spiele/maenner/detail/2026-2027/c1ecffd5-3f8f-46e2-8d74-e462e08b62dd/aufstellung",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "ndr livestream",
-      "link": "https://www.zeit.de/video/2026-12/kegelrobben-helgoland-raubtiere",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "urbig",
-      "link": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
-      "meta": "1000+ Suchanfragen"
-     },
-     {
-      "title": "jessie webb",
-      "link": "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "nathaniel brown",
-      "link": "https://fcbinside.de/2026/12/18/dann-geht-es-richtig-los-brown-sendet-kampfansage-nach-bayern-sieg/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "wilsberg",
-      "link": "https://www.ardmediathek.de/tv-programm/6b16b36567bb188a5999792b",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "ludovit reis",
-      "link": "https://nurdieraute.de/2026/12/17/es-waere-die-reis-revanche-ex-werder-star-ein-thema-fuer-den-hsv/",
+      "title": "пенсия",
+      "link": "https://ura.news/news/1053154393",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "manu mausi goodbye deutschland",
-      "link": "https://plus.rtl.de/goodbye-deutschland-die-auswanderer-p_9624/video/folge-xi-11-c_2240501",
-      "meta": "2000+ Suchanfragen"
+      "title": "gefangenenaustausch",
+      "link": "https://taz.de/Kriegsgefangene/!6239272/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "spurs – bulls",
+      "link": "https://www.espn.com/nba/recap?gameId=401910144",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "hartz und herzlich",
+      "link": "https://www.ostsee-zeitung.de/mecklenburg-vorpommern/rtlzwei-weihnachten-laufen-filme-wann-kommen-neue-rostock-folgen-hartz-und-herzlich-RC2G5VNID5DXZDK7C5XCRGPCFE.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "luka dončić",
+      "link": "https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "tennis finals",
+      "link": "https://www.ojaivalleynews.com/sports/toads-on-a-roll/article_96110723-916b-4ae1-8876-d5ed31f9f19d.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "timberwolves – lakers",
+      "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/18/bones-hyland-shoves-referee-ziaire-williams-lakers-timberwolves/93304966007/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "nba",
+      "link": "https://www.hoopsrumors.com/2026/12/haywood-highsmith-signs-g-league-contract.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "mls",
+      "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "meta": "500+ Suchanfragen"
      }
     ]
    },
@@ -2553,54 +2550,54 @@
     "lang": "de",
     "items": [
      {
+      "title": "Der kleine Lord (1980)",
+      "link": "https://de.wikipedia.org/wiki/Der_kleine_Lord_(1980)",
+      "meta": "40.915 Aufrufe am 18.12."
+     },
+     {
+      "title": "Ricky Schroder",
+      "link": "https://de.wikipedia.org/wiki/Ricky_Schroder",
+      "meta": "35.073 Aufrufe am 18.12."
+     },
+     {
+      "title": "Oliver Petszokat",
+      "link": "https://de.wikipedia.org/wiki/Oliver_Petszokat",
+      "meta": "34.814 Aufrufe am 18.12."
+     },
+     {
       "title": "Liste der größten Auslegerbrücken",
       "link": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken",
-      "meta": "33.454 Aufrufe am 17.12."
+      "meta": "33.698 Aufrufe am 18.12."
      },
      {
-      "title": "Manuela Schwesig",
-      "link": "https://de.wikipedia.org/wiki/Manuela_Schwesig",
-      "meta": "25.441 Aufrufe am 17.12."
+      "title": "Sarah Kern",
+      "link": "https://de.wikipedia.org/wiki/Sarah_Kern",
+      "meta": "22.197 Aufrufe am 18.12."
      },
      {
-      "title": "Andreas Scheuer",
-      "link": "https://de.wikipedia.org/wiki/Andreas_Scheuer",
-      "meta": "24.934 Aufrufe am 17.12."
-     },
-     {
-      "title": "Pelle, der Eroberer",
-      "link": "https://de.wikipedia.org/wiki/Pelle,_der_Eroberer",
-      "meta": "20.543 Aufrufe am 17.12."
+      "title": "Frederick Lau",
+      "link": "https://de.wikipedia.org/wiki/Frederick_Lau",
+      "meta": "20.413 Aufrufe am 18.12."
      },
      {
       "title": "Ulrich Siegmund",
       "link": "https://de.wikipedia.org/wiki/Ulrich_Siegmund",
-      "meta": "17.245 Aufrufe am 17.12."
+      "meta": "20.000 Aufrufe am 18.12."
      },
      {
-      "title": "JonBenét Ramsey",
-      "link": "https://de.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-      "meta": "17.158 Aufrufe am 17.12."
+      "title": "Manuela Schwesig",
+      "link": "https://de.wikipedia.org/wiki/Manuela_Schwesig",
+      "meta": "19.884 Aufrufe am 18.12."
      },
      {
       "title": "PDC World Darts Championship 2027",
       "link": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027",
-      "meta": "17.092 Aufrufe am 17.12."
+      "meta": "19.366 Aufrufe am 18.12."
      },
      {
-      "title": "Jens Berger",
-      "link": "https://de.wikipedia.org/wiki/Jens_Berger",
-      "meta": "16.188 Aufrufe am 17.12."
-     },
-     {
-      "title": "Ermordung von Palomita",
-      "link": "https://de.wikipedia.org/wiki/Ermordung_von_Palomita",
-      "meta": "15.658 Aufrufe am 17.12."
-     },
-     {
-      "title": "Hubertus Heil",
-      "link": "https://de.wikipedia.org/wiki/Hubertus_Heil",
-      "meta": "14.162 Aufrufe am 17.12."
+      "title": "Sturm kommt auf",
+      "link": "https://de.wikipedia.org/wiki/Sturm_kommt_auf",
+      "meta": "18.352 Aufrufe am 18.12."
      }
     ]
    }
@@ -2611,31 +2608,33 @@
     "lang": "fr",
     "items": [
      {
-      "title": "jacob elordi",
-      "link": "https://pagesix.com/2026/12/17/style/kendall-jenner-and-jacob-elordi-carry-matching-travel-birkins-in-aspen/",
+      "title": "Budget 2027 Steuerfreibetrag für Rentner",
+      "link": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "budget 2027 abattement fiscal retraités"
+     },
+     {
+      "title": "Solar",
+      "link": "https://www.franceinfo.fr/economie/budget/budget-2027-155-000-proprietaires-de-panneaux-solaires-affectes-par-la-resiliation-des-contrats-avec-l-etat_8335749.html",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "énergie solaire"
+     },
+     {
+      "title": "cnews",
+      "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "panayotis pascot",
-      "link": "https://www.20minutes.fr/arts-stars/television/4270883-20261218-loups-garous-canal-fary-panayotis-pascot-recherchent-telespectateur-saison-4",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "Bayonne Fußball",
-      "link": "https://www.ouest-france.fr/sport/football/coupe-de-france/direct/bayonne-angers-sco-suivez-le-match-des-32es-de-finale-de-coupe-de-france-en-direct-a-20-h-45-fe0b9892-4a0c-4f3a-a508-c8db6448bed1",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "bayonne foot"
-     },
-     {
-      "title": "tennis",
-      "link": "https://fr.tennistemple.com/actu/la-wta-depense-davantage-en-salaires-que-latp/PmIAP",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "PERU",
-      "link": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/une-coulee-de-boue-m-urtriere-engloutit-des-habitations-au-perou_8335383.html",
+      "title": "beitrag",
+      "link": "https://www.notretemps.com/droit-argent/banque/epargne-une-bonne-nouvelle-se-profile-pour-le-livret-a-et-plusieurs-placements-en-2027-145024",
       "meta": "100+ Suchanfragen",
-      "title_orig": "perou"
+      "title_orig": "taux"
+     },
+     {
+      "title": "Heat – Clippers",
+      "link": "https://www.nba.com/inside-the-game/blueprint/0022600385/postgame",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "heat – clippers"
      }
     ]
    },
@@ -2644,31 +2643,34 @@
     "lang": "it",
     "items": [
      {
-      "title": "ange-yoan bonny",
-      "link": "https://www.gianlucadimarzio.com/news-calcio/overrule-scambio-identita-arbitro-sacchi-confonde-thuram-bonny-successo-500894",
-      "meta": "200+ Suchanfragen"
+      "title": "anthropogen",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "anthropic"
      },
      {
-      "title": "Dune 2",
-      "link": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
+      "title": "Züge",
+      "link": "https://www.tgcom24.mediaset.it/cronaca/viareggio-rissa-stazione-codice-rosso_120248701-202602k.shtml",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "treno"
+     },
+     {
+      "title": "Spurs – Bulls",
+      "link": "https://www.espn.com/nba/recap?gameId=401910144",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "spurs - bulls"
+     },
+     {
+      "title": "Timberwolves – Lakers",
+      "link": "https://www.nba.com/watch/video/game-recap-lakers-121-timberwolves-118-dec-16",
       "meta": "500+ Suchanfragen",
-      "title_orig": "dune 2"
+      "title_orig": "timberwolves - lakers"
      },
      {
-      "title": "bovio inter",
-      "link": "https://www.agenziagiornalisticaopinione.it/opinionmix/tribuna-com-serie-a-chivu-esalta-bovio-il-tecnico-dellinter-da-unindicazione-precisa-su-quando-potra-giocare-cresce-in-maniera-esponenziale/",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "luigi mangione",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_aff4b20b-6a98-4a22-971c-5f03ebfe5e41.html",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "Serie C Gruppe B",
-      "link": "https://www.forlitoday.it/sport/calcio/prepartita-grosseto-forli-18-dicembre-2026.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "serie c girone b"
+      "title": "Celtics – Jazz",
+      "link": "https://www.rotowire.com/basketball/headlines/jayson-tatum-news-drops-35-point-double-double-in-win-544383",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "celtics - jazz"
      }
     ]
    },
@@ -2677,32 +2679,32 @@
     "lang": "es",
     "items": [
      {
-      "title": "real murcia",
-      "link": "https://www.laopiniondemurcia.es/deportes/2026/12/18/directo-ud-ibiza-real-murcia-137612631.html",
+      "title": "Bonoloto heute",
+      "link": "https://www.lavanguardia.com/comprobar-loteria/bonoloto/bonoloto-20261218/",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "bonoloto hoy"
+     },
+     {
+      "title": "Mikroplastik",
+      "link": "https://www.trendencias.com/belleza/normativa-ue-prohibira-a-partir-2027-vender-champus-geles-otros-productos-cosmeticos-que-contengan-determinados-microplasticos",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "microplástico"
+     },
+     {
+      "title": "luka dončić",
+      "link": "https://www.marca.com/en/basket/nba/timberwolves-lakers/2026/12/19/02_0202_20261219_7426_7425-live.html",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "ANTENA-3",
-      "link": "https://www.eldiario.es/vertele/audiencias-tv/miercoles-16-diciembre-2026-mesa-gana-hitster-rtve-llevarse-ultimo-triunfo-ano-marusia-mantiene-travesia-telecinco_1_13742678.html",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "antena 3"
+      "title": "Geld",
+      "link": "https://www.lavozdegalicia.es/noticia/economia/2026/12/18/ue-da-15-dias-banca-devolver-dinero-estafas-cliente-autoriza-pago/00031797590358362455654.htm",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "dinero"
      },
      {
-      "title": "Die Stimme",
-      "link": "https://www.lavozdegalicia.es/noticia/deportes/2026/12/18/parrulo-inter/00031797627542545881230.htm",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "la voz"
-     },
-     {
-      "title": "luigi mangione",
-      "link": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+      "title": "spurs - bulls",
+      "link": "https://www.espn.com/nba/recap?gameId=401910144",
       "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "Novena de Aguinaldos Kolumbien",
-      "link": "https://www.marca.com/co/2026/12/18/dia-3-novena-navidad-2026-oraciones-gozos-villancicos-17-diciembre.html",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "novena de aguinaldos colombia"
      }
     ]
    },
@@ -2711,29 +2713,32 @@
     "lang": "en",
     "items": [
      {
-      "title": "Generation Z – Jahre",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "gen z years"
+      "title": "Google KI",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "google ai"
      },
      {
-      "title": "reese witherspoon",
-      "link": "https://www.womenshealthmag.com/uk/health/a74706119/reese-witherspoon-morning-routine-exercise/",
-      "meta": "100+ Suchanfragen"
+      "title": "Heat gegen Clippers",
+      "link": "https://www.espn.co.uk/nba/recap/_/gameId/401910134",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "heat vs clippers"
      },
      {
-      "title": "bath rugby",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o",
-      "meta": "500+ Suchanfragen"
+      "title": "College-Football",
+      "link": "https://www.ajc.com/sports/2026/12/michael-cunningham-weekend-predictions-2/",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "college football"
      },
      {
-      "title": "chris hemsworth",
-      "link": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369",
-      "meta": "500+ Suchanfragen"
+      "title": "Affe",
+      "link": "https://belatina.com/pablito-the-spider-monkey-reminds-mexico-of-punch-with-his-inseparable-stuffed-toy/",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "monkey"
      },
      {
-      "title": "kalvin phillips",
-      "link": "https://www.yorkshirepost.co.uk/sport/football/sheffield-united-kalvin-phillips-manchester-city-9515248",
+      "title": "travis head",
+      "link": "https://www.bbc.co.uk/sport/cricket/live/ckregwp2wjwdt",
       "meta": "200+ Suchanfragen"
      }
     ]
@@ -2743,33 +2748,30 @@
     "lang": "pl",
     "items": [
      {
-      "title": "Inter Mailand",
-      "link": "https://pilot.wp.pl/vod/kanaly-tv,34/eleven-sports-1-hd,7920/2026-12-25/liga-wloska---mecz-us-lecce---inter-mediolan,10280982",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "inter mediolan"
+      "title": "spurs – bulls",
+      "link": "https://aapnews.aap.com.au/news/giddey-breaks-nba-record-and-guides-bulls-past-wemby",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Walerij Saluschnyj",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-zaluzny-rezygnuje-z-ambasadorskiej-posady-zlozyl-pismo-do-ze,nId,23590535",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "wałerij załużny"
+      "title": "zbigniew bogucki",
+      "link": "https://biznes.interia.pl/gospodarka/news-ustawa-budzetowa-na-2027-rok-sejm-zgodzil-sie-z-poprawkami-s,nId,23590018",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Elche",
-      "link": "https://www.fakt.pl/wydarzenia/polska/smiertelny-wypadek-w-sobowie-zginelo-rodzenstwo-jadace-na-probna-mature/58sls4g",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "sobów"
+      "title": "nba",
+      "link": "https://www.hoopsrumors.com/2026/12/haywood-highsmith-signs-g-league-contract.html",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "martyna wojciechowska",
-      "link": "https://www.pudelek.pl/martyna-wojciechowska-potwierdza-ze-ma-nowego-partnera-zakochalam-sie-w-tym-roku-7362980944468448a",
-      "meta": "500+ Suchanfragen"
+      "title": "timberwolves – lakers",
+      "link": "https://www.eurohoops.net/en/nba-news/2052237/luka-doncic-giannis-antetokounmpo-victor-wembanyama-nba-european-full-recap/",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Bayern gegen Werder",
-      "link": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "bayern vs werder"
+      "title": "Skispringen",
+      "link": "https://przegladsportowy.onet.pl/sporty-zimowe/skoki-narciarskie/skoki-narciarskie-dzisiaj-ps-w-engelbergu-treningi-i-kwalifikacje-live/2c7s4je",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "skoki narciarskie"
      }
     ]
    },
@@ -2778,30 +2780,31 @@
     "lang": "fr",
     "items": [
      {
+      "title": "William Sheller",
+      "link": "https://fr.wikipedia.org/wiki/William_Sheller",
+      "meta": "322.334 Aufrufe am 18.12."
+     },
+     {
       "title": "Richard Kolinka",
       "link": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
-      "meta": "190.001 Aufrufe am 17.12."
+      "meta": "44.974 Aufrufe am 18.12."
      },
      {
       "title": "Ginette Kolinka",
       "link": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
-      "meta": "162.658 Aufrufe am 17.12."
-     },
-     {
-      "title": "Roman Kolinka",
-      "link": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
-      "meta": "97.725 Aufrufe am 17.12."
-     },
-     {
-      "title": "Serge Moati",
-      "link": "https://fr.wikipedia.org/wiki/Serge_Moati",
-      "meta": "66.249 Aufrufe am 17.12."
+      "meta": "42.393 Aufrufe am 18.12."
      },
      {
       "title": "Liste der Umfragen zur französischen Präsidentschaftswahl 2027",
       "link": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "meta": "47.847 Aufrufe am 17.12.",
+      "meta": "42.389 Aufrufe am 18.12.",
       "title_orig": "Liste de sondages sur l'élection présidentielle française de 2027"
+     },
+     {
+      "title": "General Sherman (Baum)",
+      "link": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+      "meta": "36.785 Aufrufe am 18.12.",
+      "title_orig": "General Sherman (arbre)"
      }
     ]
    },
@@ -2812,30 +2815,29 @@
      {
       "title": "Mord an JonBenét Ramsey",
       "link": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey",
-      "meta": "14.040 Aufrufe am 17.12.",
+      "meta": "12.960 Aufrufe am 18.12.",
       "title_orig": "Omicidio di JonBenét Ramsey"
-     },
-     {
-      "title": "Dominik Paris",
-      "link": "https://it.wikipedia.org/wiki/Dominik_Paris",
-      "meta": "8.698 Aufrufe am 17.12."
      },
      {
       "title": "Dune – Teil 3",
       "link": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-      "meta": "8.070 Aufrufe am 17.12.",
+      "meta": "8.257 Aufrufe am 18.12.",
       "title_orig": "Dune - Parte tre"
      },
      {
-      "title": "Ferzan Özpetek",
-      "link": "https://it.wikipedia.org/wiki/Ferzan_%C3%96zpetek",
-      "meta": "7.811 Aufrufe am 17.12."
+      "title": "Million Dollar Baby",
+      "link": "https://it.wikipedia.org/wiki/Million_Dollar_Baby",
+      "meta": "7.716 Aufrufe am 18.12."
      },
      {
-      "title": "Filme des Marvel Cinematic Universe",
-      "link": "https://it.wikipedia.org/wiki/Film_del_Marvel_Cinematic_Universe",
-      "meta": "7.599 Aufrufe am 17.12.",
-      "title_orig": "Film del Marvel Cinematic Universe"
+      "title": "Steven Spielberg",
+      "link": "https://it.wikipedia.org/wiki/Steven_Spielberg",
+      "meta": "7.331 Aufrufe am 18.12."
+     },
+     {
+      "title": "Giorgia Palmas",
+      "link": "https://it.wikipedia.org/wiki/Giorgia_Palmas",
+      "meta": "7.153 Aufrufe am 18.12."
      }
     ]
    }
@@ -2846,33 +2848,31 @@
     "lang": "en",
     "items": [
      {
-      "title": "Palworld aus dem Epic Games Store entfernt",
-      "link": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "palworld removed epic games store"
+      "title": "matt weiner",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "nevada basketball",
-      "link": "https://nevadasportsnet.com/news/reporters/nevada-basketball-versus-colorado-state-three-keys-to-victory-and-a-prediction",
-      "meta": "500+ Suchanfragen"
+      "title": "ryan gauld",
+      "link": "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-ryan-gauld-relishes-mls-cup-opportunity-after-injury-battle",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Wirtschaftssanktionen",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "title": "johnny manziel",
+      "link": "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "der Mitte.",
+      "link": "https://thegarnettereport.com/art/music/the-chainsmokers-crankdat-meet-iin-the-middle/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "economic sanctions"
+      "title_orig": "the middle"
      },
      {
-      "title": "Studentendarlehen",
-      "link": "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
+      "title": "Boise State gegen Texas",
+      "link": "https://247sports.com/college/boise-state/article/boise-state-offense-preview-cfp-294459010/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "student loans"
-     },
-     {
-      "title": "MLS-Cup-Finale",
-      "link": "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-2026-vancouver-whitecaps-new-england-revolution-go-for-glory",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "mls cup final"
+      "title_orig": "boise state vs texas"
      }
     ]
    },
@@ -2881,34 +2881,29 @@
     "lang": "en",
     "items": [
      {
-      "title": "Ewige",
-      "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "eternals"
+      "title": "విషం",
+      "link": "https://www.dishadaily.com/telangana/mahabubnagar/where-is-the-crackdown-on-adulteration-public-health-at-risk-in-kalwakurthy-609661",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Temperatur jetzt",
-      "link": "https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "temperature now"
+      "title": "urvil patel",
+      "link": "https://www.iplt20.com/players/256d0f77-ec9c-44b8-972b-195c50db9bbc/urvil-patel/stats",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Stift",
-      "link": "https://deploymentsafety.openai.com/gpt-6-3-astra",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "pin"
+      "title": "विजय",
+      "link": "https://www.bbc.com/hindi/articles/c98r77868g4xo",
+      "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "Nomadenwunder",
-      "link": "https://nerdist.com/article/avengers-doomsday-steve-rogers-nomad-marvel-explained/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "nomad marvel"
+      "title": "തട്ടിപ്പ്",
+      "link": "https://www.mathrubhumi.com/news/kerala/gold-investment-scams-kerala-xhdgk7fb",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "Wählerverzeichnis",
-      "link": "https://www.telegraphindia.com/india/delhi-court-likely-to-decide-on-fir-plea-against-sonia-gandhi-over-electoral-roll-entry/cid/2195026",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "electoral roll"
+      "title": "abishek porel",
+      "link": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/abishek-porel-sold-to-sunrisers-hyderabad-3-crore-ipl-2027-auction/article71821983.ece",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2917,34 +2912,32 @@
     "lang": "pt",
     "items": [
      {
-      "title": "Katastrophenschutz von Rio Grande do Sul",
-      "link": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/chuva-forte-atinge-tres-regioes-do-pais-nesta-sexta-feira-veja-a-previsao.ghtml",
-      "meta": "500000+ Suchanfragen",
-      "title_orig": "defesa civil do rio grande do sul"
+      "title": "Toronto Raptors vs. Golden State Warriors",
+      "link": "https://www.espn.com/nba/recap?gameId=401910139",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "toronto raptors x golden state warriors"
      },
      {
-      "title": "Quina-Ziehung",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/quina-aposta-de-mairinque-leva-r-19-milhoes.ghtml",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "sorteio quina"
-     },
-     {
-      "title": "Legislativversammlung des Bundesstaates Rio de Janeiro",
-      "link": "https://www.alerj.rj.gov.br/Visualizar/Noticia/89541",
+      "title": "Latveria",
+      "link": "https://www.adorocinema.com/noticias/filmes/noticia-1000237777/",
       "meta": "100+ Suchanfragen",
-      "title_orig": "assembleia legislativa do estado do rio de janeiro"
+      "title_orig": "latvéria"
      },
      {
-      "title": "Rezession",
-      "link": "https://www1.folha.uol.com.br/mercado/2026/12/javier-milei-esta-transformando-a-economia-da-argentina.shtml",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "recessao"
+      "title": "thunderbolts",
+      "link": "https://screenrant.com/avengers-movies-facts-behind-the-scenes-doomsday/",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Surf-Weltmeisterschaft",
-      "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/surfe/noticia/2026/12/17/conheca-maresias-terra-de-gabriel-medina-e-estreante-na-elite-mundial-de-surfe-em-2027.ghtml",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "mundial de surf"
+      "title": "Insolvenzverfahren Vasco",
+      "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/18/justica-determina-o-fim-da-recuperacao-judicial-do-vasco-entenda.ghtml",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "recuperação judicial vasco"
+     },
+     {
+      "title": "beyonders",
+      "link": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvels-biggest-190000045.html",
+      "meta": "100+ Suchanfragen"
      }
     ]
    },
@@ -2953,34 +2946,34 @@
     "lang": "ja",
     "items": [
      {
-      "title": "Vermögensanlage",
-      "link": "https://trends.google.com/trends/explore?geo=JP&q=%E6%8A%95%E8%B3%87",
+      "title": "Jetzt ist nicht die Zeit, um Schweinekoteletts zu essen.",
+      "link": "https://news.yahoo.co.jp/articles/86325956da307bef8a8b2cc2cfb49e3810a85b56",
       "meta": "200+ Suchanfragen",
-      "title_orig": "投資"
+      "title_orig": "トンテキ食ってる場合じゃない"
      },
      {
-      "title": "Schaltsperre",
-      "link": "https://www.nikkei.com/article/DGXZQOGN08CKL0Y6A201C2000000/",
+      "title": "Tochigi City FC",
+      "link": "https://news.yahoo.co.jp/articles/de76c2d346989bc2f9e90e41b462f29922bc2684",
       "meta": "200+ Suchanfragen",
-      "title_orig": "ロックアウト"
+      "title_orig": "栃木シティfc"
      },
      {
-      "title": "Wald der blauen Blumentöpfe",
-      "link": "https://www.nhk.jp/g/ts/G8ILDESSLH/blog/bl/pnwQbBJmyo/bp/pAVNG1BMwA/",
+      "title": "Anne Hathaway",
+      "link": "https://news.yahoo.co.jp/articles/1faa0229e4c508b5fdef385ad53b9f86539a5180",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "アンハサウェイ"
+     },
+     {
+      "title": "Avengers/Secret Wars",
+      "link": "https://news.yahoo.co.jp/articles/5fa5cefdfdde00f4968f011ca7a6d9d915bce39e",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "アベンジャーズ/シークレットウォーズ"
+     },
+     {
+      "title": "Stellvertretender Schulleiter",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93924",
       "meta": "100+ Suchanfragen",
-      "title_orig": "青の花 器の森"
-     },
-     {
-      "title": "USA China",
-      "link": "https://news.yahoo.co.jp/articles/8130278bac2026b02922a363fd8d8572a94efbd0",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "アメリカ 中国"
-     },
-     {
-      "title": "China",
-      "link": "https://www.washingtonpost.com/politics/2026/12/18/senate-seeks-more-cabinet-testimony-trump-nvidia-problem-grows/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "中華人民共和国"
+      "title_orig": "教頭"
      }
     ]
    },
@@ -2989,59 +2982,58 @@
     "lang": "en",
     "items": [
      {
-      "title": "Anna's Archive",
-      "link": "https://en.wikipedia.org/wiki/Anna's_Archive",
-      "meta": "229.018 Aufrufe am 17.12."
-     },
-     {
       "title": "Ermordung von JonBenét Ramsey",
       "link": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "meta": "199.747 Aufrufe am 17.12.",
+      "meta": "182.134 Aufrufe am 18.12.",
       "title_orig": "Killing of JonBenét Ramsey"
-     },
-     {
-      "title": "Ah Meng",
-      "link": "https://en.wikipedia.org/wiki/Ah_Meng",
-      "meta": "171.958 Aufrufe am 17.12."
-     },
-     {
-      "title": "Howard Lutnick",
-      "link": "https://en.wikipedia.org/wiki/Howard_Lutnick",
-      "meta": "153.606 Aufrufe am 17.12."
      },
      {
       "title": "Todesfälle im Jahr 2026",
       "link": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "meta": "138.255 Aufrufe am 17.12.",
+      "meta": "137.205 Aufrufe am 18.12.",
       "title_orig": "Deaths in 2026"
-     },
-     {
-      "title": "Library Genesis",
-      "link": "https://en.wikipedia.org/wiki/Library_Genesis",
-      "meta": "116.417 Aufrufe am 17.12."
      },
      {
       "title": "Jetzt sammeln, später entschlüsseln",
       "link": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later",
-      "meta": "110.187 Aufrufe am 17.12.",
+      "meta": "126.206 Aufrufe am 18.12.",
       "title_orig": "Harvest now, decrypt later"
-     },
-     {
-      "title": "Liste der Filme des Marvel Cinematic Universe",
-      "link": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-      "meta": "101.834 Aufrufe am 17.12.",
-      "title_orig": "List of Marvel Cinematic Universe films"
-     },
-     {
-      "title": "Ramayana (Film aus dem Jahr 2026)",
-      "link": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-      "meta": "99.511 Aufrufe am 17.12.",
-      "title_orig": "Ramayana (2026 film)"
      },
      {
       "title": "Jeff Bezos",
       "link": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-      "meta": "94.883 Aufrufe am 17.12."
+      "meta": "118.402 Aufrufe am 18.12."
+     },
+     {
+      "title": "Luigi Mangione",
+      "link": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+      "meta": "115.920 Aufrufe am 18.12."
+     },
+     {
+      "title": "Liste der Filme des Marvel Cinematic Universe",
+      "link": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+      "meta": "108.447 Aufrufe am 18.12.",
+      "title_orig": "List of Marvel Cinematic Universe films"
+     },
+     {
+      "title": "Anna's Archive",
+      "link": "https://en.wikipedia.org/wiki/Anna's_Archive",
+      "meta": "106.505 Aufrufe am 18.12."
+     },
+     {
+      "title": "TamilRockers",
+      "link": "https://en.wikipedia.org/wiki/TamilRockers",
+      "meta": "98.131 Aufrufe am 18.12."
+     },
+     {
+      "title": "Ah Meng",
+      "link": "https://en.wikipedia.org/wiki/Ah_Meng",
+      "meta": "97.362 Aufrufe am 18.12."
+     },
+     {
+      "title": "Howard Lutnick",
+      "link": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+      "meta": "86.841 Aufrufe am 18.12."
      }
     ]
    },
@@ -3052,32 +3044,32 @@
      {
       "title": "Colossal Biosciences behauptet, ausgestorbene Schreckenswölfe nachgebildet zu haben. Hier erfahren Sie, was wirklich passiert ist.",
       "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "meta": "The New York Times · 123 Personen teilen",
+      "meta": "The New York Times · 132 Personen teilen",
       "title_orig": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened."
      },
      {
       "title": "„Warum unternimmt niemand etwas?“: Für diese Frauen in einem Bundesgefängnis war Vergewaltigung Teil ihrer Strafe",
       "link": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
-      "meta": "ProPublica · 106 Personen teilen",
+      "meta": "ProPublica · 122 Personen teilen",
       "title_orig": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence"
      },
      {
       "title": "Microsoft: Benutzer müssen möglicherweise Windows neu installieren, um Update-Fehler zu beheben",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "meta": "BleepingComputer · 261 Personen teilen",
+      "meta": "BleepingComputer · 24 Personen teilen",
       "title_orig": "Microsoft: Users may need to reinstall Windows to fix update failures"
-     },
-     {
-      "title": "Google schränkt die Suchergebnisse für Benutzer ein, die nicht angemeldet sind",
-      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-      "meta": "The Verge · 234 Personen teilen",
-      "title_orig": "Google is limiting Search results for users who aren’t signed in"
      },
      {
       "title": "Mindestens 16 Dateien verschwinden von der Website des Justizministeriums, auf der Epstein-Dokumente veröffentlicht wurden, darunter ein Foto von Trump",
       "link": "https://www.pbs.org/newshour/politics/at-least-16-files-disappear-from-doj-site-for-epstein-documents-including-trump-photo",
-      "meta": "PBS News · 123 Personen teilen",
+      "meta": "PBS News · 125 Personen teilen",
       "title_orig": "At least 16 files disappear from DOJ site for Epstein documents, including Trump photo"
+     },
+     {
+      "title": "Polizeichef von New Hampshire lehnt ICE-Vereinbarung ab, da Kritiker ihn „unglücklich“ gemacht haben",
+      "link": "https://www.bostonglobe.com/2026/12/14/metro/lancaster-nh-police-chief-withdraws-ice-287g/",
+      "meta": "The Boston Globe · 72 Personen teilen",
+      "title_orig": "N.H. police chief nixes ICE deal as critics made him 'miserable'"
      }
     ]
    }
@@ -3088,7 +3080,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 67,
+   "count": 63,
    "error": ""
   },
   {
@@ -3109,14 +3101,14 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 167,
+   "count": 168,
    "error": ""
   },
   {
    "source": "Handelsblatt",
    "category": "news",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": ""
   },
   {
@@ -3305,8 +3297,8 @@
    "source": "Übersetzung",
    "category": "translate",
    "ok": true,
-   "count": 110,
-   "info": "110 von 110 Überschriften übersetzt (neu in diesem Lauf: MyMemory 53). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "count": 109,
+   "info": "109 von 109 Überschriften übersetzt (neu in diesem Lauf: MyMemory 58). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
    "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
