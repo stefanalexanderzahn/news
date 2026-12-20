@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:15:03+00:00",
+ "generated": "2026-12-20T17:24:22+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
@@ -8,7 +8,7 @@
     "link": "https://www.tagesschau.de/video/video-1704332.html",
     "image": "https://images.tagesschau.de/image/9f465613-2670-4a41-bf31-337e0517dea9/AAABopJ0RsY/AAABnSSvrFg/16x9-big/sendungsbild-1845584.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-20T12:01:00+00:00",
+    "time": "2026-12-20T15:40:35+00:00",
     "sources": [
      {
       "name": "Tagesschau",
@@ -17,8 +17,8 @@
      },
      {
       "name": "Spiegel",
-      "title": "Israel: Netanyahu ruft zu Regierungssturz auf, Eisenkot zur Mäßigung",
-      "link": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
+      "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -27,32 +27,51 @@
      },
      {
       "name": "FAZ",
-      "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html"
+      "title": "Gewalt bei Protesten: Netanjahus Zündelei gefährdet Israel",
+      "link": "https://www.faz.net/aktuell/politik/ausland/netanjahus-zuendelei-gefaehrdet-israel-201793370.html"
      }
     ]
    },
    {
-    "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-    "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
-    "image": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-20T10:28:00+00:00",
+    "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+    "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+    "image": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-20T17:11:21+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss"
+      "title": "Ukraine-Krieg: Russland berichtet von erneutem Angriff auf Krimbrücke",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html"
+     }
+    ]
+   },
+   {
+    "title": "Deutsche Bahn soll Ticketschranken testen",
+    "link": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/ddd7c618-03c8-441c-a501-9f222b7fb7aa_w520_r2.08_fpx65.07_fpy49.87.jpg",
+    "n_sources": 3,
+    "time": "2026-12-20T15:03:13+00:00",
+    "sources": [
+     {
+      "name": "Spiegel",
+      "title": "Deutsche Bahn soll Ticketschranken testen",
+      "link": "https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html"
+      "title": "Sicherheit in Bahnhöfen: Deshalb soll die Bahn nun Ticketschranken testen",
+      "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/verkehrsminister-bilger-deshalb-soll-die-bahn-nun-ticketschranken-testen-accg-201792963.html"
      },
      {
       "name": "Handelsblatt",
@@ -110,11 +129,73 @@
     ]
    },
    {
+    "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+    "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+    "image": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-20T10:28:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss"
+     },
+     {
+      "name": "FAZ",
+      "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html"
+     }
+    ]
+   },
+   {
+    "title": "Libanon: Zehntausende Hisbollah-Anhänger protestieren in Beirut",
+    "link": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/83c7f8e4-6726-4265-9ffe-5ff01c457304_w520_r2.08_fpx51.92_fpy49.99.jpg",
+    "n_sources": 2,
+    "time": "2026-12-20T16:51:04+00:00",
+    "sources": [
+     {
+      "name": "Spiegel",
+      "title": "Libanon: Zehntausende Hisbollah-Anhänger protestieren in Beirut",
+      "link": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Konflikt im Libanon: Machtkampf im Libanon: Wofür die Hisbollah protestiert",
+      "link": "https://www.zeit.de/news/2026-12/20/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut"
+     }
+    ]
+   },
+   {
+    "title": "Zwei Tote nach Kollision von Auto und ICE in Brandenburg",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704242.html",
+    "image": "https://images.tagesschau.de/image/68a6946d-43b5-4862-9c36-6ba03e895097/AAABoo-4lTQ/AAABnSSvrFg/16x9-big/sendungsbild-1845422.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-20T16:22:47+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Zwei Tote nach Kollision von Auto und ICE in Brandenburg",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704242.html"
+     },
+     {
+      "name": "FAZ",
+      "title": "Zwei Tote: Bahn rechnet nach ICE-Unfall mit tagelangen Reparaturen",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-201793967.html"
+     }
+    ]
+   },
+   {
     "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
     "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
     "image": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-20T03:53:15+00:00",
+    "n_sources": 2,
+    "time": "2026-12-20T14:35:24+00:00",
     "sources": [
      {
       "name": "Tagesschau",
@@ -122,129 +203,67 @@
       "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
      },
      {
-      "name": "Zeit Online",
-      "title": "Frankreich: Zehntausende protestieren in Frankreich",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen"
-     },
-     {
       "name": "FAZ",
-      "title": "Großaufgebot der Polizei: Hunderte Festnahmen bei Protesten in Frankreich",
-      "link": "https://www.faz.net/aktuell/politik/ausland/hunderte-festnahmen-bei-protesten-in-frankreich-accg-201792363.html"
+      "title": "Paris: Hunderte Festnahmen bei Protesten in Frankreich",
+      "link": "https://www.faz.net/video/hunderte-festnahmen-bei-protesten-in-frankreich-201793650.html"
      }
     ]
    },
    {
-    "title": "Berliner Polizei nimmt Mann aus islamistischer Szene fest",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704232.html",
-    "image": "https://images.tagesschau.de/image/76f3dbfb-28cc-4e60-81d5-ce3bd069c68f/AAABoo-8Pm0/AAABnSSvrFg/16x9-big/sendungsbild-1845428.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-19T19:16:53+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Berliner Polizei nimmt Mann aus islamistischer Szene fest",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704232.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Berlin – Verdacht auf Anschlagsplanung: Mutmaßlicher Islamist festgenommen",
-      "link": "https://www.spiegel.de/panorama/justiz/berlin-islamist-plante-womoeglich-anschlag-auf-weihnachtsmarkt-festnahme-a-31587047-235b-4af9-b809-fefae7f82ea8#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Sorge vor Anschlag: Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "link": "https://www.faz.net/aktuell/politik/inland/weihnachtsmaerkte-besucht-polizei-nimmt-islamistischen-gefaehrder-fest-accg-201791573.html"
-     }
-    ]
-   },
-   {
-    "title": "Fußball-Bundesliga: Jürgen Klopp sieht Elversberger Chancenwucher, Leverkusen gewinnt gegen Frankfurt",
-    "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-juergen-klopp-sieht-elversberger-chancenwucher-leverkusen-gewinnt-gegen-frankfurt-a-fffaf197-d42c-41cd-8a16-49a20d3c39e6#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/19146f4b-f599-42e4-85c7-dc0ec0f462e0_w520_r2.08_fpx28.06_fpy50.jpg",
-    "n_sources": 3,
-    "time": "2026-12-19T17:17:00+00:00",
+    "title": "2. Bundesliga: VAR-Panne in Hannover sorgt für neunminütige Spielpause",
+    "link": "https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/9ce1acc2-347b-4d70-98cb-0e874161d9ad_w520_r2.08_fpx57.94_fpy44.98.jpg",
+    "n_sources": 2,
+    "time": "2026-12-20T14:49:11+00:00",
     "sources": [
      {
       "name": "Spiegel",
-      "title": "Fußball-Bundesliga: Jürgen Klopp sieht Elversberger Chancenwucher, Leverkusen gewinnt gegen Frankfurt",
-      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-juergen-klopp-sieht-elversberger-chancenwucher-leverkusen-gewinnt-gegen-frankfurt-a-fffaf197-d42c-41cd-8a16-49a20d3c39e6#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Fußball-Bundesliga: Klopp sieht Elversbergs 1:1 gegen den HSV",
-      "link": "https://www.zeit.de/news/2026-12/19/klopp-sieht-elversbergs-1-1-gegen-den-hsv"
+      "title": "2. Bundesliga: VAR-Panne in Hannover sorgt für neunminütige Spielpause",
+      "link": "https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "4:1 gegen Frankfurt: Leverkusen träumt von der Meisterschaft",
-      "link": "https://www.faz.net/aktuell/sport/fussball/bundesliga/4-1-gegen-eintracht-frankfurt-bayer-04-leverkusen-traeumt-von-der-meisterschaft-accg-201723681.html"
-     }
-    ]
-   },
-   {
-    "title": "Politik in Bayern: Mehring und Rahm - Bayerns Freie Wähler haben Führungsduo",
-    "link": "https://www.zeit.de/news/2026-12/19/91-75-prozent-mehring-neuer-landeschef-der-freien-waehler",
-    "image": "https://img.zeit.de/news/2026-12/19/91-75-prozent-mehring-neuer-landeschef-der-freien-waehler-image-group/original__640x360",
-    "n_sources": 3,
-    "time": "2026-12-19T17:09:41+00:00",
-    "sources": [
-     {
-      "name": "Zeit Online",
-      "title": "Politik in Bayern: Mehring und Rahm - Bayerns Freie Wähler haben Führungsduo",
-      "link": "https://www.zeit.de/news/2026-12/19/91-75-prozent-mehring-neuer-landeschef-der-freien-waehler"
-     },
-     {
-      "name": "FAZ",
-      "title": "Parteitag in München: Mehring und Rahm führen Freie Wähler",
-      "link": "https://www.faz.net/aktuell/politik/inland/freie-waehler-bayern-fabian-mehring-und-sonja-rahm-fuehren-die-partei-als-doppelspitze-201791861.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
-      "link": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html"
-     }
-    ]
-   },
-   {
-    "title": "US-Vizepräsident Vance umwirbt junge Konservative für Wahl 2028",
-    "link": "https://www.zeit.de/video/2026-12/us-vizepraesident-vance-umwirbt-junge-konservative-fuer-wahl-2028",
-    "image": "https://img.zeit.de/video/2026-12/6409953275112-still/original__640x360",
-    "n_sources": 2,
-    "time": "2026-12-20T12:10:22+00:00",
-    "sources": [
-     {
-      "name": "Zeit Online",
-      "title": "US-Vizepräsident Vance umwirbt junge Konservative für Wahl 2028",
-      "link": "https://www.zeit.de/video/2026-12/us-vizepraesident-vance-umwirbt-junge-konservative-fuer-wahl-2028"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Newsblog USA +++: US-Vizepräsident Vance umwirbt junge Konservative für Wahl 2028",
-      "link": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-umwirbt-junge-konservative-fuer-wahl-2028/29669594.html"
-     }
-    ]
-   },
-   {
-    "title": "SEK-Einsatz: Schüsse in Regensburger Bar – zwei Menschen verletzt",
-    "link": "https://www.zeit.de/news/2026-12/20/schuesse-in-regensburger-bar-zwei-menschen-verletzt",
-    "image": "https://img.zeit.de/news/2026-12/20/schuesse-in-regensburger-bar-zwei-menschen-verletzt-image-group/original__640x360",
-    "n_sources": 2,
-    "time": "2026-12-20T11:59:05+00:00",
-    "sources": [
-     {
-      "name": "Zeit Online",
-      "title": "SEK-Einsatz: Schüsse in Regensburger Bar – zwei Menschen verletzt",
-      "link": "https://www.zeit.de/news/2026-12/20/schuesse-in-regensburger-bar-zwei-menschen-verletzt"
-     },
-     {
-      "name": "FAZ",
-      "title": "Kassel: Drei Menschen bei Streit vor Bar durch Schüsse verletzt",
-      "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/kassel-drei-menschen-bei-streit-vor-bar-durch-schuesse-verletzt-accg-201792903.html"
+      "title": "Zweite Bundesliga: Hannover gewinnt nach VAR-Panne und turbulenter Nachspielzeit",
+      "link": "https://www.faz.net/aktuell/sport/fussball/bundesliga/zweite-bundesliga-hannover-96-gewinnt-gegen-den-1-fc-kaiserslautern-accg-201712250.html"
      }
     ]
    }
   ],
   "7d": [
+   {
+    "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+    "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+    "image": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-20T17:11:21+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Ukraine-Krieg: Russland berichtet von erneutem Angriff auf Krimbrücke",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Verkehr: Südschnellweg-Brücke über die Leine in Hannover gesperrt",
+      "link": "https://www.zeit.de/news/2026-12/16/suedschnellweg-bruecke-ueber-die-leine-in-hannover-gesperrt"
+     },
+     {
+      "name": "FAZ",
+      "title": "Liveblog Ukrainekrieg: Krim-Brücke für Verkehr gesperrt",
+      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-faz-110683325.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html"
+     }
+    ]
+   },
    {
     "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
     "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
@@ -348,40 +367,6 @@
     ]
    },
    {
-    "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-    "image": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-18T00:02:01+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
-      "link": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Neue SPD-Spitze: Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
-      "link": "https://www.zeit.de/news/2026-12/18/schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren"
-     },
-     {
-      "name": "FAZ",
-      "title": "Neue SPD-Spitze: Wie stabil ist die Koalition?",
-      "link": "https://www.faz.net/aktuell/politik/inland/was-bedeuten-die-kandidaturen-von-schwesig-und-heil-fuer-die-schwarz-rote-koalition-201784219.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
-     }
-    ]
-   },
-   {
     "title": "Ex-Verkehrminister Scheuer wegen Falschaussage verurteilt",
     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703266.html",
     "image": "https://images.tagesschau.de/image/f9d6acae-e7c9-4cb4-b21f-28e3d54aef77/AAABooVwYsI/AAABnSSvrFg/16x9-big/sendungsbild-1844494.jpg?width=1920",
@@ -450,45 +435,11 @@
     ]
    },
    {
-    "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html",
-    "image": "https://images.tagesschau.de/image/f3d62e84-42fb-459a-8220-490ff9ab822f/AAABonu-2Eg/AAABnSSvrFg/16x9-big/sendungsbild-1843544.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-15T22:13:51+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Regierungserklärung in Sachsen-Anhalt: Schulze warnt vor »wohlklingender Rhetorik« Siegmunds",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog"
-     },
-     {
-      "name": "FAZ",
-      "title": "Regierungserklärung: Siegmund sagt, er will versöhnen",
-      "link": "https://www.faz.net/aktuell/politik/inland/afd-regierung-siegmund-will-versoehnen-sagt-siegmund-201776809.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
-      "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
-     }
-    ]
-   },
-   {
     "title": "Erneut Proteste gegen neue Regierung in Israel",
     "link": "https://www.tagesschau.de/video/video-1704332.html",
     "image": "https://images.tagesschau.de/image/9f465613-2670-4a41-bf31-337e0517dea9/AAABopJ0RsY/AAABnSSvrFg/16x9-big/sendungsbild-1845584.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-20T12:01:00+00:00",
+    "time": "2026-12-20T15:40:35+00:00",
     "sources": [
      {
       "name": "Tagesschau",
@@ -497,8 +448,8 @@
      },
      {
       "name": "Spiegel",
-      "title": "Israel: Netanyahu ruft zu Regierungssturz auf, Eisenkot zur Mäßigung",
-      "link": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
+      "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -507,37 +458,37 @@
      },
      {
       "name": "FAZ",
-      "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html"
+      "title": "Gewalt bei Protesten: Netanjahus Zündelei gefährdet Israel",
+      "link": "https://www.faz.net/aktuell/politik/ausland/netanjahus-zuendelei-gefaehrdet-israel-201793370.html"
      }
     ]
    },
    {
-    "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-    "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
-    "image": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920",
+    "title": "Haushaltssperre: Frauenhäuser in Sachsen-Anhalt vor dem Aus?",
+    "link": "https://www.tagesschau.de/inland/regional/sachsenanhalt/haushaltssperre-frauenhauser-kuerzungen,finanzierung-keundigungen-beratungsstellen-100.html",
+    "image": "https://images.mdr.de/image/a68cf826-4696-41e4-8b42-9a8aae2a823c/AAABon-zeAE/AAABnSSvrFg/16x9-big/gewalt-gegen-frauen-frauenhaus-schutz-hilfe-100.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-20T10:28:00+00:00",
+    "time": "2026-12-19T15:50:27+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+      "title": "Haushaltssperre: Frauenhäuser in Sachsen-Anhalt vor dem Aus?",
+      "link": "https://www.tagesschau.de/inland/regional/sachsenanhalt/haushaltssperre-frauenhauser-kuerzungen,finanzierung-keundigungen-beratungsstellen-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759#ref=rss"
+      "title": "Sachsen-Anhalt: AfD-Regierung verwässert Verfassungstreue-Prüfung für Staatsbedienstete",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "AfD in Sachsen-Anhalt: AfD in Sachsen-Anhalt ändert Vorgaben zur Verfassungstreue für Beamte",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe"
      },
      {
       "name": "FAZ",
-      "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/bahn-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279222.html"
+      "title": "Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?",
+      "link": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html"
      }
     ]
    },
@@ -569,15 +520,78 @@
       "link": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-frauen-handballnationalmannschaft-steht-im-em-finale-201790555.html"
      }
     ]
+   },
+   {
+    "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+    "image": "https://images.tagesschau.de/image/d5997dea-4c78-4912-8586-d74e051d16e9/AAABooTQapc/AAABnSSvrFg/16x9-big/raketenwerfer-102.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-19T10:45:31+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Rüstungsgeschäfte mit Israel: US-Regierung billigt offenbar große Waffenlieferung an Israel",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-waffenlieferungen-israel-donald-trump-jeanne-shaheen-gxe"
+     },
+     {
+      "name": "FAZ",
+      "title": "Präzisionsraketen: Israel schließt Milliarden-Rüstungsdeal mit Deutschland",
+      "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/israel-schliesst-milliarden-ruestungsdeal-mit-deutschland-201785957.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Verteidigung: 6,4 Milliarden Euro: Deutschland schließt den nächsten großen Rüstungsdeal mit Israel",
+      "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html"
+     }
+    ]
    }
   ],
   "30d": [
+   {
+    "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+    "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+    "image": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-20T17:11:21+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Ukraine-Krieg: Russland berichtet von erneutem Angriff auf Krimbrücke",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Verkehr: Südschnellweg-Brücke über die Leine in Hannover gesperrt",
+      "link": "https://www.zeit.de/news/2026-12/16/suedschnellweg-bruecke-ueber-die-leine-in-hannover-gesperrt"
+     },
+     {
+      "name": "FAZ",
+      "title": "Liveblog Ukrainekrieg: Krim-Brücke für Verkehr gesperrt",
+      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-faz-110683325.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html"
+     }
+    ]
+   },
    {
     "title": "Erneut Proteste gegen neue Regierung in Israel",
     "link": "https://www.tagesschau.de/video/video-1704332.html",
     "image": "https://images.tagesschau.de/image/9f465613-2670-4a41-bf31-337e0517dea9/AAABopJ0RsY/AAABnSSvrFg/16x9-big/sendungsbild-1845584.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-20T12:01:00+00:00",
+    "time": "2026-12-20T15:40:35+00:00",
     "sources": [
      {
       "name": "Tagesschau",
@@ -586,8 +600,8 @@
      },
      {
       "name": "Spiegel",
-      "title": "Israel: Netanyahu ruft zu Regierungssturz auf, Eisenkot zur Mäßigung",
-      "link": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
+      "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -596,47 +610,13 @@
      },
      {
       "name": "FAZ",
-      "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html"
+      "title": "Gewalt bei Protesten: Netanjahus Zündelei gefährdet Israel",
+      "link": "https://www.faz.net/aktuell/politik/ausland/netanjahus-zuendelei-gefaehrdet-israel-201793370.html"
      },
      {
       "name": "Handelsblatt",
       "title": "+++ Iran-Krieg +++: Zusammenstöße zwischen Demonstranten und Polizei in Israel",
       "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html"
-     }
-    ]
-   },
-   {
-    "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html",
-    "image": "https://images.tagesschau.de/image/f3d62e84-42fb-459a-8220-490ff9ab822f/AAABonu-2Eg/AAABnSSvrFg/16x9-big/sendungsbild-1843544.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-20T11:56:55+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "AfD: Ist das jetzt der erste Schritt zu einem Verbot?",
-      "link": "https://www.spiegel.de/politik/afd-verbot-was-hinter-der-neuen-bundesratsinitiative-steckt-a-8e563953-e7f9-422c-a07c-b31793443ce8#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Regierungserklärung in Sachsen-Anhalt: Schulze warnt vor »wohlklingender Rhetorik« Siegmunds",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog"
-     },
-     {
-      "name": "FAZ",
-      "title": "AfD-Verbot: Fast alle gegen Ulrich Siegmund",
-      "link": "https://www.faz.net/aktuell/politik/inland/bundesrat-stimmt-fuer-afd-pruefantrag-fast-alle-gegen-ulrich-siegmund-accg-201788011.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-      "link": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten/100279152.html"
      }
     ]
    },
@@ -675,6 +655,40 @@
     ]
    },
    {
+    "title": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1702666.html",
+    "image": "https://images.tagesschau.de/image/1f27f959-e6e4-4bd1-8fbe-8ca2a05064fa/AAABooDD5EU/AAABnSSvrFg/16x9-big/sendungsbild-1844002.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-19T16:53:56+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1702666.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "SPD-Präsidium nominiert Manuela Schwesig als Parteichefin",
+      "link": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Personalien: AfD kritisiert Schwesig-Kandidatur für SPD-Bundesvorsitz",
+      "link": "https://www.zeit.de/news/2026-12/09/afd-kritisiert-schwesig-kandidatur-fuer-spd-bundesvorsitz"
+     },
+     {
+      "name": "FAZ",
+      "title": "Deutschland Liveblog: SPD-Gremien nominieren erweiterte Parteiführung",
+      "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-gremien-nominieren-erweiterte-parteifuehrung-faz-110093143.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "SPD: SPD-Gremien nominieren Team um Schwesig und Heil",
+      "link": "https://www.handelsblatt.com/politik/deutschland/spd-spd-gremien-nominieren-team-um-schwesig-und-heil/100279173.html"
+     }
+    ]
+   },
+   {
     "title": "Haushaltssperre: Frauenhäuser in Sachsen-Anhalt vor dem Aus?",
     "link": "https://www.tagesschau.de/inland/regional/sachsenanhalt/haushaltssperre-frauenhauser-kuerzungen,finanzierung-keundigungen-beratungsstellen-100.html",
     "image": "https://images.mdr.de/image/a68cf826-4696-41e4-8b42-9a8aae2a823c/AAABon-zeAE/AAABnSSvrFg/16x9-big/gewalt-gegen-frauen-frauenhaus-schutz-hilfe-100.jpg?width=1920",
@@ -698,13 +712,13 @@
      },
      {
       "name": "FAZ",
-      "title": "MAGDEBURG : AfD-Bildungspläne in Sachsen-Anhalt: Bedrohung für Inklusion und Vielfalt",
-      "link": "https://www.faz.net/video/afd-bildungsplaene-in-sachsen-anhalt-bedrohung-fuer-inklusion-und-vielfalt-201753455.html"
+      "title": "Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?",
+      "link": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
-      "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html"
+      "title": "AfD: Wie Siegmunds AfD-Regierung in Sachsen-Anhalt loslegt",
+      "link": "https://www.handelsblatt.com/politik/deutschland/afd-wie-siegmunds-afd-regierung-in-sachsen-anhalt-loslegt/100277200.html"
      }
     ]
    },
@@ -766,8 +780,8 @@
      },
      {
       "name": "FAZ",
-      "title": "Provinz Gansu: Zahl der Toten bei Erdbeben im Nordwesten Chinas steigt auf 62",
-      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-61-tote-bei-erdbeben-im-nordwesten-chinas-accg-201772754.html"
+      "title": "Serbien: Die serbischen Studenten müssen sich entscheiden",
+      "link": "https://www.faz.net/aktuell/politik/ausland/serbiens-studenten-nach-den-explosionenen-jetzt-sind-schnelle-entscheidungen-gefragt-201751387.html"
      },
      {
       "name": "Handelsblatt",
@@ -877,47 +891,70 @@
       "link": "https://www.handelsblatt.com/politik/deutschland/maut-prozess-scheuer-wegen-falschaussage-verurteilt/100278288.html"
      }
     ]
-   },
-   {
-    "title": "Vorschlag für die neue SPD-Doppelspitze steht: Schwesig und Heil treten zusammen an",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703268.html",
-    "image": "https://images.tagesschau.de/image/681f6eb9-e0a9-4cd1-9182-3c077df33c0a/AAABooVvdBg/AAABnSSvrFg/16x9-big/sendungsbild-1844492.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-17T19:18:35+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Vorschlag für die neue SPD-Doppelspitze steht: Schwesig und Heil treten zusammen an",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703268.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden",
-      "link": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
-      "link": "https://www.zeit.de/news/2026-12/16/wer-beerbt-bas-und-klingbeil-an-der-spd-spitze"
-     },
-     {
-      "name": "FAZ",
-      "title": "Deutschland Liveblog: Schwesig tritt mit Heil in Doppelspitze für SPD-Vorsitz an",
-      "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-tritt-mit-heil-in-doppelspitze-fuer-spd-vorsitz-an-faz-110093143.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-will-hubertus-heil-als-co-vorsitzenden-vorschlagen/100273065.html"
-     }
-    ]
    }
   ]
  },
  "payments": {
   "de": {
-   "24h": [],
+   "24h": [
+    {
+     "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+     "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/2/6/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg",
+     "n_sources": 1,
+     "time": "2026-12-20T14:48:00+00:00",
+     "sources": [
+      {
+       "name": "Heise",
+       "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+       "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html",
+     "image": "https://images.handelsblatt.com/Yg4xtOL23iiV/cover/900/506/0/0/315/315/0.5/0.5/toilette-von-grohe.jpg",
+     "n_sources": 1,
+     "time": "2026-12-20T09:19:53+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+       "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html"
+      }
+     ]
+    }
+   ],
    "7d": [
+    {
+     "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+     "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/2/6/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg",
+     "n_sources": 1,
+     "time": "2026-12-20T14:48:00+00:00",
+     "sources": [
+      {
+       "name": "Heise",
+       "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+       "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html",
+     "image": "https://images.handelsblatt.com/Yg4xtOL23iiV/cover/900/506/0/0/315/315/0.5/0.5/toilette-von-grohe.jpg",
+     "n_sources": 1,
+     "time": "2026-12-20T09:19:53+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+       "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html"
+      }
+     ]
+    },
     {
      "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5",
@@ -1029,34 +1066,6 @@
        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0UlhPOURsYzdmemRxZW1OSFdCbjFEcHlYcUhMTWtoanJmVVQtOVZ0c1ZsNXVEUWE0YUJKbmw0anJSQmlSYlVUdFd4VlFUR0dpV1VjenRHUm5kcXlXRTFIOUFDYVdTVE9rTW9UaXkzTnk3WnhLeDNr?oc=5"
       }
      ]
-    },
-    {
-     "title": "Deutsche Banken bilden gemessen an den NPLs weiterhin eher wenig Risikovorsorge",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2VxSnRQZElRanRHTDlUU0x0ZmsxZTcxUnYyNEN2SkRYbmZDWWVyQlFoVy0zQlJIUDh2R2lOWGVlQTVvd0g0MEJjc3djSHBZYkl6d0UwTTlBSEtFb3VqYTM5TXBfWjZDSzlLWTBWNlZkVUUxajVSTUxUMy03UjduZnNxY3dHSUNCS05HUTRGRHh6N2lKQkR0TVNLUncxQ2JSMkREVjlCMm11THBDLVBHcmlB?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T04:08:51+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "Deutsche Banken bilden gemessen an den NPLs weiterhin eher wenig Risikovorsorge",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2VxSnRQZElRanRHTDlUU0x0ZmsxZTcxUnYyNEN2SkRYbmZDWWVyQlFoVy0zQlJIUDh2R2lOWGVlQTVvd0g0MEJjc3djSHBZYkl6d0UwTTlBSEtFb3VqYTM5TXBfWjZDSzlLWTBWNlZkVUUxajVSTUxUMy03UjduZnNxY3dHSUNCS05HUTRGRHh6N2lKQkR0TVNLUncxQ2JSMkREVjlCMm11THBDLVBHcmlB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "\"Filialbanken können heutzutage nicht mehr so tun, als gäbe es keine ETFs\"",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1ZITXQ4b1hUbWg1OWxaRHFlcTRtbkpuc2h4ZllQVmh2LWYwYUpzOHdsdjZXTlZ1bGhPR2toaDZXbktTR1R3LUtiUjdRSHlWU2xlbVNPY3RxbWhScDdISDBMSlFRWGMtc0RfV2xTSUZBWmtyaWprUmhxR1RVLXZKUEtScUIzWWVlbWFlblR6aU53TEZKMVMtOGMyYlV4VXBXaFgtRmdDWE1RZl9iX3dqMHdkUW9RVzl2aGJvZThKVHE?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T04:07:37+00:00",
-     "sources": [
-      {
-       "name": "Finanz-Szene",
-       "title": "\"Filialbanken können heutzutage nicht mehr so tun, als gäbe es keine ETFs\"",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS1ZITXQ4b1hUbWg1OWxaRHFlcTRtbkpuc2h4ZllQVmh2LWYwYUpzOHdsdjZXTlZ1bGhPR2toaDZXbktTR1R3LUtiUjdRSHlWU2xlbVNPY3RxbWhScDdISDBMSlFRWGMtc0RfV2xTSUZBWmtyaWprUmhxR1RVLXZKUEtScUIzWWVlbWFlblR6aU53TEZKMVMtOGMyYlV4VXBXaFgtRmdDWE1RZl9iX3dqMHdkUW9RVzl2aGJvZThKVHE?oc=5"
-      }
-     ]
     }
    ],
    "30d": [
@@ -1137,6 +1146,25 @@
      ]
     },
     {
+     "title": "Sparkassen starten Google Pay und neue Regeln für Debt Fonds",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEQ5NzVaSnRORWswd3VCYXVSaFM3WVVJZlM0cE9YdGxFRUtUN2daenI3VUtfNFVjOC1kLWZkaFViQ1VzVC1kaFlJaENpNEc5N0hTc0FheW0tUEp5dVFjYU1JRVU0REl1SEFoRm5Vd0hvY20wRmdlQkJqV1JaWWEtdmRncUh2ZmFaVHIwUDJEUjdxcDhYMFE?oc=5",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/8/0/7/2026-12-02-Spk-Card-in-Google_Wallet-Smartwatch-15b70515ea153f58-2915dd30937c62ec.png",
+     "n_sources": 2,
+     "time": "2026-12-03T11:04:48+00:00",
+     "sources": [
+      {
+       "name": "Payment & Banking",
+       "title": "Sparkassen starten Google Pay und neue Regeln für Debt Fonds",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEQ5NzVaSnRORWswd3VCYXVSaFM3WVVJZlM0cE9YdGxFRUtUN2daenI3VUtfNFVjOC1kLWZkaFViQ1VzVC1kaFlJaENpNEc5N0hTc0FheW0tUEp5dVFjYU1JRVU0REl1SEFoRm5Vd0hvY20wRmdlQkJqV1JaWWEtdmRncUh2ZmFaVHIwUDJEUjdxcDhYMFE?oc=5"
+      },
+      {
+       "name": "Heise",
+       "title": "Sparkassenkarten-Nutzung in Google Pay ab sofort möglich",
+       "link": "https://www.heise.de/news/Jetzt-da-Sparkassen-Zahlungskarten-mit-Google-Pay-nutzbar-11545293.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
      "title": "Europas Zahlungsverkehr in Bewegung: Weiterer Wero-Rollout, D€ und N26-Pläne",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9ja3l2eGZDVlBkeENPV0NPcGowQ1pyTWpwZFNxb25Ld3A1Y05zZW9lRTN6clFTMHc3Y0RBQWJuVDdRc0Z3Z3h1ejkxOEowQjFVT0ZZRl9TVEI2aW92Tmctc1J2Uk0tZ3l2UDhOMjhFcFV2WXNwMnVPajNrYXVoaXBWZEc2dDZjX055NElvWi1mWGpRUUVpa0Nac00tQi1sc3g5UkZpajdaclE?oc=5",
      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/2/7/shutterstock_2662120995-a15674326e030c35.jpeg",
@@ -1175,6 +1203,34 @@
      ]
     },
     {
+     "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+     "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/2/6/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg",
+     "n_sources": 1,
+     "time": "2026-12-20T14:48:00+00:00",
+     "sources": [
+      {
+       "name": "Heise",
+       "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+       "link": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html",
+     "image": "https://images.handelsblatt.com/Yg4xtOL23iiV/cover/900/506/0/0/315/315/0.5/0.5/toilette-von-grohe.jpg",
+     "n_sources": 1,
+     "time": "2026-12-20T09:19:53+00:00",
+     "sources": [
+      {
+       "name": "Handelsblatt",
+       "title": "Industrie: „Zu viel bezahlt“, aber „langfristig erfolgreich“: Grohe wird von einer Last zum Gewinnbringer",
+       "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-wird-von-einer-last-zum-gewinnbringer/100278593.html"
+      }
+     ]
+    },
+    {
      "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5",
      "image": "",
@@ -1185,48 +1241,6 @@
        "name": "Finanz-Szene",
        "title": "Raisin Bank kappt nächstes Geschäftsfeld – und mutiert endgültig zur internen Werkbank",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXJsaVRVRHdXaVU2S3J0alViWmRqeFQzUFZDTWE2b2RMVGV1ZFRUOVIwbFBjT3RhSjFPV1RsdXV4U3pxeC1VUFpzeEkzY3FuYnZTQUdIdHk3OWRvcVdaMkpjODhuazZHemw5ZXExVnFKOHFGay1kaXpUU25LWjFfdHcwa1FvQUduSm9SeS1aOE1IY3JnUDlFUWtCZWI5b0w2T3BRVU0tWF96VF9DdWswZkR0SmY5WUdSbWdRbFpB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Betrugsbekämpfung: Deutsche Banken bei Datenintegration stark, bei KI‑Agenten im Rückstand",
-     "link": "https://www.it-finanzmagazin.de/ki-agenten-betrugsbekaempfung-deutschland-256147/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T14:58:21+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Betrugsbekämpfung: Deutsche Banken bei Datenintegration stark, bei KI‑Agenten im Rückstand",
-       "link": "https://www.it-finanzmagazin.de/ki-agenten-betrugsbekaempfung-deutschland-256147/"
-      }
-     ]
-    },
-    {
-     "title": "Vom Passwort zum Passkey: Ohne Passwort, Smartphone genügt – Der Durchbruch mit FIDO2 (Teil 4)",
-     "link": "https://www.it-finanzmagazin.de/fido2-webauthn-ctap2-passwortloser-login-256094/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T12:30:50+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Vom Passwort zum Passkey: Ohne Passwort, Smartphone genügt – Der Durchbruch mit FIDO2 (Teil 4)",
-       "link": "https://www.it-finanzmagazin.de/fido2-webauthn-ctap2-passwortloser-login-256094/"
-      }
-     ]
-    },
-    {
-     "title": "Fast jede zweite Bank hinkt bei DORA hinterher, warnt die EZB",
-     "link": "https://www.it-finanzmagazin.de/umsetzung-dora-ezb-it-dienstleister-256129/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-18T11:24:18+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Fast jede zweite Bank hinkt bei DORA hinterher, warnt die EZB",
-       "link": "https://www.it-finanzmagazin.de/umsetzung-dora-ezb-it-dienstleister-256129/"
       }
      ]
     }
@@ -1444,29 +1458,24 @@
    ],
    "30d": [
     {
-     "title": "CBI, Bancomat und Nexi bauen italienische Infrastruktur für den digitalen Euro auf",
-     "link": "https://www.finextra.com/newsarticle/48792/cbi-bancomat-and-nexi--to-build-italian-digital-euro-infrastructure?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "title": "Robinhood beantragt bei der OCC eine nationale Banklizenz für Treuhandbanken",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5",
      "image": "",
-     "n_sources": 3,
-     "time": "2026-11-23T12:03:04+00:00",
+     "n_sources": 2,
+     "time": "2026-12-16T11:49:01+00:00",
      "sources": [
       {
-       "name": "Finextra",
-       "title": "CBI, Bancomat and Nexi to build Italian digital euro infrastructure",
-       "link": "https://www.finextra.com/newsarticle/48792/cbi-bancomat-and-nexi--to-build-italian-digital-euro-infrastructure?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
        "name": "The Paypers",
-       "title": "CBI and BANCOMAT sign MoU for Italian digital euro platform with Nexi",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGJVd19FUzR0T25WTkp4eFBvUFNYbHdpRVhVaGJLYkxINE9NSzdnclAzSXhxQnVBd0VkdVFkTDlvcmRIQUNHQkNReXNVdldJa1VKRjZyZmM1TWtLT3NJYU01b0FkcHFxSExiVk1EQ052LVdBcUpoWUNyVGkxY1ZOdUp1VDAyT1RTS3RPckxZbWllZGxvZEc2M0ltLUt6SWJLRGE4R1hKTmQ4UU1MNGJMMmY1MFFEMmtrQ3c?oc=5"
+       "title": "Robinhood files for OCC national trust bank charter",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5"
       },
       {
        "name": "Fintech Futures",
-       "title": "Nexi, CBI, and Bancomat join forces to build Italy's digital euro infrastructure",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS1hBQ05EdFNDYWVFNDZ0aUxJcVpoSWFzRnMtTUY1UXg4c1JUaFVrei1vQlZqVHcxaDJJQTZyZ3JTZ2Z4dXdOZFZWZXRlRWsxRGtTdDl4WXJLXy0xYnRBZnBPQ0Z5U1NUbi1UZjRSN0V5OUtxVE80N3JIZ0Jsczg4YXdLYWZLOVFTamN2OHhZS3N4dk9ESjc3XzNEVndrSmJkUGdWMWVxdHN4ZzJnckVIVGRrV3dBZkx4R0ZJTXMyaXBMdU1SLWJDbjJmeDd3X1pEbTdNckFmY04?oc=5"
+       "title": "OCC grants Payward conditional approval for national trust bank charter",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZVpCcXctTEJwcmxFSU1OZl9HdXN2dFhZblhITHlvN1BwLUdXbjNwX2FJRVd1dlk0VUpiVTY5ajJVQzlHMTlMUFhNRFc4Tmp6dHd0SzdwV2FydnF0VDY5NXZ3TDBwbzVGczBKY2kwd2Q4WDlWcHc5TXhuTTRZY2V1eEF0U1VBYUswU2Nfc1B6QjhpSlR5YWhlcl9pZ0FUV1pDZEFDbnJUZGpmWUtvTUtXajBvSjdFb3hPTXNkV0pR?oc=5"
       }
      ],
-     "title_orig": "CBI, Bancomat and Nexi to build Italian digital euro infrastructure"
+     "title_orig": "Robinhood files for OCC national trust bank charter"
     },
     {
      "title": "Prognosen zu Zahlungen im Jahr 2027: Was KMU im Vereinigten Königreich wissen müssen",
@@ -1487,26 +1496,6 @@
       }
      ],
      "title_orig": "2027 payments predictions: what UK SMEs need to know"
-    },
-    {
-     "title": "Robinhood beantragt bei der OCC eine nationale Banklizenz für Treuhandbanken",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-16T11:49:01+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Robinhood files for OCC national trust bank charter",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "OCC grants Payward conditional approval for national trust bank charter",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZVpCcXctTEJwcmxFSU1OZl9HdXN2dFhZblhITHlvN1BwLUdXbjNwX2FJRVd1dlk0VUpiVTY5ajJVQzlHMTlMUFhNRFc4Tmp6dHd0SzdwV2FydnF0VDY5NXZ3TDBwbzVGczBKY2kwd2Q4WDlWcHc5TXhuTTRZY2V1eEF0U1VBYUswU2Nfc1B6QjhpSlR5YWhlcl9pZ0FUV1pDZEFDbnJUZGpmWUtvTUtXajBvSjdFb3hPTXNkV0pR?oc=5"
-      }
-     ],
-     "title_orig": "Robinhood files for OCC national trust bank charter"
     },
     {
      "title": "Umnia Bank setzt auf Atos und Backbase für digitales Banking",
@@ -1647,6 +1636,26 @@
       }
      ],
      "title_orig": "Mesh acquires Aurex to connect stablecoins and Pix in Brazil"
+    },
+    {
+     "title": "Atome sichert sich eine Kreditfazilität in Höhe von 170 Mio. USD für das Wachstum in Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT29EVjlCUVFQWkhJYkdsdHpFUklQcmsydld0LWU0Q3lEbmVWNVZsVmJZQ0lpa3RmMHB1MFlSTFlHMzdBMGxIeHd6c1dxUmc3RjB4WDgxZS1WOE8wV2VjdzlIV2JndjFxclZQRmx4aGMwNHBrT0tqbXhtbUVJRFVWVnlLOTktWl9pVzFLMi0yc0tBTElreW1aV25mMUVYUQ?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-10T16:10:42+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Atome secures USD 170 mln credit facility for Malaysia growth",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT29EVjlCUVFQWkhJYkdsdHpFUklQcmsydld0LWU0Q3lEbmVWNVZsVmJZQ0lpa3RmMHB1MFlSTFlHMzdBMGxIeHd6c1dxUmc3RjB4WDgxZS1WOE8wV2VjdzlIV2JndjFxclZQRmx4aGMwNHBrT0tqbXhtbUVJRFVWVnlLOTktWl9pVzFLMi0yc0tBTElreW1aV25mMUVYUQ?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "FX risk management fintech Bound lands $50m Viola Credit debt facility",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3dWNndaeDNSaElxVEpYTVRKYld6c0tTWG9iN0k3SmpMd2NuMDdjMjdaRTRCV1pkX3BaOFU3WWcxWTdkNDI4N2lFcDAwcUpPeUV5a24wSkVoSGlCcWVwNHZCNDAyXzFkVnMtTEZDTENWbHRBUTlQRGdmYlZEcTFFTlBGZ1ItMC1uVGZUNC1QQmo0ZGQzVzZjOGNmRU5lTUJaXzJqc09Sb2k3RWpwN0NF?oc=5"
+      }
+     ],
+     "title_orig": "Atome secures USD 170 mln credit facility for Malaysia growth"
     }
    ]
   },
@@ -2016,26 +2025,6 @@
      "title_orig": "Coinflow raises $42m"
     },
     {
-     "title": "Intelligenz in die Tat umsetzen: KI-gestützte Betrugsprävention im Zeitalter des Agentic Commerce",
-     "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://imgproxy.divecdn.com/UDnTBozrglIMubBnWICp1Z1RG0-1p0v9Evq4mXkJBlw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzUxNTQyMTkwLmpwZw==.webp",
-     "n_sources": 2,
-     "time": "2026-12-16T17:13:45+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
-       "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "Payments Dive",
-       "title": "Agentic fraud creeps into holidays",
-       "link": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
-      }
-     ],
-     "title_orig": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce"
-    },
-    {
      "title": "Intermex erhält einstweilige Verfügung im Rahmen der Klage gegen die Fusion mit Western Union",
      "link": "https://www.finextra.com/pressarticle/111960/intermex-granted-temporary-restraining-order-in-western-union-merger-transaction-suit?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "https://imgproxy.divecdn.com/8rYymsYlLPzcUrfx6jCMpXYDaAidDKQJJHCDMm7RsSg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTQzMTY5OTE1LmpwZw==.webp",
@@ -2054,6 +2043,26 @@
       }
      ],
      "title_orig": "Intermex granted temporary restraining order in Western Union merger transaction suit"
+    },
+    {
+     "title": "PayPal führt BNPL-Optionen für Apple Pay ein",
+     "link": "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/07/SB7paypal-digital-wallets.png?w=457&quality=82",
+     "n_sources": 2,
+     "time": "2026-12-10T15:19:00+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "PayPal brings BNPL options to Apple Pay",
+       "link": "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "PYMNTS",
+       "title": "PayPal Brings Pay Later to Apple Pay",
+       "link": "https://www.pymnts.com/bnpl/2026/paypal-brings-pay-later-to-apple-pay/"
+      }
+     ],
+     "title_orig": "PayPal brings BNPL options to Apple Pay"
     }
    ]
   }
@@ -2065,54 +2074,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "handball em frauen finale übertragung",
-      "link": "https://ran.joyn.de/sports/handball/em-frauen/handball-em-finale-deutschland-vs-frankreich-heute-live-im-free-tv-und-kostenlosen-stream-uhrzeit-uebertragung-234731",
-      "meta": "5000+ Suchanfragen"
-     },
-     {
-      "title": "olympische spiele",
-      "link": "https://www.bild.de/sport/olympia/olympia-2032-sportler-fassungslos-aufstand-gegen-drohendes-olympia-aus-6b255b1f27544939c2f0e9de",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "соединенные штаты америки",
-      "link": "https://meduza.io/news/2026/12/20/ft-zelenskiy-ne-mozhet-naznachit-posla-ukrainy-v-ssha-vse-kandidaty-otkazyvayutsya-ot-etoy-dolzhnosti",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "schüsse",
-      "link": "https://www.br.de/nachrichten/bayern/schuesse-in-regensburger-bar-zwei-verletzte-zwei-festnahmen,VeL3x4n",
+      "title": "christian lell",
+      "link": "https://www.rtl.de/unterhaltung/stars/christian-lell-zieht-sich-von-bill-kaulitz-zurueck-nein-ich-liebe-ihn-nicht-id31665628.html",
       "meta": "2000+ Suchanfragen"
      },
      {
-      "title": "stuttgart ii – saarbrücken",
-      "link": "https://www.kicker.de/vfb-ii-gegen-saarbruecken-2026-liga-5233388/ticker",
+      "title": "ard mediathek",
+      "link": "https://www.mdr.de/kultur/kino-und-film/weihnachten-kinder-familie-filme,maerchen-mediathek-102.html",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "horner rennbahn",
+      "link": "https://www.ndr.de/nachrichten/hamburg/u-bahnhof-horner-rennbahn-gestuerzter-rettet-sich-vor-einfahrender-bahn,kurzehh-5224.html",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "1. fsv mainz 05 – leverkusen",
+      "link": "https://www.kicker.de/leverkusen-gegen-fsv-mainz-2026-handball-bundesliga-frauen-5243037/ticker",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "ios",
-      "link": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/",
+      "title": "handball wm 2027",
+      "link": "https://sportbild.bild.de/sportmix/handball/handball-nationalspieler-verpasste-gislason-weil-er-weihnachtslieder-sang-6b27a9e28046f03a1d38e50b",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "riviera fc – monaco",
+      "link": "https://www.lefigaro.fr/sports/football/coupe-de-france/en-direct-coupe-de-france-l-ol-recoit-nancy-le-paris-fc-defie-sochaux-l-om-en-piste-face-a-castanet-les-32es-de-finale-se-poursuivent-20261220",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "magdeburger weihnachtsmarkt",
-      "link": "https://www.zdfheute.de/politik/deutschland/magdeburg-weihnachtsmarkt-anschlag-zwei-jahre-danach-100.html",
+      "title": "genua – udinese",
+      "link": "https://www.transfermarkt.de/sportwetten/tipps/cfc-genua-vs-udinese-wett-tipp-20-12-2026/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "christian anderson jr",
-      "link": "https://www.nba.com/watch/video/game-recap-hornets-121-thunder-109-dec-18",
-      "meta": "200+ Suchanfragen"
+      "title": "britney spears",
+      "link": "https://ktla.com/news/local-news/home-of-britney-spears-former-manager-burglarized/",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "мелания трамп",
-      "link": "https://www.bbc.com/russian/articles/ck7v2vgzz7qmo",
-      "meta": "200+ Suchanfragen"
+      "title": "fortuna düsseldorf heute",
+      "link": "https://rp-online.de/sport/fussball/fortuna/fortuna-duesseldorf-gegen-rot-weiss-essen-im-live-ticker-zur-3-liga_aid-95479107",
+      "meta": "2000+ Suchanfragen"
      },
      {
-      "title": "aachen",
-      "link": "https://www.aachener-zeitung.de/lokales/region-aachen/aachen/mehrere-braende-in-aachener-innenstadt-feuer-greift-auf-buden-des-weihnachtsmarktes-ueber/166526994.html",
-      "meta": "200+ Suchanfragen"
+      "title": "nicolo tresoldi",
+      "link": "https://www.goal.com/en/news/tresoldi-breaks-his-silence-on-barcelona-interest-how-wonderful/bltcb0c0385c89fed9f",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2179,31 +2188,32 @@
     "lang": "fr",
     "items": [
      {
-      "title": "2027",
-      "link": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220",
-      "meta": "5000+ Suchanfragen"
+      "title": "Union Saint-Gilloise – Club Brügge",
+      "link": "https://www.sportsgambler.com/betting-tips/football/union-saint-gilloise-vs-club-brugge-prediction-lineups-odds-2026-12-20/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "union saint-gilloise – club brugge"
      },
      {
-      "title": "Château Renard",
-      "link": "https://www.larep.fr/chateau-renard-45220/faits-divers/des-vents-circonscrits-tres-violents-des-degats-importants-dans-une-commune-du-loiret_15114005/",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "chateau renard"
+      "title": "melania trump",
+      "link": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
+      "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "Wetter Marseille",
-      "link": "https://www.20minutes.fr/planete/previsions-meteo/4271131-20261220-meteo-marseille-previsions-dimanche-20-decembre-2026",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "meteo marseille"
-     },
-     {
-      "title": "florence portelli",
-      "link": "https://www.franceinfo.fr/decouverte/noel/le-rassemblement-national-declenche-une-deuxieme-polemique-apres-une-chanson-de-noel-d-aldebert-diffusee-dans-une-ecole-en-sarthe_8335788.html",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "saint-christophe-du-ligneron",
-      "link": "https://actu.fr/pays-de-la-loire/saint-christophe-du-ligneron_85204/victime-de-brulures-au-visage-un-homme-de-42-ans-transporte-a-lhopital-apres-lincendie-dune-maison-en-vendee_65203751.html",
+      "title": "kate middleton",
+      "link": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
       "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Vergessen Sie den Text nicht!",
+      "link": "https://www.programme-tv.net/news/tv/412730-n-oubliez-pas-les-paroles-marie-franchit-le-cap-des-300-000-euros-a-t-elle-reussi-a-depasser-kristofer-au-classement-des-meilleurs-maestros/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "n'oubliez pas les paroles !"
+     },
+     {
+      "title": "Rennfahrerin",
+      "link": "https://www.ouest-france.fr/sport/running/il-y-avait-des-visages-en-sang-comment-plusieurs-departs-des-championnats-de-france-de-5-km-ont-vire-au-chaos-c31c37a6-fc66-11f1-ac39-07ca3283b1bc",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "coureur"
      }
     ]
    },
@@ -2212,32 +2222,32 @@
     "lang": "it",
     "items": [
      {
-      "title": "mattarella",
-      "link": "https://www.ilfoglio.it/%7Bmain_section.full_slug%7D/2026/12/15/video/il-discorso-di-mattarella-alla-farnesina-e-le-stoccate-fra-le-righe-a-meloni-e-al-campo-largo--416720",
-      "meta": "200+ Suchanfragen"
+      "title": "scuderia ferrari",
+      "link": "https://www.gazzetta.it/motori/ferrari/storie/19-12-2026/ferrari-i-problemi-di-maranello-dopo-l-addio-di-vasseur/laddio-di-fred.shtml",
+      "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "Riesin von heute",
-      "link": "https://www.rainews.it/maratona/2026/12/sci-alpino-coppa-del-mondo-femminile-maschile-val-gardena-discesa-libera-superg-slalom-gigante-speciale-aggiornamenti-diretta-streaming-4e3e007e-86ef-4b41-bb90-8685715486bf.html",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "gigante femminile oggi"
-     },
-     {
-      "title": "barbara d'urso",
-      "link": "https://www.corriere.it/spettacoli/26_dicembre_20/barbara-d-urso-a-ballando-si-chiude-un-cerchio-con-milly-ottimo-rapporto-ma-lascio-la-giurata-non-e-il-mio-ruolo-9c2d0b22-8fd3-4be2-8610-81ca8d1abxlk.shtml",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "Dolomiti Bellunesi – Pergolettese",
-      "link": "https://www.calciomercato.com/notizie/streaming-online-tv-dove-guardare-dolomiti-bellunesi-v-pergolettese/blte72d414e75b2670e",
+      "title": "Epic Games kostenlose Spiele Weihnachten",
+      "link": "https://www.everyeye.it/notizie/giochi-pc-gratis-natale-regalo-oggi-epic-store-avventura-sci-fi-917660.html",
       "meta": "200+ Suchanfragen",
-      "title_orig": "dolomiti bellunesi - pergolettese"
+      "title_orig": "epic games giochi gratis natale"
      },
      {
-      "title": "Kaufkraft",
-      "link": "https://www.corriere.it/economia/lavoro/26_dicembre_20/gli-stipendi-salgono-il-potere-d-acquisto-no-in-cinque-anni-persi-2-755-euro-lordi-all-anno-19f93457-0a1c-4fce-9c6f-d10a3a13cxlk.shtml",
+      "title": "samantha de grenet",
+      "link": "https://mediasetinfinity.mediaset.it/video/verissimo/samantha-de-grenet-ho-avuto-tanta-paura_F314717301028C65",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "Turin - Dinamo Sassari",
+      "link": "https://stream24.ilsole24ore.com/video/sport24/basket-sport-e-solidarieta-reale-mutua-riunisce-torino-e-sassari-svelare-maglia-natale/AJFEbkrC",
       "meta": "200+ Suchanfragen",
-      "title_orig": "potere d'acquisto"
+      "title_orig": "torino - dinamo sassari"
+     },
+     {
+      "title": "Union SG – Club Brügge",
+      "link": "https://www.hln.be/jupiler-pro-league/live-18u30-ivan-leko-verrast-club-brugge-speelt-met-drie-centrale-verdedigers-in-het-dudenpark-union-wel-met-vertrouwde-basiself~a262a33d/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "union sg - club brugge"
      }
     ]
    },
@@ -2246,33 +2256,31 @@
     "lang": "es",
     "items": [
      {
-      "title": "Das Versprechen einlösen",
-      "link": "https://www.rtve.es/play/noticias/20261220/avance-semanal-promesa-21-25-diciembre/17366200.shtml",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "avance la promesa"
-     },
-     {
-      "title": "pflanzen",
-      "link": "https://okdiario.com/economia/multan-agricultor-73-anos-pagar-mas-35-000-euros-eliminar-sin-permiso-277-hectareas-vegetacion-autoctona-mejorar-sus-tierras-21432974",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "vegetación"
-     },
-     {
-      "title": "manchester united football club",
-      "link": "https://www.bbc.com/sport/football/articles/c60md3zxl27do",
+      "title": "zaragoza - real madrid",
+      "link": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/previas/casademont-zaragoza-real-madrid-el-lider-busca-un-nuevo-triunfo-a-domicilio-18-12-2026",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "AL",
-      "link": "https://www.bbc.com/news/articles/c933g3k08dd7o",
+      "title": "<g id=\"1\">Frankreich</g>",
+      "link": "https://efe.com/mundo/2026-12-20/exteriores-israel-francia-hamas-ayuda-ninos/",
       "meta": "500+ Suchanfragen",
-      "title_orig": "jd"
+      "title_orig": "francia"
      },
      {
-      "title": "Evakuierung",
-      "link": "https://www.ukrinform.es/rubric-ato/4197031-un-grupo-de-evacuacion-bajo-un-ataque-aereo-en-la-region-de-jarkiv.html",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "evacuación"
+      "title": "genoa - udinese",
+      "link": "https://www.gazzetta.it/calcio/fantanews/20-12-2026/genoa-udinese-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Al-Nassr",
+      "link": "https://www.reutersconnect.com/item/saudi-super-cup-semi-final-al-nassr-v-al-kholood/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQVMyMDY",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "al nassr"
+     },
+     {
+      "title": "union berlin – hoffenheim",
+      "link": "https://www.kicker.de/union-gegen-hoffenheim-2026-bundesliga-5226932/ticker",
+      "meta": "100+ Suchanfragen"
      }
     ]
    },
@@ -2281,32 +2289,32 @@
     "lang": "en",
     "items": [
      {
-      "title": "antti niemi",
-      "link": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+      "title": "Alavés vs. Elche",
+      "link": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "alavés vs elche"
+     },
+     {
+      "title": "noni madueke",
+      "link": "https://www.football365.com/news/liverpool-revelation-forces-awkward-rethink-french-madueke-signed-silly-money",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "senne lammens",
+      "link": "https://www.telegraaf.nl/sport/voetbal/live-buitenlands-voetbal-arsenal-verdubbelt-voorsprong-manchester-united-virtueel-allerlaatste-in-premier-league/166501432.html",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Rosenborg BK",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "rosenborg fc"
+      "title": "Opta-Statistiken",
+      "link": "https://www.bbc.co.uk/sport/football/live/cm4gn5n5130pt",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "opta stats"
      },
      {
-      "title": "lhuan-dre pretorius",
-      "link": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "Raumschiff",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "starship"
-     },
-     {
-      "title": "M25-Verschlüsse",
-      "link": "https://www.thesun.co.uk/news/41459213/m25-heathrow-closed-crash-diversions/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "m25 closures"
+      "title": "United-Ausstattungen",
+      "link": "https://www.premierleague.com/en/news/4783040",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "united fixtures"
      }
     ]
    },
@@ -2315,32 +2323,32 @@
     "lang": "pl",
     "items": [
      {
-      "title": "magda gessler",
-      "link": "https://www.pomponik.pl/plotki/news-niespodziewany-zwrot-ws-magdy-gessler-i-to-tuz-przed-samymi,nId,23590762",
+      "title": "William und Kate",
+      "link": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "william i kate"
+     },
+     {
+      "title": "getafe – levante",
+      "link": "https://bolavip.com/pe/futbol-europeo/alineaciones-de-getafe-y-levante-por-la-laliga-formaciones-probables",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Deutschland",
-      "link": "https://tysol.pl/wiadomosci/niemcy-podjeli-decyzje-zmiany-przy-granicy-z-polska,233524",
-      "meta": "5000+ Suchanfragen",
-      "title_orig": "niemcy"
-     },
-     {
-      "title": "góra kalwaria",
-      "link": "https://www.fakt.pl/wydarzenia/polska/warszawa/gora-kalwaria-piaseczno-samochod-wjechal-w-sciane-budynku-nie-zyje-jedna-osoba/047r1fs",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "petrol",
-      "link": "https://www.money.pl/mobility/maksymalne-ceny-paliw-do-gory-tyle-zaplaca-kierowcy-do-poniedzialku-7363219212159392a.html",
-      "meta": "10000+ Suchanfragen",
-      "title_orig": "benzyna"
-     },
-     {
-      "title": "Europäische Staatsanwaltschaft",
-      "link": "https://tvn24.pl/swiat/partia-vox-pod-lupa-prokuratury-europejskiej-przeszukano-siedzibe-partii-w-madrycie-st9392949",
+      "title": "Al-Nassr gegen Al-Kholood",
+      "link": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
       "meta": "100+ Suchanfragen",
-      "title_orig": "prokuratura europejska"
+      "title_orig": "al-nassr vs al kholood"
+     },
+     {
+      "title": "Deportivo Alavés – Elche",
+      "link": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "deportivo alaves – elche"
+     },
+     {
+      "title": "genoa – udinese",
+      "link": "https://pilot.wp.pl/vod/kanaly-tv,34/eleven-sports-3-hd,7922/2026-12-25/liga-wloska---mecz-genoa-cfc---udinese-calcio,10287710",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2418,34 +2426,31 @@
     "lang": "en",
     "items": [
      {
-      "title": "Schermaschine",
-      "link": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+      "title": "Flyers gegen Bruins",
+      "link": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-flyers-x1941",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "flyers vs bruins"
+     },
+     {
+      "title": "ajax",
+      "link": "https://www.ad.nl/voetbal/live-eredivisie-ajax-met-dies-janse-op-plek-van-niet-fitte-youri-baas-begonnen-in-deventer~abb3e6e0/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "tj hockenson",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-is-expected-to-play-on-sunday-night",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Ajax FC",
+      "link": "https://english.ajax.nl/articles/berghuis-scored-ajax-s-best-goal-of-november/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "clippers"
+      "title_orig": "ajax fc"
      },
      {
-      "title": "NEW YORK STATE POLICE …………………………………………………………………………………….. 43",
-      "link": "https://www.localsyr.com/news/local-news/state-trooper-criminal-contempt/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "new york state police"
-     },
-     {
-      "title": "NJ-Lotterie",
-      "link": "https://www.yahoo.com/news/articles/nj-lottery-pick-3-pick-050035397.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "nj lottery"
-     },
-     {
-      "title": "cnn-news",
-      "link": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "cnn news"
-     },
-     {
-      "title": "Iran-Kriegsnachrichten",
-      "link": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "iran war news"
+      "title": "kc concepcion",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2454,31 +2459,30 @@
     "lang": "en",
     "items": [
      {
-      "title": "H-1B-Visum",
-      "link": "https://telugu.oneindia.com/news/international/nearly-14-000-indian-tech-professionals-leave-the-us-in-2026-amid-h-1b-visa-changes-and-layoff-fears-519973.html",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "h 1b వీసా"
+      "title": "finn allen",
+      "link": "https://trends.google.com/trends/explore?geo=IN&q=finn%20allen",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "ട്രാവിസ് ഹെഡ്",
-      "link": "https://www.manoramaonline.com/sports/cricket/2026/12/19/psl-hyderabad-kingsmen-owner-reveals-dollar-50-million-annual-offer-for-virat-kohli-to-join-psl-2027.html",
-      "meta": "100+ Suchanfragen"
+      "title": "piero hincapié",
+      "link": "https://onefootball.com/es/noticias/la-crisis-se-agrava-todo-lo-que-va-mal-en-el-manchester-united-43995753",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Black Clover – Staffel 2",
-      "link": "https://www.imdb.com/news/ni66158679/?ref_=ttnw_art_perm",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "black clover season 2"
-     },
-     {
-      "title": "ColorOS 17 OnePlus Oppo Zeitplan",
-      "link": "https://www.androidauthority.com/oneplus-11-coloros-17-android-17-update-3747574/",
+      "title": "Getafe vs. Levante",
+      "link": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-getafe-v-levante/blta2b0cf41ef228af2",
       "meta": "200+ Suchanfragen",
-      "title_orig": "coloros 17 oneplus oppo schedule"
+      "title_orig": "getafe vs levante"
      },
      {
-      "title": "narendra modi",
-      "link": "https://www.narendramodi.in/prime-minister-narendra-modis-message-during-mathru-shakthige-abhivandhane-in-bengaluru-611299",
+      "title": "wurde Scout aus dem Bigg-Boss-Haus geworfen?",
+      "link": "https://news.abplive.com/entertainment/ott/bigg-boss-20-scoutop-tanmay-singh-evicted-from-salman-khan-s-show-1881010",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "is scout evicted from bigg boss house"
+     },
+     {
+      "title": "saudi arabia",
+      "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "meta": "200+ Suchanfragen"
      }
     ]
@@ -2488,33 +2492,31 @@
     "lang": "pt",
     "items": [
      {
-      "title": "Aberdeen vs. Celtic",
-      "link": "https://news.bet365.com/en-gb/article/aberdeen-v-celtic-confirmed-lineups-and-team-news/2026121715142643527",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "aberdeen x celtic"
+      "title": "petrobras",
+      "link": "https://economia.uol.com.br/noticias/redacao/2026/12/20/petrobras.htm",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "Turin",
-      "link": "https://www.initaly.it/it/articolo/a-torino-la-de-lorean-di-ritorno-al-futuro-si-mostra-gratis-48435",
+      "title": "Sportvereinigung Fußballclub Monaco",
+      "link": "https://www.asmonaco.com/en/news/matthis-abline-we-need-to-show-the-same-mentality-as-we-did-against-lincoln",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "association sportive de monaco football club"
+     },
+     {
+      "title": "alan lescano",
+      "link": "https://www.netvasco.com.br/n/398710/boca-juniors-fez-consulta-sobre-a-situacao-de-lescano-e-estuda-apresentar-proposta-diz-site-argentino",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Schalke 04",
+      "link": "https://onefootball.com/de/wetten/tipps/schalke-04-vs-borussia-moenchengladbach-20-12-2026",
       "meta": "100+ Suchanfragen",
-      "title_orig": "torino"
+      "title_orig": "schalke 04"
      },
      {
-      "title": "UOL Autos",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/18/gm-pace-aquisicao.ghtml",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "uol carros"
-     },
-     {
-      "title": "Gesetz der Dosimetrie",
-      "link": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "lei da dosimetria"
-     },
-     {
-      "title": "cblol",
-      "link": "https://www.terra.com.br/esportes/pain-gaming-anuncia-elenco-e-comissao-tecnica-para-a-copa-cblol-2027,99a6b2353483a9028e9b4352f27e8497u50vdtgi.html",
-      "meta": "100+ Suchanfragen"
+      "title": "bárbara borges",
+      "link": "https://oglobo.globo.com/play/noticia/2026/12/20/apos-afastamento-de-xuxa-barbara-borges-publica-video-agradecendo-mobilizacao-por-sua-participacao-no-o-ultimo-voo-da-nave-estarei-na-plateia.ghtml",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2523,34 +2525,33 @@
     "lang": "ja",
     "items": [
      {
-      "title": "Queens Climax",
-      "link": "https://news.yahoo.co.jp/articles/6ee23e1a08bcda9996199f45e8080b44bc5b2e45",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "クイーンズクライマックス"
+      "title": "Union Berlin gegen Hoffenheim",
+      "link": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "ウニオン・ベルリン 対 ホッフェンハイム"
      },
      {
-      "title": "Das Wetter morgen",
-      "link": "https://news.yahoo.co.jp/pickup/6606979",
-      "meta": "200000+ Suchanfragen",
-      "title_orig": "明日の天気"
+      "title": "epl",
+      "link": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Shizuka-chan",
-      "link": "https://news.yahoo.co.jp/articles/94393e2f011d250f940cbe163823c0f2aa4b6e33",
+      "title": "Christos Tzolis",
+      "link": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/arsenal-vs-manchester-united-premier-league-md16-livestreaming-20261221/zlt2xx9dxqsn1dtfmcy20v8kq",
       "meta": "1000+ Suchanfragen",
-      "title_orig": "しずちゃん"
+      "title_orig": "クリストス・ツォリス"
      },
      {
-      "title": "Buchmacher",
-      "link": "https://news.yahoo.co.jp/articles/743dc6729efdfe4bfe6c613cd86a4ff5dc67635b",
-      "meta": "10000+ Suchanfragen",
-      "title_orig": "ブックメーカー"
+      "title": "Arsenal gegen Manchester United",
+      "link": "https://bongda.com.vn/arsenal-2-0-man-united-hincapie-ghi-ban-thu-2-cho-phao-thu-d859555.html",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "arsenal đấu với man utd"
      },
      {
-      "title": "Wetter für morgen",
-      "link": "https://prensamercosur.org/2026/12/18/brasil-manaus-pode-chegar-a-33c-hoje-com-pancadas-isoladas-de-chuva-no-amazonas/",
+      "title": "Keisuke Goto",
+      "link": "https://news.yahoo.co.jp/articles/b87cbe70c59e63c22d2be3e347ae7f1dc0e3b9c8",
       "meta": "200+ Suchanfragen",
-      "title_orig": "clima para amanhã"
+      "title_orig": "後藤啓介"
      }
     ]
    },
@@ -2620,32 +2621,32 @@
      {
       "title": "Die Kosten für die Sanierung der Atommülldeponie Sellafield steigen innerhalb eines Jahres um 40 Mrd. GBP",
       "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-      "meta": "The Guardian · 109 Personen teilen",
+      "meta": "The Guardian · 175 Personen teilen",
       "title_orig": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year"
+     },
+     {
+      "title": "Die FDA genehmigt eine klinische Studie, bei der ein chinesischer Staatsbürger Krebspatienten Bleichmittel injiziert: „Das ist Wahnsinn“",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+      "meta": "The Guardian · 136 Personen teilen",
+      "title_orig": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’"
      },
      {
       "title": "Die Zahl der Festnahmen im Rahmen der Terrorismusbekämpfung im Vereinigten Königreich war im vergangenen Jahr sechsmal höher als in allen EU-Staaten zusammen",
       "link": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-      "meta": "The Guardian · 93 Personen teilen",
+      "meta": "The Guardian · 118 Personen teilen",
       "title_orig": "Counter-terror arrests in UK six times higher than all EU states combined last year"
      },
      {
       "title": "60 kostenlose Film-Noir-Filme",
       "link": "https://www.openculture.com/free_film_noir_movies",
-      "meta": "Open Culture · 80 Personen teilen",
+      "meta": "Open Culture · 105 Personen teilen",
       "title_orig": "60 Free Film Noir Movies"
      },
      {
       "title": "ICE bereitet sich auf landesweite Verhaftungen somalischer Flüchtlinge nach der Anweisung von Rubio vor",
       "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-      "meta": "CBS News · 80 Personen teilen",
+      "meta": "CBS News · 106 Personen teilen",
       "title_orig": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive"
-     },
-     {
-      "title": "Im Kopf des Grenzschutzbeamten, der einen Demonstranten in Chicago erschoss",
-      "link": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
-      "meta": "ProPublica · 129 Personen teilen",
-      "title_orig": "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester"
      }
     ]
    }
@@ -2656,7 +2657,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 60,
+   "count": 58,
    "error": ""
   },
   {
@@ -2677,14 +2678,14 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 165,
+   "count": 163,
    "error": ""
   },
   {
    "source": "Handelsblatt",
    "category": "news",
    "ok": true,
-   "count": 24,
+   "count": 27,
    "error": ""
   },
   {
@@ -2712,14 +2713,14 @@
    "source": "Handelsblatt",
    "category": "pay_de",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
    "source": "Heise",
    "category": "pay_de",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -2874,7 +2875,7 @@
    "category": "translate",
    "ok": true,
    "count": 96,
-   "info": "96 von 96 Überschriften übersetzt (neu in diesem Lauf: MyMemory 47). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "info": "96 von 96 Überschriften übersetzt (neu in diesem Lauf: MyMemory 45). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
    "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
