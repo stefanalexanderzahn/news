@@ -1,39 +1,34 @@
 {
- "generated": "2026-12-23T18:59:02+00:00",
+ "generated": "2026-12-24T01:28:33+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
    {
-    "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-    "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-    "image": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-23T09:42:00+00:00",
+    "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+    "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+    "image": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-24T00:57:06+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html"
+      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html"
      },
      {
       "name": "Spiegel",
-      "title": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "link": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858#ref=rss"
+      "title": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+      "link": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
-      "link": "https://www.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht"
-     },
-     {
-      "name": "FAZ",
-      "title": "Laut Studie: KI-Agenten von Anthropic täuschen häufiger als angenommen",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-agenten-von-anthropic-taeuschen-haeufiger-als-angenommen-201800515.html"
+      "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
      },
      {
       "name": "Handelsblatt",
-      "title": "KI: Anthropic-Agenten täuschen Entwickler offenbar häufiger als gedacht",
-      "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html"
+      "title": "Zollstreit: Handelsstreit-Pause zwischen USA und China bis Juli 2027 verlängert",
+      "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html"
      }
     ]
    },
@@ -67,31 +62,74 @@
     ]
    },
    {
-    "title": "SpaceX: Erstmals landen beide Starship-Komponenten erfolgreich",
-    "link": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/5f4f8a6a-8f25-44b0-a780-2bc054fefd30_w520_r2.08_fpx60_fpy49.jpg",
-    "n_sources": 4,
-    "time": "2026-12-23T15:52:00+00:00",
+    "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+    "image": "https://images.tagesschau.de/image/373a105e-fc47-49e0-be9f-517c47176d15/AAABoqUjNCU/AAABnSSvrFg/16x9-big/steinmeier-1532.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-24T00:21:15+00:00",
     "sources": [
      {
-      "name": "Spiegel",
-      "title": "SpaceX: Erstmals landen beide Starship-Komponenten erfolgreich",
-      "link": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705#ref=rss"
+      "name": "Tagesschau",
+      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
      },
      {
       "name": "Zeit Online",
-      "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas"
+      "title": "Bundespräsident: Steinmeier wirbt in Weihnachtsansprache für Dankbarkeit",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/weihnachtsansprache-bundespraesident-frank-walter-steinmeier-demokratie"
      },
      {
       "name": "FAZ",
-      "title": "USA: SpaceX fängt erstmals beide Starship-Stufen bei einer Mission auf",
-      "link": "https://www.faz.net/video/spacex-faengt-erstmals-beide-starship-stufen-bei-einer-mission-auf-201802127.html"
+      "title": "Weihnachtsansprache: Steinmeier: Dankbarkeit ist das Gegenmittel zu Hass und Wut",
+      "link": "https://www.faz.net/aktuell/politik/inland/steinmeiers-weihnachtsansprache-dankbarkeit-ist-mittel-gegen-hass-201803423.html"
+     }
+    ]
+   },
+   {
+    "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+    "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/009879e2-efa5-4605-b6f7-240a6825d678_w520_r2.08_fpx66.67_fpy50.jpg",
+    "n_sources": 3,
+    "time": "2026-12-23T23:21:03+00:00",
+    "sources": [
+     {
+      "name": "Spiegel",
+      "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+      "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Krieg gegen die Ukraine: Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
+      "link": "https://www.zeit.de/news/2026-12/23/ukraine-luftangriff-trifft-rotes-kreuz-in-kiew"
+     },
+     {
+      "name": "FAZ",
+      "title": "Liveblog Ukrainekrieg: Luftangriff trifft Rotes Kreuz in Kiew",
+      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-luftangriff-trifft-rotes-kreuz-in-kiew-faz-110683325.html"
+     }
+    ]
+   },
+   {
+    "title": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt",
+    "link": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/e55a1fb0-592c-44b8-8af3-8760b624737f_w520_r2.08_fpx42_fpy48.jpg",
+    "n_sources": 3,
+    "time": "2026-12-23T22:21:00+00:00",
+    "sources": [
+     {
+      "name": "Spiegel",
+      "title": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt",
+      "link": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss"
+     },
+     {
+      "name": "FAZ",
+      "title": "Vereinte NATIOnen: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+      "link": "https://www.faz.net/aktuell/politik/ausland/un-vollversammlung-bestaetigt-catherine-pollard-als-generalsekretaerin-201803525.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "SpaceX: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-      "link": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html"
+      "title": "United Nations: Erste Frau im Amt – Pollard als Übergangs-Generalsekretärin bestätigt",
+      "link": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html"
      }
     ]
    },
@@ -120,69 +158,45 @@
     ]
    },
    {
-    "title": "Alexander Schweitzer: Bundesarbeitsminister isst an Weihnachten vegan",
-    "link": "https://www.spiegel.de/panorama/leute/alexander-schweitzer-bundesarbeitsminister-isst-an-weihnachten-vegan-a-1dbcbec5-9b56-4f6e-bc6e-89dc4c14876d#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/2b0ac11b-1069-4b56-9e93-eb1108dad1b7_w520_r2.08_fpx59.31_fpy52.97.jpg",
+    "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+    "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+    "image": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1920",
     "n_sources": 3,
-    "time": "2026-12-23T12:09:06+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Alexander Schweitzer: Bundesarbeitsminister isst an Weihnachten vegan",
-      "link": "https://www.spiegel.de/panorama/leute/alexander-schweitzer-bundesarbeitsminister-isst-an-weihnachten-vegan-a-1dbcbec5-9b56-4f6e-bc6e-89dc4c14876d#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Fleischloses Festtagsmenü: Schweitzer feiert Weihnachten mit veganem Braten",
-      "link": "https://www.zeit.de/news/2026-12/23/schweitzer-feiert-weihnachten-mit-veganem-braten"
-     },
-     {
-      "name": "FAZ",
-      "title": "Bundesarbeitsminister: Alexander Schweitzer feiert Weihnachten mit veganem Braten",
-      "link": "https://www.faz.net/aktuell/gesellschaft/menschen/alexander-schweitzer-feiert-weihnachten-mit-veganem-braten-accg-201802007.html"
-     }
-    ]
-   },
-   {
-    "title": "Schweiz: Masern – mehr als 70 Menschen in Quarantäne",
-    "link": "https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/b7c64895-6b83-495f-9c22-54a60ee051c4_w520_r2.08_fpx49.34_fpy50.jpg",
-    "n_sources": 3,
-    "time": "2026-12-23T11:26:06+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Schweiz: Masern – mehr als 70 Menschen in Quarantäne",
-      "link": "https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Schweiz: Mehr als 70 Menschen nach Masernfällen in der Schweiz in Quarantäne",
-      "link": "https://www.zeit.de/gesundheit/2026-12/masern-schweiz-basel-quarantaene"
-     },
-     {
-      "name": "FAZ",
-      "title": "Masern in der Schweiz: Mehr als 70 Menschen in Quarantäne",
-      "link": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/masernfaelle-in-der-schweiz-mehr-als-70-menschen-in-quarantaene-accg-201801423.html"
-     }
-    ]
-   },
-   {
-    "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-    "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
-    "image": "https://images.tagesschau.de/image/73febd33-5438-4992-a9bd-94ba5a4e7a0a/AAABoqHpxyM/AAABnSSvrFg/16x9-big/dejan-soskic-100.jpg?width=1920",
-    "n_sources": 3,
-    "time": "2026-12-23T09:12:13+00:00",
+    "time": "2026-12-23T09:42:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+      "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html"
      },
+     {
+      "name": "Spiegel",
+      "title": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht",
+      "link": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858#ref=rss"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "KI: Anthropic-Agenten täuschen Entwickler offenbar häufiger als gedacht",
+      "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html"
+     }
+    ]
+   },
+   {
+    "title": "Serbien: Studentenbewegung benennt Ex-Banker Dejan Šoškić als Regierungschef",
+    "link": "https://www.spiegel.de/ausland/serbien-studentenbewegung-benennt-ex-banker-dejan-soskic-als-regierungschef-a-3d8601a6-f84f-42ee-ad8c-7aa8978c007c#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/719bc90f-82aa-4521-a735-7a5839626003_w520_r2.08_fpx30_fpy55.01.jpg",
+    "n_sources": 3,
+    "time": "2026-12-23T09:02:05+00:00",
+    "sources": [
      {
       "name": "Spiegel",
       "title": "Serbien: Studentenbewegung benennt Ex-Banker Dejan Šoškić als Regierungschef",
       "link": "https://www.spiegel.de/ausland/serbien-studentenbewegung-benennt-ex-banker-dejan-soskic-als-regierungschef-a-3d8601a6-f84f-42ee-ad8c-7aa8978c007c#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Dejan Šoškić: Serbische Studenten benennen Ex-Banker als künftigen Regierungschef",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/serbische-studentenbewegung-dejan-soskic-parlamentswahl-gxe"
      },
      {
       "name": "FAZ",
@@ -192,64 +206,79 @@
     ]
    },
    {
-    "title": "Cyberattacke: Finanzdienstleister Paycenter von Cyberangriff betroffen",
-    "link": "https://www.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern",
-    "image": "https://img.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern-foto-1/original__640x360",
+    "title": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
+    "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel-braemer-kritik,verurteilter-straftaeter-justizminister-buero-100.html",
+    "image": "https://images.mdr.de/image/8c2836d1-f2b5-4a0d-9800-9b1ec063f65e/AAABop9iI4g/AAABnSSvrFg/16x9-big/felix-alexander-cassel-100.jpg?width=1920",
     "n_sources": 2,
-    "time": "2026-12-23T18:44:57+00:00",
-    "sources": [
-     {
-      "name": "Zeit Online",
-      "title": "Cyberattacke: Finanzdienstleister Paycenter von Cyberangriff betroffen",
-      "link": "https://www.zeit.de/digital/datenschutz/2026-12/cyberattacke-paycenter-finanzdienstleister-ki-bezahlkarte-bayern"
-     },
-     {
-      "name": "FAZ",
-      "title": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html"
-     }
-    ]
-   },
-   {
-    "title": "Erneut schwere russische Angriffe auf die Ukraine",
-    "link": "https://www.tagesschau.de/video/video-1706190.html",
-    "image": "https://images.tagesschau.de/image/fbc78bd2-ff01-4885-9ab3-83b3c2a58e84/AAABoqPFThw/AAABnSSvrFg/16x9-big/sendungsbild-1847178.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-23T16:51:30+00:00",
+    "time": "2026-12-24T00:31:50+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Erneut schwere russische Angriffe auf die Ukraine",
-      "link": "https://www.tagesschau.de/video/video-1706190.html"
+      "title": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
+      "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel-braemer-kritik,verurteilter-straftaeter-justizminister-buero-100.html"
      },
      {
-      "name": "FAZ",
-      "title": "UKRAINE: Zahlreiche Tote bei russischen Angriffen auf Kiew",
-      "link": "https://www.faz.net/video/zahlreiche-tote-bei-russischen-angriffen-auf-kiew-201801316.html"
+      "name": "Zeit Online",
+      "title": "Sachsen-Anhalt: Richterbund fordert Erklärung von AfD-Justizminister",
+      "link": "https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe"
      }
     ]
    },
    {
-    "title": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-    "link": "https://www.zeit.de/sport/2026-12/biathlon-russland-weltcup-ibu-cas",
-    "image": "https://img.zeit.de/sport/2026-12/biathlon-russland-weltcup-ibu-cas-foto-1/original__640x360",
+    "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+    "link": "https://www.zeit.de/news/2026-12/24/openai-chef-will-us-behoerde-zur-ki-regulierung",
+    "image": "https://img.zeit.de/news/2026-12/24/openai-chef-will-us-behoerde-zur-ki-regulierung-image-group/original__640x360",
     "n_sources": 2,
-    "time": "2026-12-23T17:47:03+00:00",
+    "time": "2026-12-24T00:13:44+00:00",
     "sources": [
      {
       "name": "Zeit Online",
-      "title": "Sanktionen gegen Russland: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-      "link": "https://www.zeit.de/sport/2026-12/biathlon-russland-weltcup-ibu-cas"
+      "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "link": "https://www.zeit.de/news/2026-12/24/openai-chef-will-us-behoerde-zur-ki-regulierung"
      },
      {
-      "name": "FAZ",
-      "title": "Cas weist Antrag Ab: Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-      "link": "https://www.faz.net/aktuell/sport/wintersport/russische-biathleten-bleiben-vom-weltcup-ausgeschlossen-cas-weist-klage-ab-201803379.html"
+      "name": "Handelsblatt",
+      "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html"
      }
     ]
    }
   ],
   "7d": [
+   {
+    "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
+    "image": "https://images.tagesschau.de/image/fda2695c-e3d0-4fb4-99e4-9184ba6f487d/AAABopWvI4Y/AAABnSSvrFg/16x9-big/sendungsbild-1845830.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-23T13:33:34+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
+      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Explosion in Serbien: Im Schattenkrieg",
+      "link": "https://www.zeit.de/2026/56/explosion-serbien-munitionsfabrik-russland-gru"
+     },
+     {
+      "name": "FAZ",
+      "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
+      "link": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
+      "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html"
+     }
+    ]
+   },
    {
     "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
     "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
@@ -315,6 +344,40 @@
       "name": "Handelsblatt",
       "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
       "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html"
+     }
+    ]
+   },
+   {
+    "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
+    "image": "https://images.tagesschau.de/image/340aa2d4-9986-4fa2-a8bb-3a5c9cdc4455/AAABopB2Idc/AAABnSSvrFg/16x9-big/sendungsbild-1845496.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-19T22:40:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+      "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Tödlicher Angriff in New York: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
+      "link": "https://www.zeit.de/news/2026-12/18/nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet"
+     },
+     {
+      "name": "FAZ",
+      "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
+      "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+      "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
      }
     ]
    },
@@ -421,36 +484,31 @@
     ]
    },
    {
-    "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
-    "image": "https://images.tagesschau.de/image/8a94af37-277e-41ed-8ebf-02ee0ad50a29/AAABooK2mlU/AAABnSSvrFg/16x9-big/google-gemini-100.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-17T07:19:47+00:00",
+    "title": "Diplomatin Catherine Pollard wird interimsmäßig Generalsekretärin der Vereinten Nationen",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705754.html",
+    "image": "https://images.tagesschau.de/image/4650a068-64ab-45ee-9265-27994bf97adb/AAABop8-zo8/AAABnSSvrFg/16x9-big/sendungsbild-1846816.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-23T22:21:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+      "title": "Diplomatin Catherine Pollard wird interimsmäßig Generalsekretärin der Vereinten Nationen",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705754.html"
      },
      {
       "name": "Spiegel",
-      "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "link": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "link": "https://www.zeit.de/digital/2026-12/google-schul-suche-ki-ftc-daten-kinder"
+      "title": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt",
+      "link": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Suchmaschine: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-accg-201783592.html"
+      "title": "Vereinte NATIOnen: UN: Pollard als Übergangs-Generalsekretärin bestätigt",
+      "link": "https://www.faz.net/aktuell/politik/ausland/un-vollversammlung-bestaetigt-catherine-pollard-als-generalsekretaerin-201803525.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in US-Schulen",
-      "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
+      "title": "United Nations: Erste Frau im Amt – Pollard als Übergangs-Generalsekretärin bestätigt",
+      "link": "https://www.handelsblatt.com/politik/international/united-nations-erste-frau-im-amt-pollard-als-uebergangs-generalsekretaerin-bestaetigt/100280056.html"
      }
     ]
    },
@@ -484,94 +542,70 @@
     ]
    },
    {
-    "title": "SpaceX: Erstmals landen beide Starship-Komponenten erfolgreich",
-    "link": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/5f4f8a6a-8f25-44b0-a780-2bc054fefd30_w520_r2.08_fpx60_fpy49.jpg",
+    "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+    "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+    "image": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-23T15:52:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "SpaceX: Erstmals landen beide Starship-Komponenten erfolgreich",
-      "link": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Raumfahrt: SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
-      "link": "https://www.zeit.de/wissenschaft/2026-12/spacex-starship-rakete-elon-musk-testflug-texas"
-     },
-     {
-      "name": "FAZ",
-      "title": "USA: SpaceX fängt erstmals beide Starship-Stufen bei einer Mission auf",
-      "link": "https://www.faz.net/video/spacex-faengt-erstmals-beide-starship-stufen-bei-einer-mission-auf-201802127.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "SpaceX: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-      "link": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html"
-     }
-    ]
-   },
-   {
-    "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
-    "image": "https://images.tagesschau.de/image/fda2695c-e3d0-4fb4-99e4-9184ba6f487d/AAABopWvI4Y/AAABnSSvrFg/16x9-big/sendungsbild-1845830.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-23T13:33:34+00:00",
+    "time": "2026-12-24T00:57:06+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html"
+      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html"
      },
      {
       "name": "Spiegel",
-      "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
-      "link": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-      "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html"
-     }
-    ]
-   },
-   {
-    "title": "Iran: USA und Israel haben »keinen unmittelbaren Plan«",
-    "link": "https://www.spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/503d2f39-b361-4eb8-9310-752d8257d639_w520_r2.08_fpx48_fpy51.jpg",
-    "n_sources": 4,
-    "time": "2026-12-23T06:15:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Iran: USA und Israel haben »keinen unmittelbaren Plan«",
-      "link": "https://www.spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8#ref=rss"
+      "title": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+      "link": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
-      "link": "https://www.zeit.de/news/2026-12/23/trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran"
-     },
-     {
-      "name": "FAZ",
-      "title": "Liveblog Nahost: Eisenkot: Iran wird bei Treffen mit Trump „das wichtigste Thema“ sein",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-iran-wird-beim-treffen-mit-trump-das-wichtigste-thema-sein-faz-200583539.html"
+      "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
      },
      {
       "name": "Handelsblatt",
-      "title": "+++ Iran-Krieg +++: Eisenkot plant Treffen mit Trump",
-      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-plant-treffen-mit-trump/100136895.html"
+      "title": "Zollstreit: Handelsstreit-Pause zwischen USA und China bis Juli 2027 verlängert",
+      "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html"
      }
     ]
    }
   ],
   "30d": [
+   {
+    "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+    "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+    "image": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-24T00:57:06+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
+      "link": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
+     },
+     {
+      "name": "FAZ",
+      "title": "Wirtschaftsideen: Warum sich die USA und China so ähnlich sind",
+      "link": "https://www.faz.net/premium/weltwirtschaft/weltwissen/usa-und-china-warum-sich-diese-beiden-voelker-aehnlicher-sind-als-sie-glauben-accg-201760537.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Zollstreit: Handelsstreit-Pause zwischen USA und China bis Juli 2027 verlängert",
+      "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html"
+     }
+    ]
+   },
    {
     "title": "Nachruf auf Schauspieler und Regisseur Clint Eastwood",
     "link": "https://www.tagesschau.de/video/video-1706184.html",
@@ -625,8 +659,8 @@
      },
      {
       "name": "Zeit Online",
-      "title": "Ukraine-Krieg: Putin ordnet dreimal Feuerpause an",
-      "link": "https://www.zeit.de/news/2026-12/14/russland-kuendigt-waffenruhe-ueber-weihnachten-an"
+      "title": "Krieg in der Ukraine: 25 Menschen durch Angriffe auf Busse in Saporischschja getötet",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/saporischschja-russland-angriff-nahverkehr-bus"
      },
      {
       "name": "FAZ",
@@ -635,8 +669,76 @@
      },
      {
       "name": "Handelsblatt",
-      "title": "Russland: So finanzieren deutsche Firmen Putins Krieg",
-      "link": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html"
+      "title": "Ukraine-Krieg: Abwehrschirm: Nato plant Raketen-Pool für Kiew",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html"
+     }
+    ]
+   },
+   {
+    "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+    "image": "https://images.tagesschau.de/image/ba997bb2-a692-4f23-8ee5-43715c6c6611/AAABonpDk7Q/AAABnSSvrFg/16x9-big/lembcke-102.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-23T14:55:30+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Sachsen-Anhalt: AfD-Regierung verwässert Verfassungstreue-Prüfung für Staatsbedienstete",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
+      "link": "https://www.zeit.de/2026/55/afd-regierung-sachsen-anhalt-ulrich-siegmund-umgang"
+     },
+     {
+      "name": "FAZ",
+      "title": "Regierung Siegmund: Auch ein Gewalttäter kann unter Siegmund Karriere machen",
+      "link": "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-auch-ein-gewalttaeter-kann-unter-siegmund-karriere-machen-201801726.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
+      "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
+     }
+    ]
+   },
+   {
+    "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+    "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
+    "image": "https://images.tagesschau.de/image/fda2695c-e3d0-4fb4-99e4-9184ba6f487d/AAABopWvI4Y/AAABnSSvrFg/16x9-big/sendungsbild-1845830.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-23T13:33:34+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+      "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
+      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Explosion in Serbien: Im Schattenkrieg",
+      "link": "https://www.zeit.de/2026/56/explosion-serbien-munitionsfabrik-russland-gru"
+     },
+     {
+      "name": "FAZ",
+      "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
+      "link": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
+      "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html"
      }
     ]
    },
@@ -777,40 +879,6 @@
     ]
    },
    {
-    "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html",
-    "image": "https://images.tagesschau.de/image/f3d62e84-42fb-459a-8220-490ff9ab822f/AAABonu-2Eg/AAABnSSvrFg/16x9-big/sendungsbild-1843544.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-21T19:58:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "AfD in Sachsen-Anhalt: Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
-      "link": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-ulrich-siegmund-bekommt-keinen-besuch-von-den-sternsingern-a-b223ddad-17d3-4910-b2e5-1715aa0b1d0e#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
-      "link": "https://www.zeit.de/2026/55/afd-regierung-sachsen-anhalt-ulrich-siegmund-umgang"
-     },
-     {
-      "name": "FAZ",
-      "title": "AfD-Verbot: Fast alle gegen Ulrich Siegmund",
-      "link": "https://www.faz.net/aktuell/politik/inland/bundesrat-stimmt-fuer-afd-pruefantrag-fast-alle-gegen-ulrich-siegmund-accg-201788011.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
-      "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
-     }
-    ]
-   },
-   {
     "title": "Ausschreitungen bei Protesten gegen Eisenkots Regierung in Israel",
     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
     "image": "https://images.tagesschau.de/image/3714033a-6731-4b40-98ec-b538793939d9/AAABopTffdA/AAABnSSvrFg/16x9-big/sendungsbild-1845774.jpg?width=1920",
@@ -841,74 +909,6 @@
       "name": "Handelsblatt",
       "title": "+++ Iran-Krieg +++: Zusammenstöße zwischen Demonstranten und Polizei in Israel",
       "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html"
-     }
-    ]
-   },
-   {
-    "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
-    "image": "https://images.tagesschau.de/image/85fcaee0-38f7-46f1-ad46-8b04309a2c44/AAABoosYAQs/AAABnSSvrFg/16x9-big/sendungsbild-1845180.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-18T21:39:05+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1703936.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Union fordert künftige SPD-Führung zur Kompromissbereitschaft auf",
-      "link": "https://www.spiegel.de/politik/union-fordert-kuenftige-spd-fuehrung-zur-kompromissbereitschaft-auf-a-be8525ca-d73e-4490-a56d-66f25ad28079#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "SPD-Führung: SPD mit Heil und Schwesig. Zurück? Oder in die Zukunft?",
-      "link": "https://www.zeit.de/politik/2026-12/spd-fuehrung-manuela-schwesig-hubertus-heil-doppelspitze-nachrichtenpodcast"
-     },
-     {
-      "name": "FAZ",
-      "title": "SPD-Vorsitz: Schwesig und Heil bekennen sich zur Koalition mit der Union",
-      "link": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-und-hubertus-heil-bekennen-sich-zur-koalition-mit-der-union-201789848.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "SPD: Schwesig: „Wir werden nicht als Parteispitze in Regierungsarbeit reinregieren“",
-      "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
-     }
-    ]
-   },
-   {
-    "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-    "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-    "image": "https://images.tagesschau.de/image/b1b01980-9c97-43ca-85cf-10bfa949305c/AAABooiDs3o/AAABnSSvrFg/16x9-big/trump-5496.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-18T09:39:20+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Epstein-Akten :Auch US-Senat überstimmt Trumps Epstein-Veto",
-      "link": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Epstein-Skandal: US-Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
-      "link": "https://www.zeit.de/news/2026-12/17/repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz"
-     },
-     {
-      "name": "FAZ",
-      "title": "Zweidrittelmehrheit Erreicht: US-Kongress überstimmt Trumps Veto zu Epstein-Akten deutlich",
-      "link": "https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "USA: Beide Kongresskammern überstimmen Trumps Epstein-Veto – Gesetz tritt in Kraft",
-      "link": "https://www.handelsblatt.com/politik/international/usa-beide-kongresskammern-ueberstimmen-trumps-epstein-veto/100278493.html"
      }
     ]
    }
@@ -1203,6 +1203,25 @@
      ]
     },
     {
+     "title": "Sparkassen starten Google Pay und neue Regeln für Debt Fonds",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEQ5NzVaSnRORWswd3VCYXVSaFM3WVVJZlM0cE9YdGxFRUtUN2daenI3VUtfNFVjOC1kLWZkaFViQ1VzVC1kaFlJaENpNEc5N0hTc0FheW0tUEp5dVFjYU1JRVU0REl1SEFoRm5Vd0hvY20wRmdlQkJqV1JaWWEtdmRncUh2ZmFaVHIwUDJEUjdxcDhYMFE?oc=5",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/8/0/7/2026-12-02-Spk-Card-in-Google_Wallet-Smartwatch-15b70515ea153f58-2915dd30937c62ec.png",
+     "n_sources": 2,
+     "time": "2026-12-03T11:04:48+00:00",
+     "sources": [
+      {
+       "name": "Payment & Banking",
+       "title": "Sparkassen starten Google Pay und neue Regeln für Debt Fonds",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEQ5NzVaSnRORWswd3VCYXVSaFM3WVVJZlM0cE9YdGxFRUtUN2daenI3VUtfNFVjOC1kLWZkaFViQ1VzVC1kaFlJaENpNEc5N0hTc0FheW0tUEp5dVFjYU1JRVU0REl1SEFoRm5Vd0hvY20wRmdlQkJqV1JaWWEtdmRncUh2ZmFaVHIwUDJEUjdxcDhYMFE?oc=5"
+      },
+      {
+       "name": "Heise",
+       "title": "Sparkassenkarten-Nutzung in Google Pay ab sofort möglich",
+       "link": "https://www.heise.de/news/Jetzt-da-Sparkassen-Zahlungskarten-mit-Google-Pay-nutzbar-11545293.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
      "title": "Europas Zahlungsverkehr in Bewegung: Weiterer Wero-Rollout, D€ und N26-Pläne",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9ja3l2eGZDVlBkeENPV0NPcGowQ1pyTWpwZFNxb25Ld3A1Y05zZW9lRTN6clFTMHc3Y0RBQWJuVDdRc0Z3Z3h1ejkxOEowQjFVT0ZZRl9TVEI2aW92Tmctc1J2Uk0tZ3l2UDhOMjhFcFV2WXNwMnVPajNrYXVoaXBWZEc2dDZjX055NElvWi1mWGpRUUVpa0Nac00tQi1sc3g5UkZpajdaclE?oc=5",
      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/2/7/shutterstock_2662120995-a15674326e030c35.jpeg",
@@ -1295,20 +1314,6 @@
        "link": "https://www.it-finanzmagazin.de/paycenter-ausfall-online-konto-gesperrt-256375/"
       }
      ]
-    },
-    {
-     "title": "EU-Sanktionsliste fehlen 445 Listungen, Banken müssen nach Phishing zuerst erstatten",
-     "link": "https://www.it-finanzmagazin.de/kurz-notiert-eu-sanktionsliste-eugh-phishing-256370/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-23T10:59:09+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "EU-Sanktionsliste fehlen 445 Listungen, Banken müssen nach Phishing zuerst erstatten",
-       "link": "https://www.it-finanzmagazin.de/kurz-notiert-eu-sanktionsliste-eugh-phishing-256370/"
-      }
-     ]
     }
    ]
   },
@@ -1336,15 +1341,15 @@
     },
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1hoLXpUNk94V0I5WGxJMl9jaHM2Slp4a3BZOWEtcHp1NHJaOF9qU1lIMG5fODdoYmNiZ1RvME0tTDg4TGNmVV91emVfSy15cG9BVnFrOFJlV01Ga1NJXzhRSjRVdmFvdnhOZkNXUmxCblF0S1pZelR3bXJOclA4NmEwaWloWjlDT3c0WmxkN2hleUZiZnhocVo3ZmRfVkE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1Z4MEVwMlF3X0tJMTRFMVNlWUZnSGQ3Y3ZnQ3d0dDFUR3kzeDhUaTJtS1p3UkFiRHpmMjgwZVczdFROSlEta1dpUlphVG9sN2tseXNNSnJkaFFVY1ZtM1dTUlVpREJKcXFVNmVhUVhlbDJ5OEdiOUgxSUpFY0dDcnBDX0N1MU1OUEVjZTVxQjltNXV5TXVfamFYX1FWcE0?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-23T16:48:44+00:00",
+     "time": "2026-12-23T19:33:33+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1hoLXpUNk94V0I5WGxJMl9jaHM2Slp4a3BZOWEtcHp1NHJaOF9qU1lIMG5fODdoYmNiZ1RvME0tTDg4TGNmVV91emVfSy15cG9BVnFrOFJlV01Ga1NJXzhRSjRVdmFvdnhOZkNXUmxCblF0S1pZelR3bXJOclA4NmEwaWloWjlDT3c0WmxkN2hleUZiZnhocVo3ZmRfVkE?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1Z4MEVwMlF3X0tJMTRFMVNlWUZnSGQ3Y3ZnQ3d0dDFUR3kzeDhUaTJtS1p3UkFiRHpmMjgwZVczdFROSlEta1dpUlphVG9sN2tseXNNSnJkaFFVY1ZtM1dTUlVpREJKcXFVNmVhUVhlbDJ5OEdiOUgxSUpFY0dDcnBDX0N1MU1OUEVjZTVxQjltNXV5TXVfamFYX1FWcE0?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
@@ -1552,26 +1557,6 @@
      "title_orig": "Capital One to acquire Cars.com for USD 993 mln in cash"
     },
     {
-     "title": "Das kommende Jahr im Zahlungsverkehr: 12 Prognosen von Experten für 2027",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2xjbmsyeF9pQm1NeXJoOGducEViN1M1blZJQlpBNU05Z1JlN3FzbklMY3NHMzliNlhUWXY4YU9kcWNQX2luX1VxVjhORkZJMEsxRDdLcm9vT1lla2JJWGJuV19jeDRqbE16aTVkbnRlaWlfX1hmamltdlF5OW5QT0t5RmgtTTZzRUQ0SVE1T2ZEZG84NzltS0JCU2l5VFZPXzU2Sw?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-22T11:03:51+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "The year ahead in payments: 12 expert predictions for 2027",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2xjbmsyeF9pQm1NeXJoOGducEViN1M1blZJQlpBNU05Z1JlN3FzbklMY3NHMzliNlhUWXY4YU9kcWNQX2luX1VxVjhORkZJMEsxRDdLcm9vT1lla2JJWGJuV19jeDRqbE16aTVkbnRlaWlfX1hmamltdlF5OW5QT0t5RmgtTTZzRUQ0SVE1T2ZEZG84NzltS0JCU2l5VFZPXzU2Sw?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "2027 fintech forecast: Key trends and predictions for the year ahead",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DX1h5YWxUemRqa1luUHFsMFp4RDh6X2pqV0V5MWxBM2tQYVI3X0NaTzNhRm5QbzRNR1VNNVZteGpiWHQtYzY3M1RvTElWbWVrRkpuRVhHNzBTMUIyeTVsNHEwaTAxMXphRUxxVU5kbXc?oc=5"
-      }
-     ],
-     "title_orig": "The year ahead in payments: 12 expert predictions for 2027"
-    },
-    {
      "title": "CaixaBank kauft die Verbraucherfinanzierungssparte von BNP Paribas in Portugal",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc1lrZkt3aGFLek9yYldISnRUTjZWWEZRejVtaWI1RElibG95UkowS2RVZTV6S2o1c2tDdG9fczB6MVZHS2thbTF3NG5mZ3p6RkFxd1BLcDB2RVhpU2RLdklzYXMwaTU0amNIMmNnaVFuV0o5UEpiczgtaDlMTF96MDlXV19CWktaeGhia2xQeW8yU2owMWhVeUwzSzRPYlY1dkdvcFlrZW1saEhnZ29tV3c3Um13d09IY3R3QUVUUTg3QQ?oc=5",
      "image": "",
@@ -1670,6 +1655,21 @@
       }
      ],
      "title_orig": "OceanFirst Bank picks FIS for commercial loan servicing"
+    },
+    {
+     "title": "Coinbase führt Connector für Metas Assistenten Muse ein",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1cxYU1GY1hrRnJZNDFNQzVSeWEyQkdiVGtKZ21WOVVfZDMtNWZFRFo1WHdmeWF5NWtVZXhWLVNzeGNKZ3AtSjdULXpYWkN1Vm1FdmdGRERTdkEzWkk1Qi1nUjV0VFJ1Y1hJbWttU1ZwOGJCRE55d1JjNzRDYXhTQ2ZoUmVmRE5KaWxZOFVPOEFOdUhyTlY5TnNuVjVBVjI0MlNpMEh3?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-23T17:28:49+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Coinbase launches connector for Meta's Muse assistant",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1cxYU1GY1hrRnJZNDFNQzVSeWEyQkdiVGtKZ21WOVVfZDMtNWZFRFo1WHdmeWF5NWtVZXhWLVNzeGNKZ3AtSjdULXpYWkN1Vm1FdmdGRERTdkEzWkk1Qi1nUjV0VFJ1Y1hJbWttU1ZwOGJCRE55d1JjNzRDYXhTQ2ZoUmVmRE5KaWxZOFVPOEFOdUhyTlY5TnNuVjVBVjI0MlNpMEh3?oc=5"
+      }
+     ],
+     "title_orig": "Coinbase launches connector for Meta's Muse assistant"
     }
    ],
    "30d": [
@@ -1878,177 +1878,157 @@
   "world": {
    "24h": [
     {
-     "title": "Gesetzgeber wollen BETRÜGERN im Zahlungsverkehr FALLEN stellen",
-     "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/lawmakers-look-to-lay-traps-for-payment-scammers/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/lawmakers-payment-scammers.jpeg?w=457",
+     "title": "Stagnierende Verbraucherstimmung verdeckt wachsende Kluft zwischen den Haushaltsschichten",
+     "link": "https://www.pymnts.com/consumer-insights/2026/flat-consumer-sentiment-masks-widening-divide-across-household-tiers/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/WHT-PCEI-for-12-24-1.png?w=457&quality=82",
      "n_sources": 1,
-     "time": "2026-12-23T18:50:57+00:00",
+     "time": "2026-12-24T00:41:23+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Lawmakers Look to Lay TRAPS for Payment Scammers",
-       "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/lawmakers-look-to-lay-traps-for-payment-scammers/"
+       "title": "Flat Consumer Sentiment Masks Widening Divide Across Household Tiers",
+       "link": "https://www.pymnts.com/consumer-insights/2026/flat-consumer-sentiment-masks-widening-divide-across-household-tiers/"
       }
      ],
-     "title_orig": "Lawmakers Look to Lay TRAPS for Payment Scammers"
+     "title_orig": "Flat Consumer Sentiment Masks Widening Divide Across Household Tiers"
     },
     {
-     "title": "CVS schenkt Apothekern dank KI 1 Million Stunden zurück",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/CVS.jpeg?w=457",
+     "title": "Kreditgeber stehen vor steigenden Neukreditgeschäften bei angespannter Technologiebudgetlage",
+     "link": "https://www.pymnts.com/loans/2026/lenders-face-rising-originations-with-strained-tech-budgets/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/WHT-loan-serviceing-graphic-1.png?w=457&quality=82",
      "n_sources": 1,
-     "time": "2026-12-23T18:49:03+00:00",
+     "time": "2026-12-24T00:03:25+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "CVS Gives Pharmacists 1 Million Hours Back With AI",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/"
+       "title": "Lenders Face Rising Originations With Strained Tech Budgets",
+       "link": "https://www.pymnts.com/loans/2026/lenders-face-rising-originations-with-strained-tech-budgets/"
       }
      ],
-     "title_orig": "CVS Gives Pharmacists 1 Million Hours Back With AI"
+     "title_orig": "Lenders Face Rising Originations With Strained Tech Budgets"
     },
     {
-     "title": "Friend verwandelt KI-Begleiter in Assistenten für 999 $ pro Monat",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2024/08/friend-AI-wearables.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-23T17:51:59+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Friend Turns AI Companion Into $999-per Month Assistant",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/"
-      }
-     ],
-     "title_orig": "Friend Turns AI Companion Into $999-per Month Assistant"
-    },
-    {
-     "title": "Shift4 zahlt 19 Millionen US-Dollar für den Zahlungsabwickler Westpay",
-     "link": "https://www.pymnts.com/news/acquiring/2026/shift4-pay-19-million-dollars-payments-processor-westpay/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Shift4-Payments.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-23T17:29:31+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Shift4 to Pay $19 Million for Payments Processor Westpay",
-       "link": "https://www.pymnts.com/news/acquiring/2026/shift4-pay-19-million-dollars-payments-processor-westpay/"
-      }
-     ],
-     "title_orig": "Shift4 to Pay $19 Million for Payments Processor Westpay"
-    },
-    {
-     "title": "Was SAPs 3-Milliarden-Dollar-Übernahme von Pigment über das Jahr des schnellen Wandels für ERP-Systeme aussagt",
-     "link": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/ERP-B2B-payments-AI.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-23T17:03:42+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "What SAP’s $3 Billion Pigment Pursuit Says About ERP’s Year of Rapid Change",
-       "link": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/"
-      }
-     ],
-     "title_orig": "What SAP’s $3 Billion Pigment Pursuit Says About ERP’s Year of Rapid Change"
-    },
-    {
-     "title": "Kreditkarten für Kleinunternehmen bieten Raum für eine Überarbeitung der Prämien",
-     "link": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/small-business-credit-cards.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-23T17:00:24+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Small Business Credit Cards Have Room to Rethink Rewards",
-       "link": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/"
-      }
-     ],
-     "title_orig": "Small Business Credit Cards Have Room to Rethink Rewards"
-    },
-    {
-     "title": "Die US-Konsumausgaben verdoppeln sich im November, während die Inflation abkühlt",
-     "link": "https://www.pymnts.com/economy/2026/us-consumer-spending-doubles-pace-in-november-as-inflation-cools/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/consumer-spending.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-23T16:49:29+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "US Consumer Spending Doubles Pace in November as Inflation Cools",
-       "link": "https://www.pymnts.com/economy/2026/us-consumer-spending-doubles-pace-in-november-as-inflation-cools/"
-      }
-     ],
-     "title_orig": "US Consumer Spending Doubles Pace in November as Inflation Cools"
-    },
-    {
-     "title": "Kleinere Banken finden einen Weg, mit 500 Milliarden US-Dollar um Geschäftseinlagen zu konkurrieren",
-     "link": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/smaller-banks-business-deposits.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-23T16:27:39+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits",
-       "link": "https://www.pymnts.com/news/banking/2026/smaller-banks-find-a-500-billion-way-to-compete-for-business-deposits/"
-      }
-     ],
-     "title_orig": "Smaller Banks Find a $500 Billion Way to Compete for Business Deposits"
-    },
-    {
-     "title": "MoneyGram wegen Cyberangriffs mit Geldstrafe belegt",
-     "link": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/",
-     "image": "https://imgproxy.divecdn.com/Wi0cUWf_DpQ_TtuUtvrKfiC8RSch1sQT8vwGD3zJeOw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzUzNTg5MzM0LmpwZw==.webp",
-     "n_sources": 1,
-     "time": "2026-12-23T16:25:46+00:00",
-     "sources": [
-      {
-       "name": "Payments Dive",
-       "title": "MoneyGram fined over cyberattack",
-       "link": "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/"
-      }
-     ],
-     "title_orig": "MoneyGram fined over cyberattack"
-    },
-    {
-     "title": "Südkoreas Kakao Pay prüft Stablecoin, der durch Won gedeckt ist, zusammen mit Coinbase",
-     "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "title": "Rückblick auf das Jahr von Finextra",
+     "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-23T16:23:00+00:00",
+     "time": "2026-12-24T00:01:00+00:00",
      "sources": [
       {
        "name": "Finextra",
-       "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-       "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "title": "Finextra's year in review",
+       "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed"
       }
      ],
-     "title_orig": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase"
+     "title_orig": "Finextra's year in review"
+    },
+    {
+     "title": "FinTechs wurden im Jahr 2026 zu Banken. Jetzt müssen sie daraus Profit schlagen.",
+     "link": "https://www.pymnts.com/news/banking/2026/fintechs-became-banks-in-2026-now-they-have-to-profit-from-it/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/FinTechs-banks-charter-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T22:38:36+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "FinTechs Became Banks in 2026. Now They Have to Profit From It.",
+       "link": "https://www.pymnts.com/news/banking/2026/fintechs-became-banks-in-2026-now-they-have-to-profit-from-it/"
+      }
+     ],
+     "title_orig": "FinTechs Became Banks in 2026. Now They Have to Profit From It."
+    },
+    {
+     "title": "Günstigere KI-Agenten setzen Premium-Modelle unter Druck, ihren Wert zu beweisen",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-agents-open-weight-models.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T21:36:10+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/"
+      }
+     ],
+     "title_orig": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth"
+    },
+    {
+     "title": "Cloudflare meldet, dass 73 % der Verbindungen post-Quanten-verschlüsselt sind",
+     "link": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Cloudflare-post-quantum-cryptography-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T21:05:38+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted",
+       "link": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/"
+      }
+     ],
+     "title_orig": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted"
+    },
+    {
+     "title": "Algorithmenbasierte Preisgestaltung rückt die Aufsicht über Anbieter ins Rampenlicht der Compliance",
+     "link": "https://www.pymnts.com/legal/2026/algorithmic-pricing-puts-vendor-oversight-in-the-compliance-spotlight/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/AI-algorithmic-pricing.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T20:47:27+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Algorithmic Pricing Puts Vendor Oversight in the Compliance Spotlight",
+       "link": "https://www.pymnts.com/legal/2026/algorithmic-pricing-puts-vendor-oversight-in-the-compliance-spotlight/"
+      }
+     ],
+     "title_orig": "Algorithmic Pricing Puts Vendor Oversight in the Compliance Spotlight"
+    },
+    {
+     "title": "US-Wirtschaft wächst im dritten Quartal um 4,3 % – das schnellste Tempo seit 2023",
+     "link": "https://www.pymnts.com/economy/2026/us-economy-grows-4-3-percent-in-third-quarter-fastest-pace-since-2023/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/GDP-economic-growth-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T20:39:30+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "US Economy Grows 4.3% in Third Quarter, Fastest Pace Since 2023",
+       "link": "https://www.pymnts.com/economy/2026/us-economy-grows-4-3-percent-in-third-quarter-fastest-pace-since-2023/"
+      }
+     ],
+     "title_orig": "US Economy Grows 4.3% in Third Quarter, Fastest Pace Since 2023"
+    },
+    {
+     "title": "Kalshi widerspricht dem Bericht von Bloomberg Businessweek über die Absicherung kleiner Unternehmen",
+     "link": "https://www.pymnts.com/smbs/2026/kalshi-pushes-back-bloomberg-businessweek-report-over-small-business-hedging/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Kalshi.png?w=457&quality=82",
+     "n_sources": 1,
+     "time": "2026-12-23T20:28:57+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Kalshi Pushes Back on Bloomberg Businessweek Report Over Small Business Hedging",
+       "link": "https://www.pymnts.com/smbs/2026/kalshi-pushes-back-bloomberg-businessweek-report-over-small-business-hedging/"
+      }
+     ],
+     "title_orig": "Kalshi Pushes Back on Bloomberg Businessweek Report Over Small Business Hedging"
+    },
+    {
+     "title": "Der Kongress fordert die Banken auf, ihre Verschlüsselungstechnologie zu aktualisieren",
+     "link": "https://www.pymnts.com/news/banking/2026/congress-urges-banks-to-update-encryption-technology/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/cryptography-security-encryption.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T20:14:55+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Congress Urges Banks to Update Encryption Technology",
+       "link": "https://www.pymnts.com/news/banking/2026/congress-urges-banks-to-update-encryption-technology/"
+      }
+     ],
+     "title_orig": "Congress Urges Banks to Update Encryption Technology"
     }
    ],
    "7d": [
-    {
-     "title": "Revolut führt Kreditkarten im Vereinigten Königreich ein",
-     "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/small-business-credit-cards.jpeg?w=457",
-     "n_sources": 2,
-     "time": "2026-12-23T17:00:24+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Revolut launches credit cards in the UK",
-       "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "Small Business Credit Cards Have Room to Rethink Rewards",
-       "link": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/"
-      }
-     ],
-     "title_orig": "Revolut launches credit cards in the UK"
-    },
     {
      "title": "Stripe Bridge erhält Banklizenz",
      "link": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
@@ -2070,24 +2050,24 @@
      "title_orig": "Stripe’s Bridge lands bank charter"
     },
     {
-     "title": "Coinflow sammelt 42 Mio. USD ein",
-     "link": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://imgproxy.divecdn.com/8C30FYvDvGkvUPh5vLVWateR_DzfWXD8oLIqzIf1OUw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MDkzMTc3OTMuanBn.webp",
+     "title": "MoonPay führt MoonPay Cards ein und bietet damit Stablecoin-Zahlungen an",
+     "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Revolut.png?w=457&quality=82",
      "n_sources": 2,
-     "time": "2026-12-17T16:18:58+00:00",
+     "time": "2026-12-22T09:00:00+00:00",
      "sources": [
       {
        "name": "Finextra",
-       "title": "Coinflow raises $42m",
-       "link": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+       "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
-       "name": "Payments Dive",
-       "title": "Coinflow raises $42M for expansion",
-       "link": "https://www.paymentsdive.com/news/coinflow-raises-42m-for-expansion/886178/"
+       "name": "PYMNTS",
+       "title": "Revolut Launches 5 UK Credit Cards",
+       "link": "https://www.pymnts.com/credit-cards/2026/revolut-launches-5-united-kingdom-credit-cards/"
       }
      ],
-     "title_orig": "Coinflow raises $42m"
+     "title_orig": "MoonPay launches MoonPay Cards, offering stablecoin payments"
     },
     {
      "title": "Robinhood beantragt im Rahmen seiner Aktivitäten im Bereich der Kryptowährungscustody eine nationale Trustbank-Lizenz bei der OCC",
@@ -2110,94 +2090,109 @@
      "title_orig": "Robinhood files for OCC national trust bank charter in crypto custody move"
     },
     {
-     "title": "Gesetzgeber wollen BETRÜGERN im Zahlungsverkehr FALLEN stellen",
-     "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/lawmakers-look-to-lay-traps-for-payment-scammers/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/lawmakers-payment-scammers.jpeg?w=457",
+     "title": "Stagnierende Verbraucherstimmung verdeckt wachsende Kluft zwischen den Haushaltsschichten",
+     "link": "https://www.pymnts.com/consumer-insights/2026/flat-consumer-sentiment-masks-widening-divide-across-household-tiers/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/WHT-PCEI-for-12-24-1.png?w=457&quality=82",
      "n_sources": 1,
-     "time": "2026-12-23T18:50:57+00:00",
+     "time": "2026-12-24T00:41:23+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Lawmakers Look to Lay TRAPS for Payment Scammers",
-       "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/lawmakers-look-to-lay-traps-for-payment-scammers/"
+       "title": "Flat Consumer Sentiment Masks Widening Divide Across Household Tiers",
+       "link": "https://www.pymnts.com/consumer-insights/2026/flat-consumer-sentiment-masks-widening-divide-across-household-tiers/"
       }
      ],
-     "title_orig": "Lawmakers Look to Lay TRAPS for Payment Scammers"
+     "title_orig": "Flat Consumer Sentiment Masks Widening Divide Across Household Tiers"
     },
     {
-     "title": "CVS schenkt Apothekern dank KI 1 Million Stunden zurück",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/CVS.jpeg?w=457",
+     "title": "Kreditgeber stehen vor steigenden Neukreditgeschäften bei angespannter Technologiebudgetlage",
+     "link": "https://www.pymnts.com/loans/2026/lenders-face-rising-originations-with-strained-tech-budgets/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/WHT-loan-serviceing-graphic-1.png?w=457&quality=82",
      "n_sources": 1,
-     "time": "2026-12-23T18:49:03+00:00",
+     "time": "2026-12-24T00:03:25+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "CVS Gives Pharmacists 1 Million Hours Back With AI",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/"
+       "title": "Lenders Face Rising Originations With Strained Tech Budgets",
+       "link": "https://www.pymnts.com/loans/2026/lenders-face-rising-originations-with-strained-tech-budgets/"
       }
      ],
-     "title_orig": "CVS Gives Pharmacists 1 Million Hours Back With AI"
+     "title_orig": "Lenders Face Rising Originations With Strained Tech Budgets"
     },
     {
-     "title": "Friend verwandelt KI-Begleiter in Assistenten für 999 $ pro Monat",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2024/08/friend-AI-wearables.png?w=457&quality=82",
+     "title": "Rückblick auf das Jahr von Finextra",
+     "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "",
      "n_sources": 1,
-     "time": "2026-12-23T17:51:59+00:00",
+     "time": "2026-12-24T00:01:00+00:00",
      "sources": [
       {
-       "name": "PYMNTS",
-       "title": "Friend Turns AI Companion Into $999-per Month Assistant",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/"
+       "name": "Finextra",
+       "title": "Finextra's year in review",
+       "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed"
       }
      ],
-     "title_orig": "Friend Turns AI Companion Into $999-per Month Assistant"
+     "title_orig": "Finextra's year in review"
     },
     {
-     "title": "Shift4 zahlt 19 Millionen US-Dollar für den Zahlungsabwickler Westpay",
-     "link": "https://www.pymnts.com/news/acquiring/2026/shift4-pay-19-million-dollars-payments-processor-westpay/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Shift4-Payments.png?w=457&quality=82",
+     "title": "FinTechs wurden im Jahr 2026 zu Banken. Jetzt müssen sie daraus Profit schlagen.",
+     "link": "https://www.pymnts.com/news/banking/2026/fintechs-became-banks-in-2026-now-they-have-to-profit-from-it/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/FinTechs-banks-charter-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-23T17:29:31+00:00",
+     "time": "2026-12-23T22:38:36+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "Shift4 to Pay $19 Million for Payments Processor Westpay",
-       "link": "https://www.pymnts.com/news/acquiring/2026/shift4-pay-19-million-dollars-payments-processor-westpay/"
+       "title": "FinTechs Became Banks in 2026. Now They Have to Profit From It.",
+       "link": "https://www.pymnts.com/news/banking/2026/fintechs-became-banks-in-2026-now-they-have-to-profit-from-it/"
       }
      ],
-     "title_orig": "Shift4 to Pay $19 Million for Payments Processor Westpay"
+     "title_orig": "FinTechs Became Banks in 2026. Now They Have to Profit From It."
     },
     {
-     "title": "Was SAPs 3-Milliarden-Dollar-Übernahme von Pigment über das Jahr des schnellen Wandels für ERP-Systeme aussagt",
-     "link": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/ERP-B2B-payments-AI.jpeg?w=457",
+     "title": "Günstigere KI-Agenten setzen Premium-Modelle unter Druck, ihren Wert zu beweisen",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-agents-open-weight-models.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-23T17:03:42+00:00",
+     "time": "2026-12-23T21:36:10+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "What SAP’s $3 Billion Pigment Pursuit Says About ERP’s Year of Rapid Change",
-       "link": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/"
+       "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/"
       }
      ],
-     "title_orig": "What SAP’s $3 Billion Pigment Pursuit Says About ERP’s Year of Rapid Change"
+     "title_orig": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth"
     },
     {
-     "title": "Die US-Konsumausgaben verdoppeln sich im November, während die Inflation abkühlt",
-     "link": "https://www.pymnts.com/economy/2026/us-consumer-spending-doubles-pace-in-november-as-inflation-cools/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/consumer-spending.jpeg?w=457",
+     "title": "Cloudflare meldet, dass 73 % der Verbindungen post-Quanten-verschlüsselt sind",
+     "link": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Cloudflare-post-quantum-cryptography-1.jpeg?w=457",
      "n_sources": 1,
-     "time": "2026-12-23T16:49:29+00:00",
+     "time": "2026-12-23T21:05:38+00:00",
      "sources": [
       {
        "name": "PYMNTS",
-       "title": "US Consumer Spending Doubles Pace in November as Inflation Cools",
-       "link": "https://www.pymnts.com/economy/2026/us-consumer-spending-doubles-pace-in-november-as-inflation-cools/"
+       "title": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted",
+       "link": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/"
       }
      ],
-     "title_orig": "US Consumer Spending Doubles Pace in November as Inflation Cools"
+     "title_orig": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted"
+    },
+    {
+     "title": "Algorithmenbasierte Preisgestaltung rückt die Aufsicht über Anbieter ins Rampenlicht der Compliance",
+     "link": "https://www.pymnts.com/legal/2026/algorithmic-pricing-puts-vendor-oversight-in-the-compliance-spotlight/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/AI-algorithmic-pricing.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-23T20:47:27+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Algorithmic Pricing Puts Vendor Oversight in the Compliance Spotlight",
+       "link": "https://www.pymnts.com/legal/2026/algorithmic-pricing-puts-vendor-oversight-in-the-compliance-spotlight/"
+      }
+     ],
+     "title_orig": "Algorithmic Pricing Puts Vendor Oversight in the Compliance Spotlight"
     }
    ],
    "30d": [
@@ -2302,24 +2297,44 @@
      "title_orig": "Fed finalises rule for FedNow cross-border payments"
     },
     {
-     "title": "Revolut führt Kreditkarten im Vereinigten Königreich ein",
-     "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/small-business-credit-cards.jpeg?w=457",
+     "title": "MoonPay führt MoonPay Cards ein und bietet damit Stablecoin-Zahlungen an",
+     "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Revolut.png?w=457&quality=82",
      "n_sources": 2,
-     "time": "2026-12-23T17:00:24+00:00",
+     "time": "2026-12-22T09:00:00+00:00",
      "sources": [
       {
        "name": "Finextra",
-       "title": "Revolut launches credit cards in the UK",
-       "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+       "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
        "name": "PYMNTS",
-       "title": "Small Business Credit Cards Have Room to Rethink Rewards",
-       "link": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/"
+       "title": "Revolut Launches 5 UK Credit Cards",
+       "link": "https://www.pymnts.com/credit-cards/2026/revolut-launches-5-united-kingdom-credit-cards/"
       }
      ],
-     "title_orig": "Revolut launches credit cards in the UK"
+     "title_orig": "MoonPay launches MoonPay Cards, offering stablecoin payments"
+    },
+    {
+     "title": "MetLife bestätigt Datenschutzverletzung",
+     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg?w=457",
+     "n_sources": 2,
+     "time": "2026-12-21T23:58:54+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "MetLife confirms data breach",
+       "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "PYMNTS",
+       "title": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
+       "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/"
+      }
+     ],
+     "title_orig": "MetLife confirms data breach"
     },
     {
      "title": "Stripe Bridge erhält Banklizenz",
@@ -2362,44 +2377,24 @@
      "title_orig": "Raiffeisen Bank International pilots cross-border stablecoin payments"
     },
     {
-     "title": "AJ Bell meldet eine Datenschutzverletzung bei Kundendaten",
-     "link": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg?w=457",
+     "title": "Kalifornien verhängt Geldbuße von 2,7 Mio. $ gegen Afterpay",
+     "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
+     "image": "https://imgproxy.divecdn.com/NCl1QWJhqqjLJQFn6YLcA_xvw6eShCWjZMKAOfrXGK8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hZnRlcnBheS1sb2dvLWhvbGRpbmctcGhvbmUtc2NhbGVkLmpwZWc=.webp",
      "n_sources": 2,
-     "time": "2026-12-21T23:58:54+00:00",
+     "time": "2026-12-18T03:01:03+00:00",
      "sources": [
       {
-       "name": "Finextra",
-       "title": "AJ Bell reports customer data breach",
-       "link": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
+       "name": "Payments Dive",
+       "title": "California fines Afterpay $2.7M",
+       "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/"
       },
       {
        "name": "PYMNTS",
-       "title": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
-       "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/"
+       "title": "Justice Department Fines Block $964 Million for Cash App Compliance Failures",
+       "link": "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures/"
       }
      ],
-     "title_orig": "AJ Bell reports customer data breach"
-    },
-    {
-     "title": "MetLife bestätigt Datenschutzverletzung",
-     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/ATT-breach-1.jpeg?w=457",
-     "n_sources": 2,
-     "time": "2026-12-21T20:40:42+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "MetLife confirms data breach",
-       "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "AT&T Invests $75 Million to Resolve Data Breach Probe",
-       "link": "https://www.pymnts.com/cybersecurity/2026/att-invests-75-million-to-resolve-data-breach-probe/"
-      }
-     ],
-     "title_orig": "MetLife confirms data breach"
+     "title_orig": "California fines Afterpay $2.7M"
     },
     {
      "title": "Wie sich B2B-Zahlungen entwickeln",
@@ -2431,54 +2426,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "tv programm heute",
-      "link": "https://www.rnd.de/medien/was-laeuft-heute-abend-im-fernsehen-tv-programm-um-20-15-uhr-mittwoch-23-12-2026-B5HA775UTRCT3C2NQV5QMRWY5U.html",
-      "meta": "5000+ Suchanfragen"
+      "title": "tiktok",
+      "link": "https://www.cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "netzentgelte solaranlagen 2029",
-      "link": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+      "title": "magic – hornets",
+      "link": "https://www.usatoday.com/story/sports/nba/hornets/2026/12/23/charlotte-hornets-start-sticker-reward-program/93351562007/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "del",
-      "link": "https://winenews.it/en/piedmont-9-star-2026-harvest-despite-climate-and-good-signals-from-export_611124/",
+      "title": "fortnite item shop",
+      "link": "https://hypebeast.com/2026/12/smiling-friends-fortnite-december-22-crossover-teaser",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "wwe",
+      "link": "https://www.f4wonline.com/news/nxt/nxt-star-believed-to-be-wwe-main-roster-bound-soon/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "jumanji open world",
-      "link": "https://www.filmstarts.de/nachrichten/1000238399.html",
+      "title": "mathematiker",
+      "link": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "game of thrones",
+      "link": "https://tech.yahoo.com/gaming/articles/game-thrones-night-king-returns-050018469.html",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "weihnachtsfilme netflix",
-      "link": "https://www.ruhrnachrichten.de/service/weihnachtsfilme-2026-netflix-neu-geheimcodes-klassiker-stream-kinder-familie-weihnachten-advent-w964166-2001451116/",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "schöne bescherung stream",
-      "link": "https://www.ndr.de/kultur/film/kino-mit-familie-filmtipps-fuer-weihnachtszeit,weihnachtsfilme-122.html",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "drei haselnüsse für aschenbrödel im tv 2026",
-      "link": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/weihnachten-drei-haselnuesse-kolatschen-rezept,aschenbroedel-film-gebaeck-kultur-news-100.html",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "das perfekte dinner",
-      "link": "https://www.rtl.de/sendungen/das-perfekte-dinner/das-perfekte-dinner-ploetzlich-ist-ihr-eigener-sohn-der-chef-so-geht-manuela-damit-um-id31661797.html",
+      "title": "sprengstoff",
+      "link": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e",
       "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "polizeieinsatz",
-      "link": "https://www.ww-kurier.de/artikel/179897-polizeieinsatz-in-nordhofen--spezialkraefte-nehmen-49-jaehrigen-in-gewahrsam",
+      "title": "united arab emirates",
+      "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "eugen polanski",
-      "link": "https://bmg-news.de/gladbach-polanski-transferkritik/",
+      "title": "george clooney",
+      "link": "https://screenrant.com/er-pilot-george-clooney-best-medical-drama-opening-scene-all-time/",
       "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "dax",
+      "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+      "meta": "1000+ Suchanfragen"
      }
     ]
    },
@@ -2545,33 +2540,30 @@
     "lang": "fr",
     "items": [
      {
-      "title": "Bürgermeister",
-      "link": "https://www.lesechos.fr/elections/presidentielle/tant-mieux-quil-y-ait-une-figure-qui-emerge-bruno-le-maire-renonce-a-lelysee-et-se-montre-bienveillant-a-legard-de-lisnard-2269152",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "maire"
+      "title": "tiktok",
+      "link": "https://www.cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "harry potter",
-      "link": "https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/",
-      "meta": "1000+ Suchanfragen"
+      "title": "Wizards – Reiter",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/cleveland-cavaliers-vs-washington-wizards-prediction-odds-6020014/",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "wizards – cavaliers"
      },
      {
-      "title": "Le Mans – Cedevita Olimpija",
-      "link": "https://www.ouest-france.fr/sport/basket/le-mans/basket-ball-le-mans-cedevita-olimpija-suivez-le-match-deurocoupe-en-direct-a-partir-de-20-h-656f752f-7a43-4bef-82e5-ca14f2176308",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "le mans – cedevita olimpija"
+      "title": "hilal ferdaoussi",
+      "link": "https://rmcsport.bfmtv.com/football/le-football-marocain-en-deuil-un-joueur-de-premiere-division-est-mort-dans-un-accident-de-voiture_AN-202612230671.html",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Limoges – Gravelines-Dunkerque",
-      "link": "https://www.lepopulaire.fr/limoges-87000/sports/limoges-gravelines-il-faut-que-ca-soit-le-match-du-caractere-plutot-que-celui-de-la-peur-pour-jules-bosse-assistant-coach-du-csp_15116557/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "limoges – gravelines-dunkerque"
+      "title": "nick cannon",
+      "link": "https://www.latimes.com/entertainment-arts/story/2026-12-23/nick-cannon-paid-1-million-per-month-support-dozen-children",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Cholet – Hapoel Holon",
-      "link": "https://www.eurosport.fr/basketball/nba/2026-2027/aaron-towo-nansi-bluffe-en-pro-a-mais-peut-on-encore-jouer-en-nba-quand-on-fait-moins-d1m80_sto23366844/story.shtml",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "cholet – hapoël holon"
+      "title": "lisieux",
+      "link": "https://www.mediapart.fr/journal/france/231226/lisieux-trois-enfants-vises-par-une-attaque-raciste-dans-l-indifference-quasi-generale",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2580,32 +2572,30 @@
     "lang": "it",
     "items": [
      {
-      "title": "florian huettl",
-      "link": "https://www.hessenschau.de/wirtschaft/opel-chef-huettl-zur-krise-der-autoindustrie-opel-ist-weitgehend-wetterfest-v1,opel-huettl-102.html",
+      "title": "McDonald’s",
+      "link": "https://www.chicagobusiness.com/restaurants/ccb-mcdonalds-night-business-20261220/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "mcdonald"
+     },
+     {
+      "title": "bellettini gucci marmont",
+      "link": "https://www.corriere.it/economia/consumi/26_dicembre_23/gucci-e-la-borsa-marmont-dopo-il-caso-de-meo-spunta-un-video-della-ceo-bellettini-abbiamo-fregato-il-consumatore-4e89fea3-6c55-4661-827b-a9840331axlk.shtml",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "emily in paris",
+      "link": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Zamalek gegen Tala El-Gaish",
-      "link": "https://www.filgoal.com/articles/544717",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "الزمالك ضد طلائع الجيش"
+      "title": "nicole kidman",
+      "link": "https://people.com/nicole-kidman-much-happier-after-keith-urban-divorce-exclusive-12406949",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Beerdigung Madonna Ciccone",
-      "link": "https://www.gazzetta.it/Ciclismo/23-12-2026/ciccone-addio-alla-mamma-continuero-la-tua-battaglia.shtml",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "funerale mamma ciccone"
-     },
-     {
-      "title": "gioia tauro",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/23/scioglimento-gioia-tauro-ndrangheta-scarcella-notizie/8611922/",
+      "title": "elizabeth debicki",
+      "link": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/elizabeth-debicki-the-further-misadventures-cliff-booth-netflix-interview/4171797871800/",
       "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "radiologische Therapie",
-      "link": "https://www.mondosanita.it/news/studi-e-ricerca/120863/tumore-della-prostata-radioterapia-in-cinque-sedute-quando-puo-sostituire-i-cicli-piu-lunghi.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "radioterapia"
      }
     ]
    },
@@ -2614,30 +2604,32 @@
     "lang": "es",
     "items": [
      {
-      "title": "unicaja - juventus",
-      "link": "https://www.laopiniondemalaga.es/unicaja/2026/12/23/previa-unicaja-juventus-utena-bcl-carpena-137769609.html",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "rivas-vaciamadrid",
-      "link": "https://www.abc.es/espana/madrid/sentencias-muerte-tiros-ley-talion-cucos-milagros-20261223012431-nt.html",
+      "title": "sam altman",
+      "link": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "Fußballclub Barcelona",
-      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266423/barca-busca-repetir-formula-hamza-hidaoui-ve-azulgrana.html",
+      "title": "Celtics – Trail Blazers",
+      "link": "https://www.reutersconnect.com/item/nba-portland-trail-blazers-at-boston-celtics/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTY5NzI",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "celtics - trail blazers"
+     },
+     {
+      "title": "Wizards – Cavaliers",
+      "link": "https://www.bulletsforever.com/washington-wizards-preview/74955/washington-wizards-cleveland-cavaliers-nba-game-preview",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "wizards - cavaliers"
+     },
+     {
+      "title": "tiktok",
+      "link": "https://www.cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "Alana S. Portero",
+      "link": "https://www.eldiario.es/cultura/libros/libros-leidos-2026_1_13757057.html",
       "meta": "500+ Suchanfragen",
-      "title_orig": "futbol club barcelona"
-     },
-     {
-      "title": "trent alexander-arnold",
-      "link": "https://www.skysports.com/football/video/13627036/andy-robertson-reveals-trent-alexander-arnolds-sarcastic-reaction-to-him-equalling-his-premier-league-assist-record",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "jason momoa",
-      "link": "https://consequence.net/2026/12/jason-momoa-back-to-the-beginning-greatest-moment/",
-      "meta": "200+ Suchanfragen"
+      "title_orig": "alana s portero"
      }
     ]
    },
@@ -2646,30 +2638,34 @@
     "lang": "en",
     "items": [
      {
-      "title": "inde navarrette",
-      "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
-      "meta": "200+ Suchanfragen"
+      "title": "Knicks gegen Jazz",
+      "link": "https://www.si.com/nba/jazz/onsi/jazz-injury-report-vs-knicks-updates-on-darryn-peterson-jalen-brunson",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "knicks vs jazz"
      },
      {
-      "title": "sully",
-      "link": "https://www.newsbreak.com/the-mirror-us-1900780/5086451850080-sully-writer-todd-komarnicki-once-said-clint-eastwood-would-rather-die-on-set-than-retire",
-      "meta": "100+ Suchanfragen"
+      "title": "Heat gegen Bulls",
+      "link": "https://www.vavel.com/en-us/nba/2026/12/23/1285006-bulls-vs-heat-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "heat vs bulls"
      },
      {
-      "title": "Lebensmittelverschwendung",
-      "link": "https://www.bbc.co.uk/news/articles/c3177l7v8jx8o",
+      "title": "76ers gegen Rockets",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/houston-rockets-vs-philadelphia-76ers-prediction-odds-6019984/",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "76ers vs rockets"
+     },
+     {
+      "title": "Celtics gegen Trail Blazers",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-boston-celtics-prediction-odds-6019992/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "waste"
+      "title_orig": "celtics vs trail blazers"
      },
      {
-      "title": "nigel farage",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
-      "meta": "20000+ Suchanfragen"
-     },
-     {
-      "title": "conor gallagher",
-      "link": "https://www.teamtalk.com/tottenham-hotspur/spurs-reach-decision-conor-gallagher-exit-seven-rivals-circle-shock-monaco-interest-exclusive",
-      "meta": "200+ Suchanfragen"
+      "title": "Nets gegen Spurs",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-brooklyn-nets-prediction-odds-6020018/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "nets vs spurs"
      }
     ]
    },
@@ -2678,31 +2674,31 @@
     "lang": "pl",
     "items": [
      {
-      "title": "Tauron Datenleck",
-      "link": "https://wiadomosci.wp.pl/apel-wiceministra-energii-tak-dla-swietego-spokoju-7364317525350816a",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "tauron wyciek danych"
-     },
-     {
-      "title": "Fernsehprogramm",
-      "link": "https://dziendobry.tvn.pl/styl-zycia/spedz-swieta-z-dzien-dobry-tvn-i-filmowymi-hitami-co-warto-obejrzec-w-boze-narodzenie-st9401706",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "program tv"
-     },
-     {
-      "title": "red bull salzburg",
-      "link": "https://www.redbullsalzburg.at/aktuelles/gluecksmoment-rueckblick-2026",
+      "title": "tiktok",
+      "link": "https://www.cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "dominika chorosińska",
-      "link": "https://tysol.pl/tygodnik-solidarnosc/wigilia-przed-trybunalem,233797",
-      "meta": "100+ Suchanfragen"
+      "title": "McDonald's",
+      "link": "https://www.tastingtable.com/2348048/mcdonalds-europe-swiss-king-big-rosti/",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "mcdonald"
      },
      {
-      "title": "diego maradona",
-      "link": "https://www.lanacion.com.ar/deportes/justicia-para-diego-del-idolo-eterno-al-chivo-expiatorio-nid23122026/",
-      "meta": "1000+ Suchanfragen"
+      "title": "multi multi",
+      "link": "https://wiadomosci.gazeta.pl/o_nas/7,199358,33193452,wyniki-lotto-23-12-2026-kaskada-multimulti.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "roblox",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "POE 2 Patch-Notes",
+      "link": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "poe 2 patch notes"
      }
     ]
    },
@@ -2779,34 +2775,32 @@
     "lang": "en",
     "items": [
      {
-      "title": "Cooper-Cousins",
-      "link": "https://www.on3.com/teams/penn-state-nittany-lions/news/penn-state-ol-cooper-cousins-expected-to-enter-transfer-portal/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "cooper cousins"
-     },
-     {
-      "title": " -Steve Harvey",
-      "link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-      "meta": "5000+ Suchanfragen",
-      "title_orig": "steve harvey"
-     },
-     {
-      "title": "Louisiana gegen Jacksonville State",
-      "link": "https://www.covers.com/ncaaf/louisiana-vs-jacksonville-state-prediction-picks-odds-best-bets-today-dec-23-2026",
-      "meta": "5000+ Suchanfragen",
-      "title_orig": "louisiana vs jax state"
-     },
-     {
-      "title": "American Airlines Flug AA127 Entschädigung",
-      "link": "https://www.scmp.com/economy/china-economy/article/3379133/american-airlines-offers-passengers-us8000-deplane-shanghai-bound-flight",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "american airlines flight aa127 compensation"
-     },
-     {
-      "title": "UConn gegen Villanova",
-      "link": "https://www.courant.com/2026/12/22/uconn-women-face-one-of-genos-favorite-players-in-villanova-guard-how-to-watch/",
+      "title": "Pacers – Suns",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-phoenix-suns-prediction-odds-6019989/",
       "meta": "2000+ Suchanfragen",
-      "title_orig": "uconn vs villanova"
+      "title_orig": "pacers vs suns"
+     },
+     {
+      "title": "macaulay culkin",
+      "link": "https://people.com/macaulay-culkin-hosted-snl-at-age-11-without-cue-cards-12410445",
+      "meta": "1000+ Suchanfragen"
+     },
+     {
+      "title": "Top 5 meiste News",
+      "link": "https://www.kshb.com/news/local-news/top-5-feel-good-stories-that-brought-kansas-city-together-in-2026",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "top 5 news"
+     },
+     {
+      "title": "Liberty gegen New Mexico",
+      "link": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/frisco-bowl-location-new-mexico-liberty-football-ford-center-at-the-star/93353585007/",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "liberty vs new mexico"
+     },
+     {
+      "title": "seton hall basketball",
+      "link": "https://www.nj.com/setonhall/2026/12/rick-pitino-says-big-east-coaches-make-a-mistake-on-seton-hall-every-year.html",
+      "meta": "1000+ Suchanfragen"
      }
     ]
    },
@@ -2815,31 +2809,30 @@
     "lang": "en",
     "items": [
      {
-      "title": "Filmkritik zu Dada",
-      "link": "https://telugu.oneindia.com/entertainment/balakrishna-dada-twitter-review-news-for-the-film-is-set-for-a-worldwide-release-on-december-24th-520537.html",
+      "title": "Himachal Pradesh",
+      "link": "https://www.aajtak.in/india/himachal-pradesh/story/kullu-extreme-cold-grips-himachal-pradesh-hills-as-rivers-and-natural-water-sources-start-freezing-weather-update-lcly-strc-2728538-2026-12-23",
       "meta": "100+ Suchanfragen",
-      "title_orig": "dada movie review"
+      "title_orig": "हिमाचल प्रदेश"
      },
      {
-      "title": "ബെന് സ്റ്റോക്സ്",
-      "link": "https://www.mathrubhumi.com/sports/cricket/ben-stokes-captain-kolkata-knight-riders-ipl-2027-x0z9z0fi",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "simon cowell",
-      "link": "https://www.imdb.com/news/ni66164486/?ref_=nwc_art_perm",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "ahaan panday",
-      "link": "https://www.aninews.in/news/entertainment/bollywood/best-man-in-whole-wide-world-aneet-paddas-birthday-wish-for-ahaan-panday-is-quite-adorable20261223215221/",
+      "title": "బ్యాంకు",
+      "link": "https://www.eenadu.net/telugu-news/world/people-to-keep-cash-at-home-amid-growing-threat-of-ai-attacks/0899/126233092",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Olympiakos gegen AEK",
-      "link": "https://www.bbc.com/sport/football/live/c9e858gne77gt",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "olympiacos vs aek"
+      "title": "இருபது20",
+      "link": "https://www.bbc.com/tamil/articles/c6y994z93gzpo",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "தங்கம்",
+      "link": "https://www.dinamani.com/trade/2026/Dec/22/gold-price-continues-to-fall",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "pmf",
+      "link": "https://shafaq.com/en/Iraq/PMF-commander-rejects-reported-demands-over-tanker-attacks",
+      "meta": "100+ Suchanfragen"
      }
     ]
    },
@@ -2848,33 +2841,30 @@
     "lang": "pt",
     "items": [
      {
-      "title": "mpox alagoas",
-      "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/23/casos-de-mpox-aumentam-em-alagoas-e-sesau-confirma-cinco-casos-quatro-sao-em-maceio-e-um-em-arapiraca.ghtml",
+      "title": "cauan baptistella",
+      "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "venados fc",
+      "link": "https://www.365scores.com/es/news/donde-ver-america-vs-venados-canales-tv/",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "wer hat arthur brandão in der telenovela „quem ama cuida“ getötet",
+      "link": "https://gshow.globo.com/novelas/quem-ama-cuida/resumo/20261221-a-20261227-13a268a5334e490d982c109ecbc75b7f.ghtml",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "quem matou arthur brandão na novela quem ama cuida"
+     },
+     {
+      "title": "celesc",
+      "link": "https://scc10.com.br/cotidiano/calor-de-ate-40c-em-sc-veja-como-economizar-energia-e-fugir-da-conta-de-luz-alta/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "stehlen",
-      "link": "https://portaldenoticias.policiamilitar.sp.gov.br/pm-detem-seis-envolvidos-em-tentativa-de-furto-de-motocicleta-em-maua/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "furto"
-     },
-     {
-      "title": "Temperatur in Cuiabá",
-      "link": "https://trends.google.com/trends/explore?geo=BR&q=temperatura%20cuiaba",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "temperatura cuiaba"
-     },
-     {
-      "title": "feuer",
-      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/23/bitrem-carregado-com-algodao-pega-fogo-em-mt-e-bombeiros-usam-30-mil-litros-de-agua-para-controlar-incendio.ghtml",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "fogo"
-     },
-     {
-      "title": "Staudamm",
-      "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/sucuri-gigante-se-enrola-em-arvore-para-fugir-de-enxurrada-durante-enchente-em-ms-video.ghtml",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "barragem"
+      "title": "michael mann",
+      "link": "https://www.yahoo.com/entertainment/movies/articles/heat-2-michael-mann-gives-204507272.html",
+      "meta": "100+ Suchanfragen"
      }
     ]
    },
@@ -2883,34 +2873,34 @@
     "lang": "ja",
     "items": [
      {
-      "title": "Kazunari Ninomiya",
-      "link": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "二宮和也"
-     },
-     {
-      "title": "Patrick Wisdom",
-      "link": "https://www.rotowire.com/baseball/headlines/patrick-wisdom-news-headed-back-overseas-1028947",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "パトリックウィズダム"
-     },
-     {
-      "title": "Morozoff Weihnachtskuchen",
-      "link": "https://news.yahoo.co.jp/articles/ac14967b2fdf00ad7c3a9fe3bc0a6c266d7f744b",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "モロゾフ クリスマスケーキ"
-     },
-     {
-      "title": "Poll-KI",
-      "link": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "poll ai"
-     },
-     {
-      "title": "Al-Ahli vs. Al-Nassr",
-      "link": "https://khelnow.com/football/al-ahli-vs-al-nassr-key-talking-points-saudi-super-cup-final-202612",
+      "title": "Tomoyuki Sugano",
+      "link": "https://trends.google.com/trends/explore?geo=JP&q=%E8%8F%85%E9%87%8E%E6%99%BA%E4%B9%8B",
       "meta": "2000+ Suchanfragen",
-      "title_orig": "al-ahli vs al-nassr"
+      "title_orig": "菅野智之"
+     },
+     {
+      "title": "Zustimmungsrate für das Kabinett",
+      "link": "https://news.yahoo.co.jp/articles/f3a69b6bd8ac0e9aad498723f69b13a566372959",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "内閣支持率"
+     },
+     {
+      "title": "Hayato Sakamoto",
+      "link": "https://news.yahoo.co.jp/articles/9c6008ec80f4d3e0c371b186e00732557f2528cc?page=2",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "坂本勇人"
+     },
+     {
+      "title": "Star Wars/The Mandalorian & Grogu",
+      "link": "https://news.yahoo.co.jp/articles/8a477a832bdd202a21436aa0441dddd17d8813be",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "スター・ウォーズ/マンダロリアン・アンド・グローグー"
+     },
+     {
+      "title": "baba Arashi – Finale um den Titel des schwächsten Spielers beim Baba-Nuki-Kartenspiel",
+      "link": "https://news.yahoo.co.jp/articles/a951e46df4b2c667886a8f3118ae05077f988d15",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "baba嵐 ババ抜き最弱王決定戦"
      }
     ]
    },
@@ -2979,33 +2969,33 @@
     "lang": "en",
     "items": [
      {
-      "title": "Die Regierung Trump unterzeichnet einen Vertrag über den Verkauf des Hauptquartiers des Roten Kreuzes an die Stiftungsbibliothek des Präsidenten",
-      "link": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
-      "meta": "The Washington Post · 379 Personen teilen",
-      "title_orig": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation"
-     },
-     {
       "title": "Was geschah, als eine der am stärksten benachteiligten Städte Schottlands eine Windkraftanlage in Gemeinschaftsbesitz errichtete?",
       "link": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
-      "meta": "The Guardian · 138 Personen teilen",
+      "meta": "The Guardian · 164 Personen teilen",
       "title_orig": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?"
      },
      {
-      "title": "Clint Eastwood, Hollywoods harter Kerl und Oscar-prämierter Regisseur, stirbt im Alter von 96 Jahren",
-      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "meta": "The New York Times · 126 Personen teilen",
-      "title_orig": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96"
+      "title": "Die Regierung Trump unterzeichnet einen Vertrag über den Verkauf des Hauptquartiers des Roten Kreuzes an die Stiftungsbibliothek des Präsidenten",
+      "link": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
+      "meta": "The Washington Post · 12 Personen teilen",
+      "title_orig": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation"
      },
      {
       "title": "Ein Jahr später sind die verheerenden Folgen der ICE-Operation „Metro Surge“ nach wie vor „nicht absehbar“",
       "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
-      "meta": "ProPublica · 104 Personen teilen",
+      "meta": "ProPublica · 131 Personen teilen",
       "title_orig": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”"
+     },
+     {
+      "title": "Clint Eastwood, Hollywoods harter Kerl und Oscar-prämierter Regisseur, stirbt im Alter von 96 Jahren",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "meta": "The New York Times · 129 Personen teilen",
+      "title_orig": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96"
      },
      {
       "title": "Doxing legt fast alle französischen Journalisten bloß, mit Aufzeichnungen, die bis ins Jahr 1945 zurückreichen",
       "link": "https://www.heise.de/en/news/Doxxing-exposes-nearly-all-French-journalists-with-records-dating-back-to-1945-11570126.html",
-      "meta": "heise online · 92 Personen teilen",
+      "meta": "heise online · 103 Personen teilen",
       "title_orig": "Doxxing exposes nearly all French journalists, with records dating back to 1945"
      }
     ]
@@ -3017,7 +3007,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 71,
+   "count": 67,
    "error": ""
   },
   {
@@ -3038,7 +3028,7 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 171,
+   "count": 165,
    "error": ""
   },
   {
@@ -3059,7 +3049,7 @@
    "source": "Payment & Banking",
    "category": "pay_de",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -3234,8 +3224,8 @@
    "source": "Übersetzung",
    "category": "translate",
    "ok": true,
-   "count": 111,
-   "info": "111 von 111 Überschriften übersetzt (neu in diesem Lauf: MyMemory 61). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "count": 110,
+   "info": "110 von 110 Überschriften übersetzt (neu in diesem Lauf: MyMemory 50). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
    "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
