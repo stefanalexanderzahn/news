@@ -1,48 +1,19 @@
 {
- "generated": "2026-12-25T10:31:19+00:00",
+ "generated": "2026-12-25T18:42:53+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
    {
-    "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-    "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-    "image": "https://images.tagesschau.de/image/8c9d36d8-6a7a-49d9-bc69-689c4e394e11/AAABoqfdMNQ/AAABnSSvrFg/16x9-big/boston-flughafen-100.jpg?width=1920",
+    "title": "Außeneinsatz an der ISS",
+    "link": "https://www.tagesschau.de/video/video-1706802.html",
+    "image": "https://images.tagesschau.de/image/561a7461-493a-4358-94b3-1dc71899c5e1/AAABoq3Ja8g/AAABnSSvrFg/16x9-big/sendungsbild-1847822.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-25T09:33:51+00:00",
+    "time": "2026-12-25T15:19:52+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "USA: Schneesturm sorgt an Ostküste für Reisechaos und Stromausfälle",
-      "link": "https://www.spiegel.de/panorama/usa-schneesturm-sorgt-an-ostkueste-fuer-reisechaos-und-stromausfaelle-a-3ba478af-6980-46c7-bf7f-970029323387#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
-      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste"
-     },
-     {
-      "name": "FAZ",
-      "title": "US-Ostküste: Sturzfluten und Stürme sorgen für Reisechaos in den USA",
-      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-an-weihnachten-sturzfluten-und-sturm-treffen-die-us-ostkueste-accg-201804818.html"
-     }
-    ]
-   },
-   {
-    "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-    "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-    "image": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABoqwvBME/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-25T08:05:40+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
+      "title": "Außeneinsatz an der ISS",
+      "link": "https://www.tagesschau.de/video/video-1706802.html"
      },
      {
       "name": "Spiegel",
@@ -58,6 +29,35 @@
       "name": "FAZ",
       "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
       "link": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html"
+     }
+    ]
+   },
+   {
+    "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+    "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+    "image": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-25T14:57:35+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
+      "link": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe"
+     },
+     {
+      "name": "FAZ",
+      "title": "VATIKAN : Papst Leo XIV. spendet Weihnachtssegen",
+      "link": "https://www.faz.net/video/papst-leo-xiv-spendet-weihnachtssegen-201805362.html"
      }
     ]
    },
@@ -91,55 +91,74 @@
     ]
    },
    {
-    "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-    "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-    "image": "https://images.tagesschau.de/image/ffca76a4-61b9-4a54-bf3d-5b8a9e8a1099/AAABoqhLJfs/AAABnSSvrFg/16x9-big/smart-glasses-106.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-24T14:33:30+00:00",
+    "title": "Zehn Verletzte nach Explosion in Wohnhaus in Sachsen",
+    "link": "https://www.tagesschau.de/inland/regional/sachsen/erzgebirge-feuerwehr-pyrotechnik,explosion-haus-bockau-100.html",
+    "image": "https://images.mdr.de/image/0828e920-3485-45b5-82c5-5a2f12e532f3/AAABoq3ESiM/AAABnSSvrFg/16x9-big/bockau-102.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-25T17:23:43+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-      "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+      "title": "Zehn Verletzte nach Explosion in Wohnhaus in Sachsen",
+      "link": "https://www.tagesschau.de/inland/regional/sachsen/erzgebirge-feuerwehr-pyrotechnik,explosion-haus-bockau-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss"
+      "title": "Bockau: Explosion im Keller - zehn Menschen verletzt",
+      "link": "https://www.spiegel.de/panorama/bockau-explosion-im-keller-zehn-menschen-verletzt-a-cd91675d-bc6b-422a-8397-9b43880f3e61#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Niederlande: Gericht untersagt Meta weiteren Verkauf von KI-Brillen",
-      "link": "https://www.faz.net/video/gericht-untersagt-meta-weiteren-verkauf-von-ki-brillen-201804493.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-      "link": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+      "title": "Sachsen: Mindestens zehn Verletzte bei Explosion in Wohnhaus im Erzgebirge",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/sachsen-zehn-verletzte-bei-explosion-in-wohnhaus-accg-201805337.html"
      }
     ]
    },
    {
-    "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-    "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-    "image": "https://images.tagesschau.de/image/044417fa-c7f1-4e5f-9c18-3e9fed80b349/AAABoqy3NhE/AAABnSSvrFg/16x9-big/wdr-verheerende-schaeden-nach-einer-explosion-100.jpg?width=1920",
+    "title": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
+    "link": "https://www.tagesschau.de/video/video-1706800.html",
+    "image": "https://images.tagesschau.de/image/139442fe-3d38-44ce-9f6a-bb602d23d730/AAABoq3G6w4/AAABnSSvrFg/16x9-big/sendungsbild-1847820.jpg?width=1920",
     "n_sources": 3,
-    "time": "2026-12-25T10:24:42+00:00",
+    "time": "2026-12-25T15:17:09+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html"
+      "title": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
+      "link": "https://www.tagesschau.de/video/video-1706800.html"
      },
      {
-      "name": "Zeit Online",
-      "title": "Unglück in Jülich: Frau verletzt bei Explosion an Heiligabend - Person vermisst",
-      "link": "https://www.zeit.de/news/2026-12/24/mindestens-ein-verletzter-bei-explosion-in-juelich"
+      "name": "Spiegel",
+      "title": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
+      "link": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Nordrhein-Westfalen: Eine Person wird nach Explosion in Einfamilienhaus in Jülich vermisst",
-      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/juelich-eine-person-wird-nach-explosion-in-haus-vermisst-accg-201805259.html"
+      "title": "Angst vor Cholera: 115 Tote bei Überschwemmungen in der DR Kongo",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/ueberschwemmungen-in-der-dr-kongo-115-tote-in-kinshasa-accg-201804807.html"
+     }
+    ]
+   },
+   {
+    "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+    "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+    "image": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-25T12:52:05+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Bruch der Waffenruhe: Ukraine meldet russische Angriffe mit Verletzten",
+      "link": "https://www.zeit.de/video/2026-12/bruch-der-waffenruhe-ukraine-meldet-russische-angriffe-mit-verletzten"
+     },
+     {
+      "name": "FAZ",
+      "title": "Ukraine: Waffenruhe gebrochen: Neue Angriffe mit Verletzten",
+      "link": "https://www.faz.net/video/waffenruhe-gebrochen-neue-angriffe-mit-verletzten-201805360.html"
      }
     ]
    },
@@ -168,127 +187,69 @@
     ]
    },
    {
-    "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-    "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-    "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920",
+    "title": "USA: Schneesturm sorgt an Ostküste für Reisechaos und Stromausfälle",
+    "link": "https://www.spiegel.de/panorama/usa-schneesturm-sorgt-an-ostkueste-fuer-reisechaos-und-stromausfaelle-a-3ba478af-6980-46c7-bf7f-970029323387#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/52b40a57-2826-4cb5-9056-f5305337eafe_w520_r2.08_fpx36_fpy55.jpg",
     "n_sources": 3,
-    "time": "2026-12-24T20:11:33+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
-      "link": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Haupstadt Kinshasa",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-demokratische-republik-kongo-gxe"
-     }
-    ]
-   },
-   {
-    "title": "Wetter an Weihnachten: Regen in Deutschland, Unwetter am Alpenrand möglich",
-    "link": "https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/1b3a7e84-b448-4e41-bae6-b0ab634871f0_w520_r2.08_fpx35.97_fpy50.jpg",
-    "n_sources": 3,
-    "time": "2026-12-24T17:55:18+00:00",
+    "time": "2026-12-25T09:33:51+00:00",
     "sources": [
      {
       "name": "Spiegel",
-      "title": "Wetter an Weihnachten: Regen in Deutschland, Unwetter am Alpenrand möglich",
-      "link": "https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss"
+      "title": "USA: Schneesturm sorgt an Ostküste für Reisechaos und Stromausfälle",
+      "link": "https://www.spiegel.de/panorama/usa-schneesturm-sorgt-an-ostkueste-fuer-reisechaos-und-stromausfaelle-a-3ba478af-6980-46c7-bf7f-970029323387#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Wetter an Weihnachten: Unwetterwarnung für die Alpen – Viel Regen und Schnee",
-      "link": "https://www.zeit.de/news/2026-12/24/sturm-und-regen-an-weihnachten-neuschnee-in-den-alpen"
+      "title": "Unwetter: Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
+      "link": "https://www.zeit.de/news/2026-12/24/starker-wind-beeintraechtigt-luftverkehr-an-us-ostkueste"
      },
      {
       "name": "FAZ",
-      "title": "Viel Regen und Wind: So wird das Wetter über die Weihnachtstage in Hessen",
-      "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/so-wird-das-wetter-ueber-die-weihnachtstage-in-hessen-accg-201804543.html"
+      "title": "US-Ostküste: Sturzfluten und Stürme sorgen für Reisechaos in den USA",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-an-weihnachten-sturzfluten-und-sturm-treffen-die-us-ostkueste-accg-201804818.html"
      }
     ]
    },
    {
-    "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html",
-    "image": "https://images.tagesschau.de/image/3123f98b-b159-4efa-b523-c6624956120b/AAABoql0_xk/AAABnSSvrFg/16x9-big/sendungsbild-1847542.jpg?width=1920",
+    "title": "Flixtrain: Frau verliert beide Unterschenkel bei Unfall in Hünfeld in Hessen",
+    "link": "https://www.spiegel.de/panorama/gesellschaft/flixtrain-frau-verliert-beide-unterschenkel-bei-unfall-in-huenfeld-in-hessen-a-b95cd963-014f-4612-be47-e28035aef1a5#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/36c4aeb4-005a-4d22-8554-125b735ce3c0_w520_r2.08_fpx73.68_fpy45.jpg",
     "n_sources": 2,
-    "time": "2026-12-25T10:28:28+00:00",
+    "time": "2026-12-25T18:23:00+00:00",
     "sources": [
      {
-      "name": "Tagesschau",
-      "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html"
+      "name": "Spiegel",
+      "title": "Flixtrain: Frau verliert beide Unterschenkel bei Unfall in Hünfeld in Hessen",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/flixtrain-frau-verliert-beide-unterschenkel-bei-unfall-in-huenfeld-in-hessen-a-b95cd963-014f-4612-be47-e28035aef1a5#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Bruch der Waffenruhe: Ukraine meldet russische Angriffe mit Verletzten",
-      "link": "https://www.zeit.de/video/2026-12/bruch-der-waffenruhe-ukraine-meldet-russische-angriffe-mit-verletzten"
+      "title": "Notfall am Bahnhof: Unfall mit Flixtrain: Frau verliert beide Unterschenkel",
+      "link": "https://www.zeit.de/news/2026-12/25/unfall-mit-flixtrain-frau-verliert-beide-unterschenkel"
      }
     ]
    },
    {
-    "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-    "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe",
-    "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe-foto-1/original__640x360",
+    "title": "Video mit Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
+    "link": "https://www.zeit.de/news/2026-12/25/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor",
+    "image": "https://img.zeit.de/news/2026-12/25/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor-image-group/original__640x360",
     "n_sources": 2,
-    "time": "2026-12-25T10:23:26+00:00",
+    "time": "2026-12-25T18:20:39+00:00",
     "sources": [
      {
       "name": "Zeit Online",
-      "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe"
+      "title": "Video mit Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor",
+      "link": "https://www.zeit.de/news/2026-12/25/jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor"
      },
      {
       "name": "FAZ",
-      "title": "LEO XIV.: Ist der Papst im Amt angekommen?",
-      "link": "https://www.faz.net/aktuell/politik/ausland/papst-leo-xiv-ist-er-nach-anderthalb-jahren-im-amt-angekommen-accg-201745476.html"
+      "title": "Strafantrag zurückgezogen: Jens Spahn geht nicht weiter gegen Ski Aggu vor",
+      "link": "https://www.faz.net/aktuell/gesellschaft/menschen/strafantrag-zurueckgezogen-jens-spahn-geht-nicht-weiter-gegen-ski-aggu-vor-accg-201805601.html"
      }
     ]
    }
   ],
   "7d": [
-   {
-    "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html",
-    "image": "https://images.tagesschau.de/image/3123f98b-b159-4efa-b523-c6624956120b/AAABoql0_xk/AAABnSSvrFg/16x9-big/sendungsbild-1847542.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-25T10:28:28+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
-      "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Bruch der Waffenruhe: Ukraine meldet russische Angriffe mit Verletzten",
-      "link": "https://www.zeit.de/video/2026-12/bruch-der-waffenruhe-ukraine-meldet-russische-angriffe-mit-verletzten"
-     },
-     {
-      "name": "FAZ",
-      "title": "UKRAINE: Zahlreiche Tote bei russischen Angriffen auf Kiew",
-      "link": "https://www.faz.net/video/zahlreiche-tote-bei-russischen-angriffen-auf-kiew-201801316.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html"
-     }
-    ]
-   },
    {
     "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
     "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
@@ -426,6 +387,93 @@
     ]
    },
    {
+    "title": "Außeneinsatz an der ISS",
+    "link": "https://www.tagesschau.de/video/video-1706802.html",
+    "image": "https://images.tagesschau.de/image/561a7461-493a-4358-94b3-1dc71899c5e1/AAABoq3Ja8g/AAABnSSvrFg/16x9-big/sendungsbild-1847822.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-25T15:19:52+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Außeneinsatz an der ISS",
+      "link": "https://www.tagesschau.de/video/video-1706802.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Astronauten absolvieren Außeneinsatz an der ISS an Heiligabend",
+      "link": "https://www.spiegel.de/wissenschaft/weltall/astronauten-absolvieren-ausseneinsatz-an-der-iss-an-heiligabend-a-0c785b02-daa8-423c-9f42-a8fd2a06049b#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "link": "https://www.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten"
+     },
+     {
+      "name": "FAZ",
+      "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "link": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html"
+     }
+    ]
+   },
+   {
+    "title": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
+    "link": "https://www.tagesschau.de/video/video-1706800.html",
+    "image": "https://images.tagesschau.de/image/139442fe-3d38-44ce-9f6a-bb602d23d730/AAABoq3G6w4/AAABnSSvrFg/16x9-big/sendungsbild-1847820.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-25T15:17:09+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
+      "link": "https://www.tagesschau.de/video/video-1706800.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
+      "link": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Extremwetter: Mindestens 115 Tote bei Überschwemmungen in Kongos Haupstadt Kinshasa",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kinshasa-erdrutsch-ueberschwemmung-demokratische-republik-kongo-gxe"
+     },
+     {
+      "name": "FAZ",
+      "title": "Angst vor Cholera: 115 Tote bei Überschwemmungen in der DR Kongo",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/ueberschwemmungen-in-der-dr-kongo-115-tote-in-kinshasa-accg-201804807.html"
+     }
+    ]
+   },
+   {
+    "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+    "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+    "image": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-25T14:57:35+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
+      "link": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Papst Leo: Papst Leo XIV. warnt in Weihnachtspredigt vor Gefahren der KI",
+      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/papst-leo-ki-weihnachtspredigt-petersdom-gxe"
+     },
+     {
+      "name": "FAZ",
+      "title": "VATIKAN : Papst Leo XIV. spendet Weihnachtssegen",
+      "link": "https://www.faz.net/video/papst-leo-xiv-spendet-weihnachtssegen-201805362.html"
+     }
+    ]
+   },
+   {
     "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
     "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
     "image": "https://images.tagesschau.de/image/8c9d36d8-6a7a-49d9-bc69-689c4e394e11/AAABoqfdMNQ/AAABnSSvrFg/16x9-big/boston-flughafen-100.jpg?width=1920",
@@ -451,35 +499,6 @@
       "name": "FAZ",
       "title": "US-Ostküste: Sturzfluten und Stürme sorgen für Reisechaos in den USA",
       "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/unwetter-an-weihnachten-sturzfluten-und-sturm-treffen-die-us-ostkueste-accg-201804818.html"
-     }
-    ]
-   },
-   {
-    "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-    "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-    "image": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABoqwvBME/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-25T08:05:40+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Astronauten absolvieren Außeneinsatz an der ISS an Heiligabend",
-      "link": "https://www.spiegel.de/wissenschaft/weltall/astronauten-absolvieren-ausseneinsatz-an-der-iss-an-heiligabend-a-0c785b02-daa8-423c-9f42-a8fd2a06049b#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
-      "link": "https://www.zeit.de/news/2026-12/25/iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten"
-     },
-     {
-      "name": "FAZ",
-      "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
-      "link": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html"
      }
     ]
    },
@@ -540,54 +559,25 @@
       "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html"
      }
     ]
-   },
-   {
-    "title": "Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei",
-    "link": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-reparaturen-an-der-strecke-nach-ice-unfall-am-bahnuebergang-in-golm-abgeschlossen-102.html",
-    "image": "https://images.tagesschau.de/image/17d857a8-317d-4288-bb1d-74e7b9e8a595/AAABoqc4yJ4/AAABnSSvrFg/16x9-big/rbb-ice-potsdam-unfall-100.jpg?width=1920",
-    "n_sources": 4,
-    "time": "2026-12-24T08:42:30+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei",
-      "link": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-reparaturen-an-der-strecke-nach-ice-unfall-am-bahnuebergang-in-golm-abgeschlossen-102.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "ICE-Unfall bei Potsdam: Bahnverkehr muss tagelang umgeleitet werden",
-      "link": "https://www.spiegel.de/mobilitaet/bus-bahn/ice-unfall-bei-potsdam-bahnverkehr-muss-tagelang-umgeleitet-werden-a-56283f3b-1055-47d0-b412-2d4a4f583969#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Bei Potsdam: Trauer und Gedenken nach tödlichem ICE-Unfall bei Potsdam",
-      "link": "https://www.zeit.de/news/2026-12/20/trauer-und-gedenken-nach-toedlichem-ice-unfall-bei-potsdam"
-     },
-     {
-      "name": "FAZ",
-      "title": "Strecke Berlin-Hannover: Weiter Verzögerungen im Zugverkehr nach tödlichem ICE-Unfall",
-      "link": "https://www.faz.net/aktuell/gesellschaft/nach-toedlichem-ice-unfall-weiter-verzoegerungen-zwischen-berlin-und-hannover-accg-201792283.html"
-     }
-    ]
    }
   ],
   "30d": [
    {
-    "title": "Erneut schwere russische Angriffe auf die Ukraine",
-    "link": "https://www.tagesschau.de/video/video-1706190.html",
-    "image": "https://images.tagesschau.de/image/fbc78bd2-ff01-4885-9ab3-83b3c2a58e84/AAABoqPFThw/AAABnSSvrFg/16x9-big/sendungsbild-1847178.jpg?width=1920",
+    "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+    "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+    "image": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-25T10:28:28+00:00",
+    "time": "2026-12-25T12:52:05+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Erneut schwere russische Angriffe auf die Ukraine",
-      "link": "https://www.tagesschau.de/video/video-1706190.html"
+      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
      },
      {
       "name": "Spiegel",
-      "title": "China: Zahl der Toten bei Erdbeben steigt auf mehr als 60",
-      "link": "https://www.spiegel.de/panorama/china-zahl-der-toten-bei-erdbeben-steigt-auf-mehr-als-60-a-c7967487-e987-467f-95c7-030a912b9005#ref=rss"
+      "title": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-25-menschen-sterben-bei-angriffen-auf-linienbusse-in-saporischschja-a-4f9bd266-ab7d-45d7-afaf-c1ae0af8975b#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -596,13 +586,13 @@
      },
      {
       "name": "FAZ",
-      "title": "UKRAINE: Zahlreiche Tote bei russischen Angriffen auf Kiew",
-      "link": "https://www.faz.net/video/zahlreiche-tote-bei-russischen-angriffen-auf-kiew-201801316.html"
+      "title": "Ukraine: Waffenruhe gebrochen: Neue Angriffe mit Verletzten",
+      "link": "https://www.faz.net/video/waffenruhe-gebrochen-neue-angriffe-mit-verletzten-201805360.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Russland kündigt Waffenruhe über Weihnachten an",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html"
+      "title": "Ukraine-Krieg: Abwehrschirm: Nato plant Raketen-Pool für Kiew",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html"
      }
     ]
    },
@@ -675,16 +665,16 @@
     ]
    },
    {
-    "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
-    "image": "https://images.tagesschau.de/image/87a6a016-186a-41ca-a4ad-fb1b1877bec1/AAABndO3FeI/AAABnSSvrFg/16x9-big/schueler-eingang-schule-100.jpg?width=1920",
+    "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
+    "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
+    "image": "https://images.tagesschau.de/image/4e2775bc-a3a5-45db-a604-2fa38f4061e3/AAABonj7QyM/AAABnSSvrFg/16x9-big/siegmund-302.jpg?width=1920",
     "n_sources": 5,
     "time": "2026-12-23T14:55:30+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html"
+      "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
+      "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
      },
      {
       "name": "Spiegel",
@@ -705,40 +695,6 @@
       "name": "Handelsblatt",
       "title": "+++ Bundespolitik +++: Ulrich Siegmund gibt erste Regierungserklärung ab",
       "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ulrich-siegmund-gibt-erste-regierungserklaerung-ab/100137034.html"
-     }
-    ]
-   },
-   {
-    "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
-    "image": "https://images.tagesschau.de/image/fda2695c-e3d0-4fb4-99e4-9184ba6f487d/AAABopWvI4Y/AAABnSSvrFg/16x9-big/sendungsbild-1845830.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-23T13:33:34+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Explosion in Serbien: Im Schattenkrieg",
-      "link": "https://www.zeit.de/2026/56/explosion-serbien-munitionsfabrik-russland-gru"
-     },
-     {
-      "name": "FAZ",
-      "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
-      "link": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-      "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html"
      }
     ]
    },
@@ -845,6 +801,40 @@
     ]
    },
    {
+    "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+    "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+    "image": "https://images.tagesschau.de/image/d003f220-443d-480a-9204-5bfe13b1df33/AAABommr9CE/AAABnSSvrFg/16x9-big/feuer-zerstoerter-gebauedekomplex-100.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-22T22:11:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
+      "link": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Notfälle: Serbien: 1.600 Verletzte bei Explosion in Munitionsfabrik",
+      "link": "https://www.zeit.de/news/2026-12/12/serbien-ueber-600-verletzte-bei-explosion-in-munitionsfabrik"
+     },
+     {
+      "name": "FAZ",
+      "title": "Nach der explosion in Serbien: Deutsche Munitionswerke gelten als sicher",
+      "link": "https://www.faz.net/aktuell/wirtschaft/nach-unglueck-in-serbien-rheinmetall-und-bundeswehr-betonen-strenge-sicherheitsstandards-201771775.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Serbien: Serbien: 1800 Verletzte und 13 Tote bei Explosion in Munitionsfabrik",
+      "link": "https://www.handelsblatt.com/politik/international/serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html"
+     }
+    ]
+   },
+   {
     "title": "Ausschreitungen bei Protesten gegen Eisenkots Regierung in Israel",
     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
     "image": "https://images.tagesschau.de/image/3714033a-6731-4b40-98ec-b538793939d9/AAABopTffdA/AAABnSSvrFg/16x9-big/sendungsbild-1845774.jpg?width=1920",
@@ -858,8 +848,8 @@
      },
      {
       "name": "Spiegel",
-      "title": "Israel: Netanyahu ruft zu Regierungssturz auf, Eisenkot zur Mäßigung",
-      "link": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
+      "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
      },
      {
       "name": "Zeit Online",
@@ -868,13 +858,13 @@
      },
      {
       "name": "FAZ",
-      "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html"
+      "title": "Israel: Eisenkot steuert auf eine wackelige Regierung zu",
+      "link": "https://www.faz.net/aktuell/politik/ausland/eisenkot-plant-notstandsregierung-was-sich-in-israel-aendern-koennte-201752521.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "+++ Iran-Krieg +++: Zusammenstöße zwischen Demonstranten und Polizei in Israel",
-      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html"
+      "title": "Israel: Regierungschefs aus aller Welt gratulieren Eisenkot",
+      "link": "https://www.handelsblatt.com/politik/international/israel-regierungschefs-aus-aller-welt-gratulieren-eisenkot/100276920.html"
      }
     ]
    },
@@ -916,22 +906,7 @@
  },
  "payments": {
   "de": {
-   "24h": [
-    {
-     "title": "Millionenkreditmeldung endet, doch die Bank-IT wird davon nicht sofort schlanker",
-     "link": "https://www.it-finanzmagazin.de/millionenkreditmeldung-ende-bank-it-256408/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T10:44:50+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "Millionenkreditmeldung endet, doch die Bank-IT wird davon nicht sofort schlanker",
-       "link": "https://www.it-finanzmagazin.de/millionenkreditmeldung-ende-bank-it-256408/"
-      }
-     ]
-    }
-   ],
+   "24h": [],
    "7d": [
     {
      "title": "Millionenkreditmeldung endet, doch die Bank-IT wird davon nicht sofort schlanker",
@@ -1152,6 +1127,25 @@
      ]
     },
     {
+     "title": "Endlich angekommen: Warum das Google-Pay-Ja der Sparkassen die einzig logische Konsequenz ist",
+     "link": "https://www.it-finanzmagazin.de/oeffnung-google-pay-sparkassen-254968/",
+     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/5/0/2/sparkasse-google-pay-9b05833b14db44c0.png",
+     "n_sources": 2,
+     "time": "2026-11-30T10:20:57+00:00",
+     "sources": [
+      {
+       "name": "IT-Finanzmagazin",
+       "title": "Endlich angekommen: Warum das Google-Pay-Ja der Sparkassen die einzig logische Konsequenz ist",
+       "link": "https://www.it-finanzmagazin.de/oeffnung-google-pay-sparkassen-254968/"
+      },
+      {
+       "name": "Heise",
+       "title": "Sparkassen bringen Unterstützung für Google Pay",
+       "link": "https://www.heise.de/news/Sparkassen-bringen-Unterstuetzung-fuer-Google-Pay-11538771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
      "title": "Millionenkreditmeldung endet, doch die Bank-IT wird davon nicht sofort schlanker",
      "link": "https://www.it-finanzmagazin.de/millionenkreditmeldung-ende-bank-it-256408/",
      "image": "",
@@ -1220,20 +1214,6 @@
        "link": "https://www.it-finanzmagazin.de/paycenter-ausfall-online-konto-gesperrt-256375/"
       }
      ]
-    },
-    {
-     "title": "EU-Sanktionsliste fehlen 445 Listungen, Banken müssen nach Phishing zuerst erstatten",
-     "link": "https://www.it-finanzmagazin.de/kurz-notiert-eu-sanktionsliste-eugh-phishing-256370/",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-23T10:59:09+00:00",
-     "sources": [
-      {
-       "name": "IT-Finanzmagazin",
-       "title": "EU-Sanktionsliste fehlen 445 Listungen, Banken müssen nach Phishing zuerst erstatten",
-       "link": "https://www.it-finanzmagazin.de/kurz-notiert-eu-sanktionsliste-eugh-phishing-256370/"
-      }
-     ]
     }
    ]
   },
@@ -1241,63 +1221,18 @@
    "24h": [
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnZPczlpVlA3M2dpclZjWWc5QTdDOXkzS0NVVTU2RWRDeUk0UUJDVjQ5czZidkFmbVZGQWk4TVNhOFl4LVQyN3FCbzFmNmgtck53Ql9iQ0xZLU5uOHYtMTRVeTgxdUVVd1VSYlZaenlHOXU5MVRYa0F5Q01JNXRoR2pBVGQ2RDhReU0wVVA2VnlxVjFsQzBRX2psdGpxTkk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhUR2QxcGllWEpUdWU5ejZlMWFqMkxfNnhjWWwwb3laY3BsVVhOMXBVSU1INm9yTHNYU2tHUkJRMGF1NnhDNlE1eFQ0TGtqaW9VTEVJWlBwcmNUTXhDdHUwMFE2aWJMa0dJNUZxMDVXMFJQLWppWUdKQ2lES2tnX1pzdmZ4OEVlS3JyX1FCbmNINlEwS2RsZTBJLVAyVU0?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-24T14:49:43+00:00",
+     "time": "2026-12-25T11:52:51+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnZPczlpVlA3M2dpclZjWWc5QTdDOXkzS0NVVTU2RWRDeUk0UUJDVjQ5czZidkFmbVZGQWk4TVNhOFl4LVQyN3FCbzFmNmgtck53Ql9iQ0xZLU5uOHYtMTRVeTgxdUVVd1VSYlZaenlHOXU5MVRYa0F5Q01JNXRoR2pBVGQ2RDhReU0wVVA2VnlxVjFsQzBRX2psdGpxTkk?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhUR2QxcGllWEpUdWU5ejZlMWFqMkxfNnhjWWwwb3laY3BsVVhOMXBVSU1INm9yTHNYU2tHUkJRMGF1NnhDNlE1eFQ0TGtqaW9VTEVJWlBwcmNUTXhDdHUwMFE2aWJMa0dJNUZxMDVXMFJQLWppWUdKQ2lES2tnX1pzdmZ4OEVlS3JyX1FCbmNINlEwS2RsZTBJLVAyVU0?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
-    },
-    {
-     "title": "Herausforderungen, Hindernisse und Einwände | Überblick über Stablecoins",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGhOUzdDV2thbmdldXRMeDhEUlZzeFRkSWUzX042LWczNDdydXdsdXU4UzhVb0VrV0ZqbF9ZaEpnQnVSM2diUWY4XzlRVFpmbTVXTEpGOWxKUmJvLXRMMUtVVHRwV0p2VW9hNDJYNk9yNG1DdnJWcW9kdjNVUkF1eUo2OFlTdUhxbVA0Y0hyVjFYLW5zdTJ2TDdiNnBKUWdPUmRNMjFxRDdncDdxWGJlTnVuV2w?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T13:44:42+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Challenges, barriers and objections | Stablecoins overview",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGhOUzdDV2thbmdldXRMeDhEUlZzeFRkSWUzX042LWczNDdydXdsdXU4UzhVb0VrV0ZqbF9ZaEpnQnVSM2diUWY4XzlRVFpmbTVXTEpGOWxKUmJvLXRMMUtVVHRwV0p2VW9hNDJYNk9yNG1DdnJWcW9kdjNVUkF1eUo2OFlTdUhxbVA0Y0hyVjFYLW5zdTJ2TDdiNnBKUWdPUmRNMjFxRDdncDdxWGJlTnVuV2w?oc=5"
-      }
-     ],
-     "title_orig": "Challenges, barriers and objections | Stablecoins overview"
-    },
-    {
-     "title": "Cross River und Preql AI arbeiten bei CRBi zusammen",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0kyNWdwSFdDSy1mODhObGVtVWRXWkY2TjZOU1JaVzdRVnZWVTBjcHNCd2UtR0Nya25PUVViVmRLVDB4YlJiRzR2T1ZqZ29nNUlxbngyd0V5ZVY1LVM1T09hR3FUdmg3ZDRXS0xJdHV4d2c1U0ZMTnNGZGhLVDJDYUtFY1hqSFozX0VKam9YRG5qOU5fMWR3YkEwYl9xQWVyNVV6SEJtYw?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T11:14:39+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Cross River and Preql AI partner on CRBi",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0kyNWdwSFdDSy1mODhObGVtVWRXWkY2TjZOU1JaVzdRVnZWVTBjcHNCd2UtR0Nya25PUVViVmRLVDB4YlJiRzR2T1ZqZ29nNUlxbngyd0V5ZVY1LVM1T09hR3FUdmg3ZDRXS0xJdHV4d2c1U0ZMTnNGZGhLVDJDYUtFY1hqSFozX0VKam9YRG5qOU5fMWR3YkEwYl9xQWVyNVV6SEJtYw?oc=5"
-      }
-     ],
-     "title_orig": "Cross River and Preql AI partner on CRBi"
-    },
-    {
-     "title": "Unser Team wünscht frohe Festtage",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oOTFnN0NHUnpLRy1hVmNRXzVmcV9xMWQ4dXZHcWZzcjhhVExFNTU4X0c2Q2hvQjVDUUw2bWZwVTJrS21tSE0teDdyRmFueEZFZ0JZeWl3T3NjVGp1VXA3S1BkWGNQSWVGYlgxNG84THFPcmVucDBYdVp4aw?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T11:14:39+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Happy holidays from our team",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oOTFnN0NHUnpLRy1hVmNRXzVmcV9xMWQ4dXZHcWZzcjhhVExFNTU4X0c2Q2hvQjVDUUw2bWZwVTJrS21tSE0teDdyRmFueEZFZ0JZeWl3T3NjVGp1VXA3S1BkWGNQSWVGYlgxNG84THFPcmVucDBYdVp4aw?oc=5"
-      }
-     ],
-     "title_orig": "Happy holidays from our team"
     }
    ],
    "7d": [
@@ -1362,26 +1297,6 @@
      "title_orig": "Checkout.com and Twin partner to power agentic commerce in Europe"
     },
     {
-     "title": "RBI testet grenzüberschreitende Stablecoin-Zahlungen mit Infobip",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT05YY2N2V2ZxcWkyY0I2czFWNGN4QmFXRm5qbmdPbUY1WV9WTVotbHRILTlDTnpYYUZhWndNMmhJNkhvMHd6bk9mTVdOU2VEbzJnblptUmJDZkNNWWk2Yi04NEVIRW5mNWFHQ3l2YzRLZG5aOG1EclNheUJqTjFjUWkxdnNMbUNGWjdvd1J2NDd6QllQR0JHeXVNWm5KZkd5eDJWUGpyeHg?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-23T11:47:18+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "RBI pilots stablecoin cross-border payments with Infobip",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT05YY2N2V2ZxcWkyY0I2czFWNGN4QmFXRm5qbmdPbUY1WV9WTVotbHRILTlDTnpYYUZhWndNMmhJNkhvMHd6bk9mTVdOU2VEbzJnblptUmJDZkNNWWk2Yi04NEVIRW5mNWFHQ3l2YzRLZG5aOG1EclNheUJqTjFjUWkxdnNMbUNGWjdvd1J2NDd6QllQR0JHeXVNWm5KZkd5eDJWUGpyeHg?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "RBI pilots stablecoin cross-border payments with Infobip",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzFaLVlSTkh4WlowSnMtaHVHaE91S19UeDdsUm9mT01iZlNuTTBja2I3VlIxdkZFbW02MDhkeFhXM3NNeTM2QlJTX3VoOHdqdG1jY1YtWWxOVi1yOWcyVmppRXRYV1E3cXVhazFJUjNJM1N6NTItOUZEOXhkVk5WNThxekwzNE1OcVBWRHFtTW1OV3NoUWhUNElHT0VzdVlNZWZuczQ0OFBBRWpNZ05ZNjNldktVQQ?oc=5"
-      }
-     ],
-     "title_orig": "RBI pilots stablecoin cross-border payments with Infobip"
-    },
-    {
      "title": "Capital One erwirbt Cars.com für 993 Mio. USD in bar",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmlWdEVWVk9LSlN4cmlseWdBSkxmTTFXVUZYUnZrbTVoZTZsd2FBdXpTbGN3TWpOcHo2Sm9selk3THg4RkctSllMRW5FLS1zOWxZV0lQQXBiNGRuVzI5Rks1ZXlKakRLUmN0dlc0aDl1UzhwWklHZS1VUzhFTzdNSlVTQ0QyUXd5QVNrb0wzMDl1SlF0U21NbzY1U05Kb0t4bEQzV1VYeWRPMHB0RVBn?oc=5",
      "image": "",
@@ -1443,6 +1358,36 @@
     },
     {
      "title": "- FinTech-Futures",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhUR2QxcGllWEpUdWU5ejZlMWFqMkxfNnhjWWwwb3laY3BsVVhOMXBVSU1INm9yTHNYU2tHUkJRMGF1NnhDNlE1eFQ0TGtqaW9VTEVJWlBwcmNUTXhDdHUwMFE2aWJMa0dJNUZxMDVXMFJQLWppWUdKQ2lES2tnX1pzdmZ4OEVlS3JyX1FCbmNINlEwS2RsZTBJLVAyVU0?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-25T11:52:51+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "- FinTech Futures",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEhUR2QxcGllWEpUdWU5ejZlMWFqMkxfNnhjWWwwb3laY3BsVVhOMXBVSU1INm9yTHNYU2tHUkJRMGF1NnhDNlE1eFQ0TGtqaW9VTEVJWlBwcmNUTXhDdHUwMFE2aWJMa0dJNUZxMDVXMFJQLWppWUdKQ2lES2tnX1pzdmZ4OEVlS3JyX1FCbmNINlEwS2RsZTBJLVAyVU0?oc=5"
+      }
+     ],
+     "title_orig": "- FinTech Futures"
+    },
+    {
+     "title": "- FinTech-Futures",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFJxSWhsd0xyMFNwelV6ak4ySE5XRGlCMUwwNWI2Smx3WmhvLW5pQTNBMUM0eHpCN0EyRncwaWJKWm54WFhzLWlLUjZkc1VDeFQ0MlVlZjdUajRKRjc2VzZBOElid2Rlb2drZ2tMbERfN1UxRHRPTjV2UG52bTlRV0dSOEVqeFo5ZVNqR2hpaDA4RmNtZmhfSF9qUGljbGc?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-25T06:53:27+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "- FinTech Futures",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFJxSWhsd0xyMFNwelV6ak4ySE5XRGlCMUwwNWI2Smx3WmhvLW5pQTNBMUM0eHpCN0EyRncwaWJKWm54WFhzLWlLUjZkc1VDeFQ0MlVlZjdUajRKRjc2VzZBOElid2Rlb2drZ2tMbERfN1UxRHRPTjV2UG52bTlRV0dSOEVqeFo5ZVNqR2hpaDA4RmNtZmhfSF9qUGljbGc?oc=5"
+      }
+     ],
+     "title_orig": "- FinTech Futures"
+    },
+    {
+     "title": "- FinTech-Futures",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnZPczlpVlA3M2dpclZjWWc5QTdDOXkzS0NVVTU2RWRDeUk0UUJDVjQ5czZidkFmbVZGQWk4TVNhOFl4LVQyN3FCbzFmNmgtck53Ql9iQ0xZLU5uOHYtMTRVeTgxdUVVd1VSYlZaenlHOXU5MVRYa0F5Q01JNXRoR2pBVGQ2RDhReU0wVVA2VnlxVjFsQzBRX2psdGpxTkk?oc=5",
      "image": "",
      "n_sources": 1,
@@ -1467,21 +1412,6 @@
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQjNHLTNLQzNqVmlXLVA3WU5mN0kxVFpTSmVnOG1GY1pDMkpleHByWFhZXzVlcHVxY3JPZk5aLURqVmJjUmZZc3pad3JoREZpaHplWGloWDVKWG9kRTZYLTNuQU04S1NoRnFkOThzbkVDRFlYWEVZbXZOQV9iTFRvV1ZvS1hwNGN5VU9aaG15bzNGNEZmTGdacnB6V0tTa00?oc=5"
-      }
-     ],
-     "title_orig": "- FinTech Futures"
-    },
-    {
-     "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczJZdmNFdzhnZjBjU2hTd0xVeVpxTXBIbVJLY245akRPOU85dldsQzFhMnNOSGpXMUZLcmpoTW5lWTZCMEszMFRPeG1Kb2ZxcFNVLWc1WTNuUFlHT3BLUDNwbHR4Q0VGVUFHYldVRFk1RHFqLVh0NzA4c3lxclpJYUxkdnhXUkphRDlKZzMzU05kUTNGcldseE5SQnJRY2s?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T14:49:40+00:00",
-     "sources": [
-      {
-       "name": "Fintech Futures",
-       "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczJZdmNFdzhnZjBjU2hTd0xVeVpxTXBIbVJLY245akRPOU85dldsQzFhMnNOSGpXMUZLcmpoTW5lWTZCMEszMFRPeG1Kb2ZxcFNVLWc1WTNuUFlHT3BLUDNwbHR4Q0VGVUFHYldVRFk1RHFqLVh0NzA4c3lxclpJYUxkdnhXUkphRDlKZzMzU05kUTNGcldseE5SQnJRY2s?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
@@ -1527,26 +1457,6 @@
       }
      ],
      "title_orig": "Santander's Getnet offers Tap to Pay on iPhone in Spain"
-    },
-    {
-     "title": "Bridge erhält die endgültige Genehmigung der OCC-Treuhandbank",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUJFcEstSk1iSEF1aWw2aHBHM0lUQzY5T0FKYk54SFRjSmhEVjNLNVVoTnl1dTVtVmIxRU1INWVnRFBCdUUtczVMMjE0LWljdzkzUm9mbFkyOHZGMlc1S1UybjJUWkRTRldmdnEzalNKMURmX0NnMzd6WS1QU3pLUHpMU2NOenMzcTFvejZpMlE0R2xrUUdQdkFOd0FlUVJWSDdIVlhTOXZHb0NJZHNTT2ZR?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-22T13:44:38+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Bridge gets final OCC trust bank approval",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUJFcEstSk1iSEF1aWw2aHBHM0lUQzY5T0FKYk54SFRjSmhEVjNLNVVoTnl1dTVtVmIxRU1INWVnRFBCdUUtczVMMjE0LWljdzkzUm9mbFkyOHZGMlc1S1UybjJUWkRTRldmdnEzalNKMURmX0NnMzd6WS1QU3pLUHpMU2NOenMzcTFvejZpMlE0R2xrUUdQdkFOd0FlUVJWSDdIVlhTOXZHb0NJZHNTT2ZR?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "Stripe-owned Bridge lands final OCC approval for trust bank",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXFrSUg1S2hoUzljNG9jRVZiOUJvdjBJUkp1NlpDNk5kWFNTN1FRX29kNGZjcW9GcTJEQlE0RC1SLUFDUFBFNUZfNlg0bE43Z0xGUmczSkh1ZWpyanFycEFOdnpLb1FyRGoxLWczbGUtWkpfT2Y4RjJoclBEWXNreWZ6Ql9RWmJFbEE1NmNpUDBiUEdMcGZnRnRkZEgySEpnbE51NlItelBzWUJPUHc?oc=5"
-      }
-     ],
-     "title_orig": "Bridge gets final OCC trust bank approval"
     },
     {
      "title": "Kanmon erwirbt die Kreditplattform Canopy Servicing",
@@ -1649,6 +1559,26 @@
      "title_orig": "CaixaBank buys BNP Paribas' consumer finance unit in Portugal"
     },
     {
+     "title": "Bridge erhält die endgültige Genehmigung der OCC-Treuhandbank",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUJFcEstSk1iSEF1aWw2aHBHM0lUQzY5T0FKYk54SFRjSmhEVjNLNVVoTnl1dTVtVmIxRU1INWVnRFBCdUUtczVMMjE0LWljdzkzUm9mbFkyOHZGMlc1S1UybjJUWkRTRldmdnEzalNKMURmX0NnMzd6WS1QU3pLUHpMU2NOenMzcTFvejZpMlE0R2xrUUdQdkFOd0FlUVJWSDdIVlhTOXZHb0NJZHNTT2ZR?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-22T13:44:38+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Bridge gets final OCC trust bank approval",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUJFcEstSk1iSEF1aWw2aHBHM0lUQzY5T0FKYk54SFRjSmhEVjNLNVVoTnl1dTVtVmIxRU1INWVnRFBCdUUtczVMMjE0LWljdzkzUm9mbFkyOHZGMlc1S1UybjJUWkRTRldmdnEzalNKMURmX0NnMzd6WS1QU3pLUHpMU2NOenMzcTFvejZpMlE0R2xrUUdQdkFOd0FlUVJWSDdIVlhTOXZHb0NJZHNTT2ZR?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "Stripe-owned Bridge lands final OCC approval for trust bank",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXFrSUg1S2hoUzljNG9jRVZiOUJvdjBJUkp1NlpDNk5kWFNTN1FRX29kNGZjcW9GcTJEQlE0RC1SLUFDUFBFNUZfNlg0bE43Z0xGUmczSkh1ZWpyanFycEFOdnpLb1FyRGoxLWczbGUtWkpfT2Y4RjJoclBEWXNreWZ6Ql9RWmJFbEE1NmNpUDBiUEdMcGZnRnRkZEgySEpnbE51NlItelBzWUJPUHc?oc=5"
+      }
+     ],
+     "title_orig": "Bridge gets final OCC trust bank approval"
+    },
+    {
      "title": "Robinhood beantragt bei der OCC eine nationale Banklizenz für Treuhandbanken",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkxKanE0WUNEclEtdE5kT25WLVAwdWM4LV9SSm5vSXNPQlZpcFB5YVFDc05PaVdFb0tzQzgzM19IdUVxOXNBYU1UVGhpOW44V1BlaGtWYldLTnlNRUFmRXQ1LW1ieHRON3FDTGZLcm50MTUxQkVWY2M5d0t5UW9jb0ZnWTZpWTJIOTBsd2dUMmE4VURqbUZUNUpGTzdvMDV5WGhpWUdtcExnRGhqc2VaVA?oc=5",
      "image": "",
@@ -1693,7 +1623,7 @@
   "world": {
    "24h": [
     {
-     "title": "’Twas the Night Before Christmas at PYMNTS",
+     "title": "Es war die Nacht vor Weihnachten bei PYMNTS",
      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/PYMNTS-Christmas-poem.jpg?w=457",
      "n_sources": 1,
@@ -1704,7 +1634,8 @@
        "title": "’Twas the Night Before Christmas at PYMNTS",
        "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/"
       }
-     ]
+     ],
+     "title_orig": "’Twas the Night Before Christmas at PYMNTS"
     },
     {
      "title": "CSG Forte arbeitet an der Wiederherstellung der Zahlungsplattform nach einer wochenlangen Unterbrechung aufgrund eines Cyberangriffs",
@@ -1795,51 +1726,6 @@
       }
      ],
      "title_orig": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act"
-    },
-    {
-     "title": "KI-Chef von ByteDance verlässt das Unternehmen zwei Wochen nach Übernahme der Abteilung durch den CEO",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/ByteDance.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-24T17:41:50+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/"
-      }
-     ],
-     "title_orig": "ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division"
-    },
-    {
-     "title": "Die meisten Cloudflare-Verbindungen sind jetzt post-Quanten-verschlüsselt",
-     "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-24T16:08:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Majority of Cloudflare connections are now post-quantum encrypted",
-       "link": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed"
-      }
-     ],
-     "title_orig": "Majority of Cloudflare connections are now post-quantum encrypted"
-    },
-    {
-     "title": "121 Millionen Verbraucher würden KI-Shopping-Agenten anweisen, den Shop zu wechseln oder einen Kauf aufgrund von BNPL auszulassen",
-     "link": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/WHT-BNPL-Merchant-Choice22-1.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-24T15:00:25+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
-       "link": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/"
-      }
-     ],
-     "title_orig": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL"
     }
    ],
    "7d": [
@@ -1884,7 +1770,7 @@
      "title_orig": "Stripe’s Bridge lands bank charter"
     },
     {
-     "title": "’Twas the Night Before Christmas at PYMNTS",
+     "title": "Es war die Nacht vor Weihnachten bei PYMNTS",
      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/PYMNTS-Christmas-poem.jpg?w=457",
      "n_sources": 1,
@@ -1895,7 +1781,8 @@
        "title": "’Twas the Night Before Christmas at PYMNTS",
        "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/"
       }
-     ]
+     ],
+     "title_orig": "’Twas the Night Before Christmas at PYMNTS"
     },
     {
      "title": "CSG Forte arbeitet an der Wiederherstellung der Zahlungsplattform nach einer wochenlangen Unterbrechung aufgrund eines Cyberangriffs",
@@ -2120,26 +2007,6 @@
      "title_orig": "MoonPay launches MoonPay Cards, offering stablecoin payments"
     },
     {
-     "title": "MetLife bestätigt Datenschutzverletzung",
-     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg?w=457",
-     "n_sources": 2,
-     "time": "2026-12-21T23:58:54+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "MetLife confirms data breach",
-       "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
-       "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/"
-      }
-     ],
-     "title_orig": "MetLife confirms data breach"
-    },
-    {
      "title": "Stripe Bridge erhält Banklizenz",
      "link": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
      "image": "https://imgproxy.divecdn.com/RT07WoYyaf6ocIPcIPF3b0ZtbFLoz7v8PRFelN-C4WE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgzNTM4MzYzXzEuanBn.webp",
@@ -2158,26 +2025,6 @@
       }
      ],
      "title_orig": "Stripe’s Bridge lands bank charter"
-    },
-    {
-     "title": "Raiffeisen Bank International testet grenzüberschreitende Stablecoin-Zahlungen",
-     "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Ant-International.png?w=457&quality=82",
-     "n_sources": 2,
-     "time": "2026-12-21T16:34:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-       "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
-      },
-      {
-       "name": "PYMNTS",
-       "title": "Ant International and BNY Partner On Cross-Border Payments",
-       "link": "https://www.pymnts.com/partnerships/2026/ant-international-and-bny-partner-on-cross-border-payments/"
-      }
-     ],
-     "title_orig": "Raiffeisen Bank International pilots cross-border stablecoin payments"
     },
     {
      "title": "Robinhood beantragt im Rahmen seiner Aktivitäten im Bereich der Kryptowährungscustody eine nationale Trustbank-Lizenz bei der OCC",
@@ -2200,24 +2047,64 @@
      "title_orig": "Robinhood files for OCC national trust bank charter in crypto custody move"
     },
     {
-     "title": "Kalifornien verhängt Geldbuße von 2,7 Mio. $ gegen Afterpay",
-     "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
-     "image": "https://imgproxy.divecdn.com/NCl1QWJhqqjLJQFn6YLcA_xvw6eShCWjZMKAOfrXGK8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hZnRlcnBheS1sb2dvLWhvbGRpbmctcGhvbmUtc2NhbGVkLmpwZWc=.webp",
+     "title": "AJ Bell meldet eine Datenschutzverletzung bei Kundendaten",
+     "link": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Coinbase.jpeg?w=457",
      "n_sources": 2,
-     "time": "2026-12-18T03:01:03+00:00",
+     "time": "2026-12-21T23:58:54+00:00",
      "sources": [
       {
-       "name": "Payments Dive",
-       "title": "California fines Afterpay $2.7M",
-       "link": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/"
+       "name": "Finextra",
+       "title": "AJ Bell reports customer data breach",
+       "link": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
        "name": "PYMNTS",
-       "title": "Justice Department Fines Block $964 Million for Cash App Compliance Failures",
-       "link": "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures/"
+       "title": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
+       "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/"
       }
      ],
-     "title_orig": "California fines Afterpay $2.7M"
+     "title_orig": "AJ Bell reports customer data breach"
+    },
+    {
+     "title": "MetLife bestätigt Datenschutzverletzung",
+     "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/ATT-breach-1.jpeg?w=457",
+     "n_sources": 2,
+     "time": "2026-12-21T20:40:42+00:00",
+     "sources": [
+      {
+       "name": "Finextra",
+       "title": "MetLife confirms data breach",
+       "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+       "name": "PYMNTS",
+       "title": "AT&T Invests $75 Million to Resolve Data Breach Probe",
+       "link": "https://www.pymnts.com/cybersecurity/2026/att-invests-75-million-to-resolve-data-breach-probe/"
+      }
+     ],
+     "title_orig": "MetLife confirms data breach"
+    },
+    {
+     "title": "Wie sich B2B-Zahlungen entwickeln",
+     "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
+     "image": "https://imgproxy.divecdn.com/DCow0eW42v3OIo8MJPwNQLgwJmXD6l3iWOz9ztCWsUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4MDc3MzQ2X3B0Q2Z4aVcuanBn.webp",
+     "n_sources": 2,
+     "time": "2026-12-19T00:44:55+00:00",
+     "sources": [
+      {
+       "name": "Payments Dive",
+       "title": "How B2B payments are evolving",
+       "link": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/"
+      },
+      {
+       "name": "PYMNTS",
+       "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+       "link": "https://www.pymnts.com/news/b2b-payments/2026/how-2026-turned-b2b-payments-into-a-distribution-business/"
+      }
+     ],
+     "title_orig": "How B2B payments are evolving"
     }
    ]
   }
@@ -2229,54 +2116,54 @@
     "lang": "de",
     "items": [
      {
-      "title": "pfarrer",
-      "link": "https://www.br.de/nachrichten/bayern/einsatz-vor-der-weihnachtspredigt-pfarrer-loescht-auto,VenSpSs",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "luka vušković",
-      "link": "https://nurdieraute.de/2026/12/25/bin-beeindruckt-coach-schwaermt-von-ex-hsv-star-vuskovic/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "pascal loretz",
-      "link": "https://www.kicker.de/hannovers-transferplaene-warum-ruhr-unter-druck-steht-und-wo-dringend-verstaerkung-her-muss-1282257/artikel",
+      "title": "afghanistan",
+      "link": "https://www.fr.de/politik/frauen-in-afghanistan-zwischen-existenzieller-not-und-dem-kampf-um-selbstbestimmung-zr-94654289.html",
       "meta": "500+ Suchanfragen"
      },
      {
-      "title": "ziraat türkiye kupası",
-      "link": "https://www.haberturk.com/spor/turkiye-kupasi-nda-son-16-ya-kalan-takimlar-belli-oldu-3937670",
+      "title": "sparkasse einbruch",
+      "link": "https://www.bild.de/news/inland/wie-in-gelsenkirchen-wieder-an-weihnachten-einbrecher-bohren-loch-in-sparkassen-wand-6b2e9b095a25007e0a36b47f",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "agrarheute",
-      "link": "https://www.agrarheute.com/management/recht/landwirt-hat-einsturzgefaehrdete-scheune-behoerde-will-schutzzaun-10000-euro-644750",
+      "title": "sprinter munyai",
+      "link": "https://www.reuters.com/sports/south-african-sprinter-munyai-dies-aged-28-2026-12-25/",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "clara herrmann",
+      "link": "https://www.welt.de/debatte/plus6b2bb4c3756b1eb7ae8acb08/berliner-bezirksbuergermeister-mit-41-schon-4520-euro-rente-ab-63-noch-zusaetzlich-2856-euro-wir-muessen-ueber-das-beamtengesetz-reden.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "tarot horoskop",
-      "link": "https://dziendobry.tvn.pl/horoskop/weekendowy-horoskop-tarotowy-na-25-27-grudnia-2026-r-dla-wszystkich-znakow-zodiaku-st9404384",
-      "meta": "200+ Suchanfragen"
+      "title": "tv heute abend",
+      "link": "https://www.rnd.de/medien/was-laeuft-heute-abend-im-fernsehen-tv-programm-um-20-15-uhr-donnerstag-24-12-2026-B5HA775UTRCT3C2NQV5QMRWY5U.html",
+      "meta": "2000+ Suchanfragen"
      },
      {
-      "title": "apotheke adhoc",
-      "link": "https://www.apotheke-adhoc.de/nachrichten/detail/pharmazie/aliud-ruft-ramipril-amlodipin-zurueck/",
-      "meta": "200+ Suchanfragen"
+      "title": "lindt",
+      "link": "https://www.zeit.de/2026/56/schokolade-preise-absatz-ritter-sport-lindt-milka-kakao/seite-2",
+      "meta": "2000+ Suchanfragen"
      },
      {
-      "title": "nick frost",
-      "link": "https://www.menshealth.com/uk/weight-loss/a74705973/nick-frost-90kg-weight-loss/",
+      "title": "steinmeier",
+      "link": "https://taz.de/Bundespraesident-kurz-vor-seinem-Abgang/!6235334/",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "wembanyama",
+      "link": "https://sports.yahoo.com/nba/articles/spurs-victor-wembanyama-joins-elite-174520568.html",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "bvg",
-      "link": "https://www.bz-berlin.de/berlin/bvg-anzeigen-veraltete-technik-fuehrt-fahrgaeste-in-die-irre-6b2a61315a25007e0a367705",
+      "title": "uçak",
+      "link": "https://www.hurriyet.com.tr/dunya/milli-gurur-kaan-dunya-basininda-yankilandi-yunanistandan-cine-yakin-takip-kritik-asama-43426200",
       "meta": "500+ Suchanfragen"
      },
      {
-      "title": "armut",
-      "link": "https://www.welt.de/politik/deutschland/plus6b2963a7aa1b70b3025aad2f/armut-in-deutschland-die-tafeln-gehoeren-abgeschafft.html",
-      "meta": "200+ Suchanfragen"
+      "title": "magdeburg",
+      "link": "https://www.volksstimme.de/lokal/magdeburg/foto-nachlese-so-schon-war-das-weihnachtssingen-in-magdeburg-4379690",
+      "meta": "1000+ Suchanfragen"
      }
     ]
    },
@@ -2343,29 +2230,33 @@
     "lang": "fr",
     "items": [
      {
-      "title": "léon marchand",
-      "link": "https://www.franceinfo.fr/sports/seixas-monumental-le-duo-fournier-beaudry-cizeron-envoutant-le-xv-de-france-en-roi-du-suspense-les-10-moments-de-sport-les-plus-marquants-de-2026_8327886.html",
+      "title": "michael boogerd",
+      "link": "https://www.rtl.nl/boulevard/artikel/5672198/michael-boogerd-doping-weer-doen",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "alexandra de kent",
-      "link": "https://www.parismatch.com/reine-poursuivie-dans-rues-londres-quand-mariage-dalexandra-kent-virait-lincident-diplomatique-7EvwzqHzku5sEJu7qHPxtT",
-      "meta": "200+ Suchanfragen"
+      "title": "Strassburg",
+      "link": "https://www.dna.fr/faits-divers-justice/2026/12/25/c-est-noel-aujourd-hui-et-mon-appartement-est-en-feu-un-incendie-se-declare-dans-le-quartier-de-l-esplanade",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "strasbourg"
      },
      {
-      "title": "mercato lens",
-      "link": "https://www.lequipe.fr/Football/Article/Avant-de-penser-a-se-renforcer-lens-doit-d-abord-reduire-son-effectif-et-decider-de-vendre-ou-non-le-tres-convoite-ismaelo-ganiou/1752510",
-      "meta": "100+ Suchanfragen"
+      "title": "Bears – Packers",
+      "link": "https://www.packers.com/news/packers-vs-bears-how-to-watch-stream-listen-week-16-2026",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "bears – packers"
      },
      {
-      "title": "dakota johnson",
-      "link": "https://people.com/dakota-johnson-and-mgk-first-holiday-plans-together-exclusive-12403300",
-      "meta": "100+ Suchanfragen"
+      "title": "28. Dezember",
+      "link": "https://www.ledauphine.com/culture-loisirs/2026/12/25/projection-de-louve-une-vie-dans-les-alpes-le-lundi-28-decembre",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "28 décembre"
      },
      {
-      "title": "peceli yato",
-      "link": "https://www.rugbyrama.fr/2026/12/25/top-14-lubb-privee-de-nombreux-internationaux-peceli-yato-perpignan-incertain-le-point-sur-les-effectifs-avant-la-13e-journee-de-championnat-13718902.php",
-      "meta": "100+ Suchanfragen"
+      "title": "Rennfahrer",
+      "link": "https://www.leparisien.fr/international/etats-unis/je-suis-seul-dans-le-cockpit-apres-le-malaise-du-copilote-un-membre-dequipage-vient-en-aide-au-pilote-pour-atterrir-a-denver-25-12-2026-457RNISAQZA3VHXPC6CTRQUILE.php",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "pilote"
      }
     ]
    },
@@ -2374,29 +2265,31 @@
     "lang": "it",
     "items": [
      {
-      "title": "streaming",
-      "link": "https://www.huffingtonpost.it/cultura/2026/12/23/news/tonino_pinto_clint_eastwood_intervista_amicizia_gioventu-23887441/",
-      "meta": "1000+ Suchanfragen"
+      "title": "Airsteward",
+      "link": "https://trends.google.com/trends/explore?geo=IT&q=assistente%20di%20volo",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "assistente di volo"
      },
      {
-      "title": "povertà energetica",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/25/conto-guerra-poverta-energetica-bollette-bonus-famiglie-focus/8611639/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "messa del giorno",
-      "link": "https://www.corrierecesenate.it/natale-2026-larcivescovo-caiazzo-nella-messa-della-notte-siamo-fatti-luno-per-laltro-non-luno-contro-laltro/",
+      "title": "luigi riccio",
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/25-12-2026/lazio-la-storia-dell-amicizia-tra-gattuso-e-riccio.shtml",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "cuba",
-      "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/24/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
-      "meta": "1000+ Suchanfragen"
+      "title": "sergio marchionne",
+      "link": "https://www.hdmotori.it/fiat-idea-marchionne-storia-500/",
+      "meta": "200+ Suchanfragen"
      },
      {
-      "title": "strada",
-      "link": "https://www.gazzetta.it/motori/la-mia-auto/25-12-2026/camino-de-los-yungas-strada-della-morte-bolivia-informazioni.shtml",
-      "meta": "500+ Suchanfragen"
+      "title": "nfl",
+      "link": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Wetter Silvester",
+      "link": "https://www.idealista.it/news/finanza/casa/2026/12/25/548004-ondata-di-freddo-con-neve-a-bassa-quota-tutto-rimandato-a-gennaio",
+      "meta": "10000+ Suchanfragen",
+      "title_orig": "meteo capodanno"
      }
     ]
    },
@@ -2405,29 +2298,31 @@
     "lang": "es",
     "items": [
      {
-      "title": "from",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville",
-      "meta": "100+ Suchanfragen"
+      "title": "Bears – Packers",
+      "link": "https://www.marca.com/en/nfl/chicago-bears-green-bay-packers/2026/12/25/08_0801_20261225_9944_9948-live.html",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "bears - packers"
      },
      {
-      "title": "bélgica",
-      "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "title": "bernardo silva",
+      "link": "https://www.marca.com/futbol/real-madrid/2026/12/25/bernardo-silva-problema-bateria.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "plaga",
-      "link": "https://www.libertaddigital.com/madrid/2026-12-25/la-plaga-silenciosa-que-llego-con-la-expo-92-y-amenaza-con-dejar-a-madrid-sin-palmeras-7508073/",
+      "title": "nick frost",
+      "link": "https://www.menshealth.com/uk/weight-loss/a74705973/nick-frost-90kg-weight-loss/",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "familia real española",
-      "link": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html",
-      "meta": "100+ Suchanfragen"
+      "title": "sandringham",
+      "link": "https://people.com/kate-middleton-prince-william-joined-by-prince-george-princess-charlotte-prince-louis-christmas-day-walk-12389595",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "serie de televisión",
-      "link": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
-      "meta": "2000+ Suchanfragen"
+      "title": "regierung",
+      "link": "https://www.lasprovincias.es/economia/pensiones/confirmada-boe-subida-ingreso-minimo-vital-quedara-20261225152246-nt.html",
+      "meta": "5000+ Suchanfragen",
+      "title_orig": "gobierno"
      }
     ]
    },
@@ -2436,29 +2331,30 @@
     "lang": "en",
     "items": [
      {
-      "title": "aerial operations over united kingdom",
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "queen camilla",
-      "link": "https://www.telegraph.co.uk/royal-family/2026/12/25/king-royal-family-christmas-day-church-speech/",
+      "title": "delta goodrem",
+      "link": "https://www.express.co.uk/showbiz/tv-radio/2276402/strictly-finalist-s-return-show-confirmed-bbc-drops-first-look",
       "meta": "2000+ Suchanfragen"
      },
      {
-      "title": "dark matter",
-      "link": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-      "meta": "2000+ Suchanfragen"
+      "title": "H & M",
+      "link": "https://trends.google.com/trends/explore?geo=GB&q=h%26m",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "h&m"
      },
      {
-      "title": "aaron ramsey",
-      "link": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "is this morning live on christmas day",
-      "link": "https://www.digitalspy.com/tv/a74781112/this-morning-special-guests-2026-christmas-special/",
+      "title": "trent alexander-arnold",
+      "link": "https://www.liverpool.com/liverpool-fc-news/features/alexander-arnold-agreement-liverpool-transfer-35024259",
       "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "freddie flintoff",
+      "link": "https://www.mirror.co.uk/sport/cricket/freddie-flintoff-bbc-itv-bullseye-37991124",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "nfl",
+      "link": "https://www.buffalobills.com/news/buffalo-bills-at-denver-broncos-where-to-watch-stream-and-listen-week-16",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2467,29 +2363,32 @@
     "lang": "pl",
     "items": [
      {
-      "title": "żabka",
-      "link": "https://tvn24.pl/biznes/handel/cztery-dni-bez-handlu-te-miejsca-ominie-zakaz-st9402385",
+      "title": "Danzig ",
+      "link": "https://www.trojmiasto.pl/wiadomosci/Pijany-w-BMW-wjechal-w-rodzine-z-dziecmi-n230958.html",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "gdańsk"
+     },
+     {
+      "title": "strzelce krajeńskie",
+      "link": "https://tvn24.pl/lubuskie/strzelce-krajenskie-53-latek-nie-zyje-jego-partnerka-zatrzymana-tragedia-w-wigilie-st9405720",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Chwalińska Spiel",
+      "link": "https://przegladsportowy.onet.pl/tenis/demolka-w-meczu-mai-chwalinskiej-takiego-scenariusza-nikt-sie-nie-spodziewal/4rcs3sx",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "chwalińska mecz"
+     },
+     {
+      "title": "wembanyama",
+      "link": "https://sports.yahoo.com/nba/articles/spurs-victor-wembanyama-joins-elite-174520568.html",
       "meta": "500+ Suchanfragen"
      },
      {
-      "title": "defence24",
-      "link": "https://defence24.pl/przemysl/czolg-bez-wiezy-ale-z-rampa-czy-polska-powinna-przerobic-stare-t-72",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "boeing 777",
-      "link": "https://www.nzherald.co.nz/nz/auckland/air-canada-jet-collides-with-air-new-zealand-plane-on-tarmac-at-vancouver-international-airport/A2QYE5W4XNC5PFRJSWGBRNYMOQ/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "maja chwalińska mecz dzisiaj gdzie oglądać",
-      "link": "https://sport.interia.pl/tenis/news-chwalinska-wang-world-tennis-continental-cup-o-ktorej-i-gdzi,nId,23591617",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "telenowela",
-      "link": "https://www.teleman.pl/tv/Klan-4801-2705549",
-      "meta": "200+ Suchanfragen"
+      "title": "Bridgertons",
+      "link": "https://kultura.onet.pl/telewizja/bridgertonowie-wracaja-w-centrum-historii-queerowy-romans/s6rjmd3",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "bridgertonowie"
      }
     ]
    },
@@ -2509,9 +2408,10 @@
       "title_orig": "Filmographie de Clint Eastwood"
      },
      {
-      "title": "Le Bon, la Brute et le Truand",
+      "title": "Zwei glorreiche Halunken",
       "link": "https://fr.wikipedia.org/wiki/Le_Bon,_la_Brute_et_le_Truand",
-      "meta": "44.105 Aufrufe am 24.12."
+      "meta": "44.105 Aufrufe am 24.12.",
+      "title_orig": "Le Bon, la Brute et le Truand"
      },
      {
       "title": "Liste der Umfragen zur französischen Präsidentschaftswahl 2027",
@@ -2536,9 +2436,10 @@
       "meta": "83.161 Aufrufe am 24.12."
      },
      {
-      "title": "Una poltrona per due",
+      "title": "Ein Sessel für zwei",
       "link": "https://it.wikipedia.org/wiki/Una_poltrona_per_due",
-      "meta": "33.204 Aufrufe am 24.12."
+      "meta": "33.204 Aufrufe am 24.12.",
+      "title_orig": "Una poltrona per due"
      },
      {
       "title": "Filmografie von Clint Eastwood",
@@ -2552,9 +2453,10 @@
       "meta": "23.446 Aufrufe am 24.12."
      },
      {
-      "title": "Il Volo (gruppo musicale)",
+      "title": "Il Volo (Musikgruppe)",
       "link": "https://it.wikipedia.org/wiki/Il_Volo_(gruppo_musicale)",
-      "meta": "17.859 Aufrufe am 24.12."
+      "meta": "17.859 Aufrufe am 24.12.",
+      "title_orig": "Il Volo (gruppo musicale)"
      }
     ]
    }
@@ -2565,29 +2467,31 @@
     "lang": "en",
     "items": [
      {
-      "title": "versant power outages",
-      "link": "https://www.wmur.com/article/conway-christmas-eve-storm-floods-emergency-shelter/74792555",
-      "meta": "500+ Suchanfragen"
+      "title": "xavier mckinney",
+      "link": "https://www.espn.com/nfl/recap/_/gameId/401873133",
+      "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "red",
-      "link": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
-      "meta": "100+ Suchanfragen"
+      "title": "Heat gegen Celtics",
+      "link": "https://sports.yahoo.com/nba/articles/miami-heat-20-10-boston-163000548.html",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "heat vs celtics"
      },
      {
-      "title": "sydney kings",
-      "link": "https://www.beforeyoubet.com.au/kings-vs-hawks-prediction-tips-nbl27-round-14",
-      "meta": "100+ Suchanfragen"
+      "title": "ben johnson",
+      "link": "https://chicago.suntimes.com/bears/2026/12/24/bears-pacers-ben-johnson-matt-lafleur-has-chance-to-deliver-a-knockout-blow-to-rival-coach",
+      "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "bel powley",
-      "link": "https://www.the-independent.com/bulletin/culture/bel-powley-harry-potter-miscarriage-b3108140.html",
-      "meta": "200+ Suchanfragen"
+      "title": "Sweatshirt Montez",
+      "link": "https://dawindycity.com/4-bears-who-are-playing-their-last-christmas-in-chicago",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "montez sweat"
      },
      {
-      "title": "nick frost",
-      "link": "https://www.menshealth.com/uk/weight-loss/a74705973/nick-frost-90kg-weight-loss/",
-      "meta": "200+ Suchanfragen"
+      "title": "rome odunze",
+      "link": "https://sports.yahoo.com/nfl/articles/rome-odunze-gets-surprise-life-120010123.html",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2596,29 +2500,32 @@
     "lang": "en",
     "items": [
      {
-      "title": "sk83",
-      "link": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-december-25-2026-suvarna-keralam-sk-83-winning-numbers-full-list-yv2belu7",
-      "meta": "500+ Suchanfragen"
+      "title": "Punjab-Wahl Kongress-Kandidatenliste",
+      "link": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "punjab election congress candidate list"
      },
      {
-      "title": "ஜேக் பிரேசர் மெக்கர்க்",
-      "link": "https://tamil.mykhel.com/cricket/vaibhav-suryavanshi-record-targeted-by-jake-fraser-mcgurk-revealed-after-32-ball-bbl-century-129237.html",
-      "meta": "1000+ Suchanfragen"
+      "title": "Es war einmal in Hollywood",
+      "link": "https://www.imdb.com/news/ni66164141/?ref_=ttnw_art_perm",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "once upon a time in hollywood"
      },
      {
-      "title": "honda activa abs launch timeline",
-      "link": "https://www.autocarindia.com/bike-news/scoop-honda-activa-models-likely-to-get-abs-in-2027-441666",
-      "meta": "200+ Suchanfragen"
+      "title": "Geburtstag von Salman Khan",
+      "link": "https://www.ndtv.com/health/fitness/anil-kapoor-turns-70-running-strength-training-and-his-fitness-mantra-12507137",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "salman khan birthday"
      },
      {
-      "title": "সেতু",
-      "link": "https://www.anandabazar.com/india/shashi-tharoor-parliamentary-panel-bats-for-30-km-land-bridge-between-india-and-sri-lanka-dgtl/cid/1734973",
-      "meta": "200+ Suchanfragen"
+      "title": "naga chaitanya",
+      "link": "https://www.ndtvprofit.com/entertainment/cinema-tollywood-movie-vrushakarma-ott-release-date-time-where-to-watch-naga-chaitanya-telugu-film-online-streaming-zee5-12498067",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "तुला राशि आज का राशिफल",
-      "link": "https://www.aajtak.in/religion/rashiphal/story/kal-ka-rashifal-26-december-2026-horoscope-for-tomorrow-mesh-se-meen-all-zodiac-signs-prediction-tvisz-dskc-2730688-2026-12-25",
-      "meta": "1000+ Suchanfragen"
+      "title": "george michael",
+      "link": "https://www.bbc.com/news/articles/cqy778zkn448o",
+      "meta": "100+ Suchanfragen"
      }
     ]
    },
@@ -2627,30 +2534,31 @@
     "lang": "pt",
     "items": [
      {
-      "title": "correio braziliense",
-      "link": "https://glamour.globo.com/bem-estar/horoscopo/horoscopo-do-dia/noticia/2026/12/horoscopo-do-dia-a-previsao-para-os-signos-de-hoje-sexta-25-12-2026.ghtml",
-      "meta": "1000+ Suchanfragen"
-     },
-     {
-      "title": "Betriebsinhaber",
-      "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/24/homem-e-morto-a-tiros-na-bahia.ghtml",
+      "title": "Sostenes Cavalcante",
+      "link": "https://valor.globo.com/impresso/noticia/2026/12/23/operacao-da-policia-federal-mira-flavio-bolsonaro-e-willer-tomaz.ghtml",
       "meta": "100+ Suchanfragen",
-      "title_orig": "empresário"
+      "title_orig": "sóstenes cavalcante"
      },
      {
-      "title": "polícia federal",
-      "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-federal-prende-mulher-com-capsulas-de-cocaina-nas-partes-intimas-e-ingeridas.shtml",
+      "title": "counter-strike",
+      "link": "https://robinhood.com/us/en/prediction-markets/esports/events/wept-xyloid-melancholy-vs-5star-dec-26-2026/",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "penhora",
-      "link": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/oas-tenta-embarreirar-a-penhora-de-r-15-milhao-para-familia-lula-da-silva.ghtml",
-      "meta": "100+ Suchanfragen"
+      "title": "Hitzewelle",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/onda-de-calor-extremo-poe-mais-de-100-milhoes-de-pessoas-sob-alerta-de-grande-perigo-no-pais.ghtml",
+      "meta": "50000+ Suchanfragen",
+      "title_orig": "onda de calor"
      },
      {
-      "title": "fundo de manutenção e desenvolvimento do ensino fundamental e de valorização do magistério",
-      "link": "https://www.ce.gov.br/2026/12/23/governo-do-ceara-consegue-antecipar-repasse-de-r-346-milhoes-da-uniao-referente-aos-precatorios-do-fundef/",
-      "meta": "100+ Suchanfragen"
+      "title": "nfl",
+      "link": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "kei nishikori",
+      "link": "https://www.newsbreak.com/essentially-sports-363861119/5088865213853-now-i-can-hold-my-child-kei-nishikori-reveals-the-hidden-sacrifices-of-pro-tennis-after-retirement",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2659,29 +2567,34 @@
     "lang": "ja",
     "items": [
      {
-      "title": "監査",
-      "link": "https://news.yahoo.co.jp/articles/63a9d1c2661d1369c9cf11776a2073543d9b6282",
-      "meta": "200+ Suchanfragen"
+      "title": "Junko Hosoe",
+      "link": "https://news.yahoo.co.jp/articles/a36702d97b7a39f09cd5cd13bad51269fd601962",
+      "meta": "10000+ Suchanfragen",
+      "title_orig": "細江純子"
      },
      {
-      "title": "snowman 東京ドーム",
-      "link": "https://trends.google.com/trends/explore?geo=JP&q=snowman%20%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0",
-      "meta": "100+ Suchanfragen"
+      "title": "Japan Post Bank Unbefugter Zugriff",
+      "link": "https://www.47news.jp/15436238.html",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "ゆうちょ銀行 不正アクセス"
      },
      {
-      "title": "群馬クレインサンダーズ",
-      "link": "https://news.yahoo.co.jp/articles/750f705a4f0dd965aff189f2e488d0a9b47cbbd5",
-      "meta": "100+ Suchanfragen"
+      "title": "Dann versuch doch mal, es selbst zu machen.",
+      "link": "https://news.yahoo.co.jp/articles/f144d2ee425180a614163cbc135aeca8a1ceda03",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "じゃああんたが作ってみろよ"
      },
      {
-      "title": "中森明菜 近藤真彦",
-      "link": "https://news.yahoo.co.jp/articles/1685c65504a11072eefdb277c2f74bf6aa752148",
-      "meta": "1000+ Suchanfragen"
+      "title": "Fräulein",
+      "link": "https://news.yahoo.co.jp/articles/ceb7a1ee001a8fa38674b9cc99dd3869d216b21e",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "miss"
      },
      {
-      "title": "堺 市立 総合 医療 センター",
-      "link": "https://news.yahoo.co.jp/pickup/6607563",
-      "meta": "1000+ Suchanfragen"
+      "title": "Taxifahrer",
+      "link": "https://news.yahoo.co.jp/articles/f55ec09626f684d44d271fd8fe11e5ac01461a72?page=3",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "タクシー運転手"
      }
     ]
    },
@@ -2701,9 +2614,10 @@
       "title_orig": "King (2026 film)"
      },
      {
-      "title": "The Further Mis-Adventures of Cliff Booth",
+      "title": "Die weiteren Missgeschicke von Cliff Booth",
       "link": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-      "meta": "207.045 Aufrufe am 24.12."
+      "meta": "207.045 Aufrufe am 24.12.",
+      "title_orig": "The Further Mis-Adventures of Cliff Booth"
      },
      {
       "title": "Filmografie von Clint Eastwood",
@@ -2750,33 +2664,34 @@
     "lang": "en",
     "items": [
      {
-      "title": "Dänemarks „aggressive“ Klimaziele bremsen die Wirtschaft nicht aus, sagt Minister",
-      "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "meta": "The Guardian · 205 Personen teilen",
-      "title_orig": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister"
+      "title": "Es gibt keinen ethischen Konsum der Harry-Potter-Serie von HBO",
+      "link": "https://www.theverge.com/report/901818/hbo-harry-potter-jk-rowling-transphobia",
+      "meta": "The Verge · 505 Personen teilen",
+      "title_orig": "There is no ethical consumption of HBO’s Harry Potter series"
      },
      {
-      "title": "There is no ethical consumption of HBO’s Harry Potter series",
-      "link": "https://www.theverge.com/report/901818/hbo-harry-potter-jk-rowling-transphobia",
-      "meta": "The Verge · 229 Personen teilen"
+      "title": "Dänemarks „aggressive“ Klimaziele bremsen die Wirtschaft nicht aus, sagt Minister",
+      "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "meta": "The Guardian · 214 Personen teilen",
+      "title_orig": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister"
      },
      {
       "title": "Das DHS bestritt, US-Bürger festzuhalten, aber wir haben Hunderte gefunden. Jetzt gibt es Tausende zu.",
       "link": "https://www.propublica.org/article/american-citizens-ice-detention-update",
-      "meta": "ProPublica · 277 Personen teilen",
+      "meta": "ProPublica · 296 Personen teilen",
       "title_orig": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands."
+     },
+     {
+      "title": "Alarm wegen des Baus der neuen US-Botschaft in Jerusalem auf palästinensischem Gebiet",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "meta": "The Guardian · 51 Personen teilen",
+      "title_orig": "Alarm at US building new Jerusalem embassy on Palestinian land"
      },
      {
       "title": "Wie Trumps Projekt für den Ballsaal des Weißen Hauses streng gehütete Geheimnisse des Weißen Hauses enthüllte",
       "link": "https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html",
-      "meta": "The New York Times · 110 Personen teilen",
+      "meta": "The New York Times · 115 Personen teilen",
       "title_orig": "How Trump’s White House Ballroom Project Exposed Closely Guarded White House Secrets"
-     },
-     {
-      "title": "Der Nachthimmel ist nicht Ihr Serverpark",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "meta": "The Verge · 104 Personen teilen",
-      "title_orig": "The night sky is not your server farm"
      }
     ]
    }
@@ -2787,7 +2702,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 63,
+   "count": 58,
    "error": ""
   },
   {
@@ -2808,14 +2723,14 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 161,
+   "count": 163,
    "error": ""
   },
   {
    "source": "Handelsblatt",
    "category": "news",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "error": ""
   },
   {
@@ -2829,7 +2744,7 @@
    "source": "Payment & Banking",
    "category": "pay_de",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": ""
   },
   {
@@ -2864,15 +2779,15 @@
    "source": "The Paypers",
    "category": "pay_eu",
    "ok": true,
-   "count": 100,
+   "count": 91,
    "error": ""
   },
   {
    "source": "Fintech Futures",
    "category": "pay_eu",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429 Too Many Requests – Sorry... body { font-family: verdana, arial, sans-serif; background-co"
+   "ok": true,
+   "count": 100,
+   "error": ""
   },
   {
    "source": "Finextra",
@@ -3003,10 +2918,10 @@
   {
    "source": "Übersetzung",
    "category": "translate",
-   "ok": false,
-   "count": 50,
-   "info": "50 von 103 Überschriften übersetzt (neu in diesem Lauf: keine). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt. Hinweise: MyMemory: Tageslimit erreicht",
-   "error": "53 Überschriften noch ohne Übersetzung. MyMemory: Tageslimit erreicht"
+   "ok": true,
+   "count": 99,
+   "info": "99 von 99 Überschriften übersetzt (neu in diesem Lauf: MyMemory 49). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
 }
