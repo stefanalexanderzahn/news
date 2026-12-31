@@ -1,76 +1,210 @@
 {
- "generated": "2026-12-31T17:11:49+00:00",
+ "generated": "2026-12-31T23:36:26+00:00",
  "history_since": "2026-10-25T11:28:37+00:00",
  "news": {
   "24h": [
    {
-    "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-    "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
-    "image": "https://images.tagesschau.de/image/ea06aa8e-c6c5-4856-a347-df47d077de09/AAABoszsYzo/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-156.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-31T16:26:13+00:00",
+    "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+    "image": "https://images.tagesschau.de/image/2680711d-1509-4f3b-aa35-dddcafe469e0/AAABos2CHPU/AAABnSSvrFg/16x9-big/sendungsbild-1850538.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-31T20:14:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
+      "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+      "link": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
      },
      {
       "name": "FAZ",
-      "title": "Ukrainekrieg: Zweitägige Feuerpause zum Jahreswechsel",
-      "link": "https://www.faz.net/video/zweitaegige-feuerpause-zum-jahreswechsel-201817624.html"
+      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
+      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html"
      }
     ]
    },
    {
-    "title": "Kuba: Regierungskritiker Manuel Cuesta Morúa wieder freigelassen",
-    "link": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/86b38ff9-128f-4f0c-b065-0d749c1f0257_w520_r2.08_fpx50.38_fpy53.jpg",
-    "n_sources": 2,
-    "time": "2026-12-31T16:23:06+00:00",
+    "title": "Frankreich: Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert",
+    "link": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/39693720-8425-49a1-839a-da375c449c7a_w520_r2.08_fpx33.33_fpy49.99.jpg",
+    "n_sources": 3,
+    "time": "2026-12-31T18:26:49+00:00",
     "sources": [
      {
       "name": "Spiegel",
-      "title": "Kuba: Regierungskritiker Manuel Cuesta Morúa wieder freigelassen",
-      "link": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss"
+      "title": "Frankreich: Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert",
+      "link": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Manuel Cuesta Morúa: Führender kubanischer Oppositioneller Cuesta wieder freigelassen",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/manuel-cuesta-morua-kuba-opposition-hausarrest-gxe"
+      "title": "Festnahmen: Straßburger Münster nach «Allahu Akbar»-Ruf evakuiert",
+      "link": "https://www.zeit.de/news/2026-12/31/strassburger-muenster-nach-allahu-akbar-ruf-evakuiert"
+     },
+     {
+      "name": "FAZ",
+      "title": "Vorfall an Silvester: Straßburger Münster nach „Allahu Akbar“-Ruf evakuiert",
+      "link": "https://www.faz.net/aktuell/politik/ausland/allahu-akbar-rufe-in-strassburger-muenster-sorgen-kurzzeitig-fuer-aufruhr-201818135.html"
      }
     ]
    },
    {
-    "title": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html",
-    "image": "https://images.tagesschau.de/image/9041b502-8577-4b67-a4f1-44267284abb9/AAABoshk0Gk/AAABnSSvrFg/16x9-big/sendungsbild-1850208.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-31T17:04:48+00:00",
+    "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
+    "link": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
+    "image": "https://images.ndr.de/image/d5055308-0346-4155-b414-899b6a6e9d79/AAABos0LMrk/AAABnSSvrFg/16x9-big/geeste-164.jpg?width=1920",
+    "n_sources": 3,
+    "time": "2026-12-31T18:12:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html"
+      "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
+      "link": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html"
      },
      {
-      "name": "Zeit Online",
-      "title": "Hauseinsturz mit acht Toten: Wüst nimmt an Gedenkfeier in Leverkusen teil",
-      "link": "https://www.zeit.de/news/2026-12/31/wuest-nimmt-an-trauerfeier-in-leverkusen-teil"
+      "name": "Spiegel",
+      "title": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
+      "link": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss"
+     },
+     {
+      "name": "FAZ",
+      "title": "Niedersachsen: Hagel führt zu Unfällen auf A31 – mindestens ein Toter",
+      "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hagelschauer-auf-a31-mindestens-ein-toter-und-sieben-unfallstellen-in-niedersachsen-accg-201818035.html"
      }
     ]
    },
    {
-    "title": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
-    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html",
-    "image": "https://images.tagesschau.de/image/ff1d4eda-1ee3-4242-ac9f-8ff885b72f94/AAABoshwfTc/AAABnSSvrFg/16x9-big/sendungsbild-1850224.jpg?width=1920",
+    "title": "Menschen weltweit feiern den Jahreswechseln",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
+    "image": "https://images.tagesschau.de/image/5cbd943c-cb91-427a-875d-5237ceda80ca/AAABos2DZC8/AAABnSSvrFg/16x9-big/sendungsbild-1850540.jpg?width=1920",
     "n_sources": 2,
-    "time": "2026-12-31T15:09:50+00:00",
+    "time": "2026-12-31T23:06:22+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
-      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html"
+      "title": "Menschen weltweit feiern den Jahreswechseln",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Jahreswechsel: Hamburg begrüßt 2027 - Tausende feiern ins neue Jahr",
+      "link": "https://www.zeit.de/news/2027-01/01/hamburg-begruesst-2027-tausende-feiern-ins-neue-jahr"
+     }
+    ]
+   },
+   {
+    "title": "Silvesterfeier in Berlin",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html",
+    "image": "https://images.tagesschau.de/image/202a3067-1f8a-4422-88b9-5bea93cbbb55/AAABos1-nZM/AAABnSSvrFg/16x9-big/sendungsbild-1850534.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-31T23:20:54+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Silvesterfeier in Berlin",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html"
+     },
+     {
+      "name": "FAZ",
+      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+      "link": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html"
+     }
+    ]
+   },
+   {
+    "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+    "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+    "image": "https://images.tagesschau.de/image/d1fcc89c-3ad5-402f-88c8-b5267c3105ff/AAABosy1RVU/AAABnSSvrFg/16x9-big/neujahr-sydney-104.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-31T23:15:08+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Silvester: Menschen begrüßen das neue Jahr 2027 im Nordosten",
+      "link": "https://www.zeit.de/news/2027-01/01/menschen-begruessen-das-neue-jahr-2027-im-nordosten"
+     }
+    ]
+   },
+   {
+    "title": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "link": "https://www.zeit.de/news/2027-01/01/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an",
+    "image": "https://img.zeit.de/news/2027-01/01/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-image-group/original__640x360",
+    "n_sources": 2,
+    "time": "2026-12-31T23:05:41+00:00",
+    "sources": [
+     {
+      "name": "Zeit Online",
+      "title": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "link": "https://www.zeit.de/news/2027-01/01/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an"
+     },
+     {
+      "name": "FAZ",
+      "title": "USA unter Trump: Trump erhöht Zölle auf Autos aus Kanada",
+      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-erhoeht-zoelle-auf-autos-aus-kanada-faz-19444916.html"
+     }
+    ]
+   },
+   {
+    "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+    "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
+    "image": "https://images.tagesschau.de/image/9b47c110-43cd-4f5c-82c3-92c75b483994/AAABossQPYU/AAABnSSvrFg/16x9-big/brandenburger-tor-194.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-31T21:52:27+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+     },
+     {
+      "name": "FAZ",
+      "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
+      "link": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html"
+     }
+    ]
+   },
+   {
+    "title": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+    "link": "https://www.tagesschau.de/video/video-1709108.html",
+    "image": "https://images.tagesschau.de/image/a646ccd9-bb23-4b61-8289-a1d7ff1b743f/AAABos0P6nI/AAABnSSvrFg/16x9-big/sendungsbild-1850496.jpg?width=1920",
+    "n_sources": 2,
+    "time": "2026-12-31T17:05:05+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
+      "link": "https://www.tagesschau.de/video/video-1709108.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Neujahrsansprache: Merz ruft trotz Krisen zu Hoffnung im neuen Jahr auf",
+      "link": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html"
+     }
+    ]
+   },
+   {
+    "title": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos«",
+    "link": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss",
+    "image": "https://cdn.prod.www.spiegel.de/images/3bb817ff-68c6-4868-8cc0-b08f2efff5d3_w520_r2.08_fpx29.98_fpy44.98.jpg",
+    "n_sources": 2,
+    "time": "2026-12-31T17:10:00+00:00",
+    "sources": [
+     {
+      "name": "Spiegel",
+      "title": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos«",
+      "link": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss"
      },
      {
       "name": "FAZ",
@@ -78,123 +212,43 @@
       "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
      }
     ]
-   },
+   }
+  ],
+  "7d": [
    {
-    "title": "Künstliche Intelligenz: Das Vertrauensdefizit der KI-Elite",
-    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aeusserungen-von-meta-manager-das-vertrauensdefizit-der-ki-elite-accg-201815837.html",
-    "image": "https://media0.faz.net/image/53738cc02793/w3889h2188x0y203/202610/506d2571-8a10-4e11-ac8a-4ea1024acb59/anzeigen-fuer-den-ki-dienst.webp",
-    "n_sources": 2,
-    "time": "2026-12-31T14:28:49+00:00",
-    "sources": [
-     {
-      "name": "FAZ",
-      "title": "Künstliche Intelligenz: Das Vertrauensdefizit der KI-Elite",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aeusserungen-von-meta-manager-das-vertrauensdefizit-der-ki-elite-accg-201815837.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
-      "link": "https://www.handelsblatt.com/meinung/kommentare/kuenstliche-intelligenz-technologiesprung-in-ein-neues-mittelalter/100278733.html"
-     }
-    ]
-   },
-   {
-    "title": "Dynamo-Dresden-Profi Lars Bünning über Notoperation, Heilung und Comeback-Träume",
-    "link": "https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/218a66f1-70e1-4fc8-b4b1-5c869c349cba_w520_r2.08_fpx47.33_fpy44.98.jpg",
-    "n_sources": 2,
-    "time": "2026-12-31T13:12:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Dynamo-Dresden-Profi Lars Bünning über Notoperation, Heilung und Comeback-Träume",
-      "link": "https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Lars Bünning: „Ich hasse es, dass es passierte“: Dresden-Profi nach Hirnblutung",
-      "link": "https://www.faz.net/aktuell/sport/fussball/bundesliga/lars-buenning-von-sg-dynamo-dresden-mit-instagram-post-nach-hirnblutung-accg-201817602.html"
-     }
-    ]
-   },
-   {
-    "title": "Russland und Ukraine tauschen Gefangene aus",
-    "link": "https://www.tagesschau.de/video/video-1709020.html",
-    "image": "https://images.tagesschau.de/image/fd40ffa7-e54d-4e79-ada7-920109f4f4c0/AAABosvwYAI/AAABnSSvrFg/16x9-big/sendungsbild-1850364.jpg?width=1920",
-    "n_sources": 2,
-    "time": "2026-12-31T11:50:57+00:00",
+    "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+    "image": "https://images.tagesschau.de/image/2680711d-1509-4f3b-aa35-dddcafe469e0/AAABos2CHPU/AAABnSSvrFg/16x9-big/sendungsbild-1850538.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-31T20:14:00+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Russland und Ukraine tauschen Gefangene aus",
-      "link": "https://www.tagesschau.de/video/video-1709020.html"
+      "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+      "link": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Ukraine-Krieg: Viele Angriffe und Gefangenenaustausch vor neuer Waffenruhe",
+      "link": "https://www.zeit.de/news/2026-12/30/toter-und-verletzte-bei-angriffen-auf-ukraine"
      },
      {
       "name": "FAZ",
       "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
       "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html"
      }
     ]
    },
-   {
-    "title": "Susanne Holst: »Tagesschau«-Moderatorin verabschiedet sich nach 25 Jahren",
-    "link": "https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/74198e8b-7cd9-4ec8-96a4-47a63a53a862_w520_r2.08_fpx62.67_fpy50.jpg",
-    "n_sources": 2,
-    "time": "2026-12-31T08:44:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Susanne Holst: »Tagesschau«-Moderatorin verabschiedet sich nach 25 Jahren",
-      "link": "https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Bei der „Tagesschau“: Susanne Holst hört auf",
-      "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/susanne-holst-verabschiedet-sich-nach-25-jahren-von-der-tagesschau-accg-201817394.html"
-     }
-    ]
-   },
-   {
-    "title": "US-Angriff auf Havanna: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
-    "link": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/3d0aa761-25c6-40ff-9bc5-c062c3a6b2a8_w520_r2.08_fpx60.61_fpy44.99.jpg",
-    "n_sources": 2,
-    "time": "2026-12-31T05:15:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "US-Angriff auf Havanna: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
-      "link": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "US-Angriff auf Kuba: Die Heuchler im UN-Sicherheitsrat",
-      "link": "https://www.faz.net/aktuell/politik/ausland/russland-und-china-im-un-sicherheitsrat-heuchler-als-hueter-des-voelkerrechts-201815518.html"
-     }
-    ]
-   },
-   {
-    "title": "Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
-    "link": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
-    "image": "https://cdn.prod.www.spiegel.de/images/679760fe-d214-4de7-91fd-d5d8b36beba0_w520_r2.08_fpx56.3_fpy50.jpg",
-    "n_sources": 2,
-    "time": "2026-12-31T05:11:00+00:00",
-    "sources": [
-     {
-      "name": "Spiegel",
-      "title": "Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
-      "link": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss"
-     },
-     {
-      "name": "FAZ",
-      "title": "Liveblog Nahost: Trump erwägt laut US-Medien neue Angriffe gegen Iran",
-      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-trump-erwaegt-laut-us-medien-neue-angriffe-gegen-iran-faz-200583539.html"
-     }
-    ]
-   }
-  ],
-  "7d": [
    {
     "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html",
@@ -226,74 +280,6 @@
       "name": "Handelsblatt",
       "title": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
       "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html"
-     }
-    ]
-   },
-   {
-    "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-    "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-    "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-30T15:45:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Finnland: Russisches Militärflugzeug offenbar in Finnlands Luftraum eingedrungen",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen"
-     },
-     {
-      "name": "FAZ",
-      "title": "Liveblog Ukrainekrieg: Trump spricht mit Putin – und hat das „starke Gefühl“, dass der Frieden will",
-      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-trump-spricht-mit-putin-und-hat-das-starke-gefuehl-dass-der-frieden-will-faz-110683325.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "+++ Ukraine-Krieg +++: Trump spricht mit Putin – Selenskyj: Russland setzt bei Angriff Raketen aus Nordkorea ein",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html"
-     }
-    ]
-   },
-   {
-    "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
-    "link": "https://www.tagesschau.de/video/video-1708514.html",
-    "image": "https://images.tagesschau.de/image/14652aa4-59f0-44bf-873a-8a0e2a698e8b/AAABosVPlyc/AAABnSSvrFg/16x9-big/sendungsbild-1849830.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-30T04:57:46+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
-      "link": "https://www.tagesschau.de/video/video-1708514.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
-      "link": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "USA und Kuba: Trump will Kuba vor Angriff gewarnt haben",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
-     },
-     {
-      "name": "FAZ",
-      "title": "„Direkte Bedrohung“: Und dann entschied sich Trump für einen Blitzangriff",
-      "link": "https://www.faz.net/aktuell/politik/ausland/warum-donald-trump-kuba-angegriffen-hat-201809107.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA? Scharfe Kritik an Trump nach Militärschlag",
-      "link": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
      }
     ]
    },
@@ -332,40 +318,6 @@
     ]
    },
    {
-    "title": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
-    "link": "https://www.tagesschau.de/video/video-1707458.html",
-    "image": "https://images.tagesschau.de/image/ca0ba893-b964-4fe4-93d1-680cd22c4a00/AAABorr5XJ8/AAABnSSvrFg/16x9-big/sendungsbild-1848668.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-28T04:47:32+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
-      "link": "https://www.tagesschau.de/video/video-1707458.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-      "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "KI-Chips: Trump will Gesetz für Exportkontrollen von Chips nicht unterzeichnen",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-usa-china-donald-trump-nvidia-jensen-huang"
-     },
-     {
-      "name": "FAZ",
-      "title": "Exportkontrollgesetz: Trump will Gesetz zu KI-Chips unterschreiben – China reagiert empört",
-      "link": "https://www.faz.net/aktuell/wirtschaft/eskalation-im-handelsstreit-mit-china-trump-will-exportgesetz-unterschreiben-accg-201805062.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-      "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html"
-     }
-    ]
-   },
-   {
     "title": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
     "link": "https://www.tagesschau.de/tagesthemen/video-1707428.html",
     "image": "https://images.tagesschau.de/image/87b5a082-f293-4bb5-beba-68be9fd308dc/AAABormiths/AAABnSSvrFg/16x9-big/sendungsbild-1848632.jpg?width=1920",
@@ -396,6 +348,35 @@
       "name": "Handelsblatt",
       "title": "Israel: Netanjahu kündigte Proteste bis zum Sturz der Regierung an – Krawalle in Tel Aviv",
       "link": "https://www.handelsblatt.com/politik/international/israel-netanjahu-kuendigte-proteste-bis-zum-sturz-der-regierung-an/100280350.html"
+     }
+    ]
+   },
+   {
+    "title": "USA greifen Kuba an, Trump erhebt Vorwürfe gegen Regierung in Havanna",
+    "link": "https://www.tagesschau.de/multimedia/audio/audio-3680544.html",
+    "image": "https://images.tagesschau.de/image/197a5977-3f5f-4c21-8c08-fad6ecb4b493/AAABnSQwl8A/AAABnSSvrFg/16x9-big/default-audioplayer-100.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-30T18:12:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "USA greifen Kuba an, Trump erhebt Vorwürfe gegen Regierung in Havanna",
+      "link": "https://www.tagesschau.de/multimedia/audio/audio-3680544.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus",
+      "link": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261#ref=rss"
+     },
+     {
+      "name": "FAZ",
+      "title": "Angriff auf Kuba: Trump erhöht den Druck im Kessel von Havanna",
+      "link": "https://www.faz.net/aktuell/politik/ausland/trumps-angriffe-auf-kuba-erhoehter-druck-auf-das-regime-in-havanna-201810006.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Kuba: „Wir werden weitermachen“ – Trump begründet Militärschlag mit Kampf gegen den Kommunismus",
+      "link": "https://www.handelsblatt.com/politik/international/kuba-militaerschlag-diente-laut-trump-dem-kampf-gegen-den-kommunismus/100281032.html"
      }
     ]
    },
@@ -487,36 +468,99 @@
     ]
    },
    {
-    "title": "Zahl der Todesopfer nach Einsturz eines Hauses in Leverkusen steigt",
-    "link": "https://www.tagesschau.de/video/video-1708518.html",
-    "image": "https://images.tagesschau.de/image/d8568d31-eac1-49af-b73d-4327cf1883d7/AAABosVfei8/AAABnSSvrFg/16x9-big/sendungsbild-1849844.jpg?width=1920",
+    "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+    "link": "https://www.tagesschau.de/video/video-1708514.html",
+    "image": "https://images.tagesschau.de/image/14652aa4-59f0-44bf-873a-8a0e2a698e8b/AAABosVPlyc/AAABnSSvrFg/16x9-big/sendungsbild-1849830.jpg?width=1920",
     "n_sources": 4,
-    "time": "2026-12-30T10:28:53+00:00",
+    "time": "2026-12-30T04:57:46+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Zahl der Todesopfer nach Einsturz eines Hauses in Leverkusen steigt",
-      "link": "https://www.tagesschau.de/video/video-1708518.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
-      "link": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss"
+      "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+      "link": "https://www.tagesschau.de/video/video-1708514.html"
      },
      {
       "name": "Zeit Online",
-      "title": "Hauseinsturz in Leverkusen: Mindestens ein Toter nach Einsturz eines Wohnhauses in Leverkusen",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/leverkusen-hauseinsturz-mehrfamilienhaus-explosion-alkenrath-gxe"
+      "title": "USA und Kuba: Trump will Kuba vor Angriff gewarnt haben",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
      },
      {
       "name": "FAZ",
-      "title": "LEVERKUSEN: Zahl der Toten nach Explosion in Wohnhaus steigt auf acht",
-      "link": "https://www.faz.net/video/zahl-der-toten-nach-explosion-in-wohnhaus-steigt-auf-acht-201815235.html"
+      "title": "„Direkte Bedrohung“: Und dann entschied sich Trump für einen Blitzangriff",
+      "link": "https://www.faz.net/aktuell/politik/ausland/warum-donald-trump-kuba-angegriffen-hat-201809107.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA? Scharfe Kritik an Trump nach Militärschlag",
+      "link": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
+     }
+    ]
+   },
+   {
+    "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+    "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+    "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+    "n_sources": 4,
+    "time": "2026-12-29T20:35:10+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Astronauten absolvieren Außeneinsatz an der ISS an Heiligabend",
+      "link": "https://www.spiegel.de/wissenschaft/weltall/astronauten-absolvieren-ausseneinsatz-an-der-iss-an-heiligabend-a-0c785b02-daa8-423c-9f42-a8fd2a06049b#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Internationale Raumstation ISS: Astronauten der ISS reparieren Kühlsystem in Außeneinsatz",
+      "link": "https://www.zeit.de/wissenschaft/2026-12/iss-ausseneinsatz-astronauten-anil-menon-joshua-kutryk-reparatur"
+     },
+     {
+      "name": "FAZ",
+      "title": "Im All: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+      "link": "https://www.faz.net/aktuell/wissen/weltraum/iss-astronauten-scheitern-an-heiligabend-bei-reparatur-des-kuehlkreislaufs-accg-201804817.html"
      }
     ]
    }
   ],
   "30d": [
+   {
+    "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+    "image": "https://images.tagesschau.de/image/2680711d-1509-4f3b-aa35-dddcafe469e0/AAABos2CHPU/AAABnSSvrFg/16x9-big/sendungsbild-1850538.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-31T20:14:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+      "link": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Ukraine-Krieg: Viele Angriffe und Gefangenenaustausch vor neuer Waffenruhe",
+      "link": "https://www.zeit.de/news/2026-12/30/toter-und-verletzte-bei-angriffen-auf-ukraine"
+     },
+     {
+      "name": "FAZ",
+      "title": "Liveblog Ukrainekrieg: Russland und Ukraine tauschen Gefangene aus",
+      "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-und-ukraine-tauschen-gefangene-aus-faz-110683325.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html"
+     }
+    ]
+   },
    {
     "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
     "link": "https://www.tagesschau.de/video/video-1708514.html",
@@ -536,8 +580,8 @@
      },
      {
       "name": "Zeit Online",
-      "title": "Kuba und die USA: Donald schießt gegen Che Guevara",
-      "link": "https://www.zeit.de/feuilleton/2026-12/kuba-usa-angriff-linke-symbol"
+      "title": "USA und Kuba: Trump will Kuba vor Angriff gewarnt haben",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
      },
      {
       "name": "FAZ",
@@ -546,8 +590,76 @@
      },
      {
       "name": "Handelsblatt",
+      "title": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA? Scharfe Kritik an Trump nach Militärschlag",
+      "link": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
+     }
+    ]
+   },
+   {
+    "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html",
+    "image": "https://images.tagesschau.de/image/b0c3f5ca-0c96-4395-97e9-f1a1670eda1f/AAABoshnjzY/AAABnSSvrFg/16x9-big/sendungsbild-1850210.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-30T19:22:49+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Donald Trump: Wie der US-Angriff auf Kuba Lateinamerika spaltet",
+      "link": "https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Kuba und die USA: Donald schießt gegen Che Guevara",
+      "link": "https://www.zeit.de/feuilleton/2026-12/kuba-usa-angriff-linke-symbol"
+     },
+     {
+      "name": "FAZ",
+      "title": "USA unter Trump: EU-Länder fordern Deeskalation nach US-Angriff auf Kuba",
+      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-eu-laender-fordern-deeskalation-nach-us-angriff-auf-kuba-faz-19444916.html"
+     },
+     {
+      "name": "Handelsblatt",
       "title": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
       "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html"
+     }
+    ]
+   },
+   {
+    "title": "USA greifen Kuba an, Trump erhebt Vorwürfe gegen Regierung in Havanna",
+    "link": "https://www.tagesschau.de/multimedia/audio/audio-3680544.html",
+    "image": "https://images.tagesschau.de/image/197a5977-3f5f-4c21-8c08-fad6ecb4b493/AAABnSQwl8A/AAABnSSvrFg/16x9-big/default-audioplayer-100.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-30T18:12:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "USA greifen Kuba an, Trump erhebt Vorwürfe gegen Regierung in Havanna",
+      "link": "https://www.tagesschau.de/multimedia/audio/audio-3680544.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus",
+      "link": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Nach US-Angriff: Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
+      "link": "https://www.zeit.de/news/2026-12/29/usa-nach-militaerschlag-gegen-kuba-unter-druck"
+     },
+     {
+      "name": "FAZ",
+      "title": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
+      "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Kuba: „Wir werden weitermachen“ – Trump begründet Militärschlag mit Kampf gegen den Kommunismus",
+      "link": "https://www.handelsblatt.com/politik/international/kuba-militaerschlag-diente-laut-trump-dem-kampf-gegen-den-kommunismus/100281032.html"
      }
     ]
    },
@@ -565,13 +677,13 @@
      },
      {
       "name": "Spiegel",
-      "title": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss"
+      "title": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
+      "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Finnland: Russisches Militärflugzeug offenbar in Finnlands Luftraum eingedrungen",
-      "link": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen"
+      "title": "Krieg in der Ukraine: Selenskyj bietet bei Kriegsende Abgabe seines Amts an",
+      "link": "https://www.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-ruecktritt-ukraine-donald-trump-wladimir-putin"
      },
      {
       "name": "FAZ",
@@ -582,6 +694,40 @@
       "name": "Handelsblatt",
       "title": "+++ Ukraine-Krieg +++: Trump spricht mit Putin – Selenskyj: Russland setzt bei Angriff Raketen aus Nordkorea ein",
       "link": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html"
+     }
+    ]
+   },
+   {
+    "title": "Mehr als 100 Verletzte nach gewaltsamen Protesten gegen die neue Regierung in Israel",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707394.html",
+    "image": "https://images.tagesschau.de/image/ca24a142-ce90-4893-a2bf-2ea66f4e6c90/AAABorj44uo/AAABnSSvrFg/16x9-big/sendungsbild-1848590.jpg?width=1920",
+    "n_sources": 5,
+    "time": "2026-12-29T18:24:00+00:00",
+    "sources": [
+     {
+      "name": "Tagesschau",
+      "title": "Mehr als 100 Verletzte nach gewaltsamen Protesten gegen die neue Regierung in Israel",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707394.html"
+     },
+     {
+      "name": "Spiegel",
+      "title": "Israel: Benjamin Netanyahu will Staatsresidenz für Nachfolger Gadi Eisenkot vorerst nicht räumen",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanjahu-will-staatsresidenz-fuer-nachfolger-gadi-eisenkot-vorerst-nicht-raeumen-a-8b03e257-b613-4a0c-bdcb-d05db1633457#ref=rss"
+     },
+     {
+      "name": "Zeit Online",
+      "title": "Israel: Wird Gadi Eisenkots neue Regierung standhalten können?",
+      "link": "https://www.zeit.de/politik/2026-12/benjamin-netanjahu-protest-aufruf-regierung-gadi-eisenkot"
+     },
+     {
+      "name": "FAZ",
+      "title": "Liveblog Nahost: Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
+      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zum-regierungssturz-auf-gewaltsame-proteste-faz-200583539.html"
+     },
+     {
+      "name": "Handelsblatt",
+      "title": "Israel: Regierungschefs aus aller Welt gratulieren Eisenkot",
+      "link": "https://www.handelsblatt.com/politik/international/israel-regierungschefs-aus-aller-welt-gratulieren-eisenkot/100276920.html"
      }
     ]
    },
@@ -688,172 +834,36 @@
     ]
    },
    {
-    "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
-    "image": "https://images.tagesschau.de/image/fda2695c-e3d0-4fb4-99e4-9184ba6f487d/AAABopWvI4Y/AAABnSSvrFg/16x9-big/sendungsbild-1845830.jpg?width=1920",
+    "title": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
+    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698604.html",
+    "image": "https://images.tagesschau.de/image/3e4eae87-f99c-480b-bfe9-ec2caffa5df2/AAABolxFBVU/AAABnSSvrFg/16x9-big/sendungsbild-1840582.jpg?width=1920",
     "n_sources": 5,
-    "time": "2026-12-23T13:33:34+00:00",
+    "time": "2026-12-26T20:32:49+00:00",
     "sources": [
      {
       "name": "Tagesschau",
-      "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html"
+      "title": "Zwei Jahre ohne Assad: Langsamer Wiederaufbau in Syrien",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698604.html"
      },
      {
       "name": "Spiegel",
-      "title": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
-      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss"
+      "title": "Gaza: Israel meldet Tötung von Hamas-Militärchef Nafas Sabih",
+      "link": "https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss"
      },
      {
       "name": "Zeit Online",
-      "title": "Explosion in Serbien: Im Schattenkrieg",
-      "link": "https://www.zeit.de/2026/56/explosion-serbien-munitionsfabrik-russland-gru"
+      "title": "Nahost: Israel: Hochrangiges Hisbollah-Mitglied im Libanon getötet",
+      "link": "https://www.zeit.de/news/2026-12/26/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet"
      },
      {
       "name": "FAZ",
-      "title": "Laut Bericht: US-Dienste vermuten Moskau hinter Explosionen in serbischer Sprengstofffabrik",
-      "link": "https://www.faz.net/aktuell/politik/ausland/explosionen-in-serbien-us-geheimdienste-machen-russland-verantwortlich-201792035.html"
+      "title": "Liveblog Nahost: Israel: Ranghohes Hisbollah-Mitglied im Libanon getötet",
+      "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-ranghohes-hisbollah-mitglied-im-libanon-getoetet-faz-200583539.html"
      },
      {
       "name": "Handelsblatt",
-      "title": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-      "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html"
-     }
-    ]
-   },
-   {
-    "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-    "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-    "image": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-23T09:42:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "link": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
-      "link": "https://www.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht"
-     },
-     {
-      "name": "FAZ",
-      "title": "Laut Studie: KI-Agenten von Anthropic täuschen häufiger als angenommen",
-      "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-agenten-von-anthropic-taeuschen-haeufiger-als-angenommen-201800515.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "KI: Anthropic-Agenten täuschen Entwickler offenbar häufiger als gedacht",
-      "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html"
-     }
-    ]
-   },
-   {
-    "title": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
-    "image": "https://images.tagesschau.de/image/bfb4cf21-a8c1-4b7d-acdb-c9ac973af9a8/AAABop_h9ew/AAABnSSvrFg/16x9-big/sendungsbild-1846868.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-22T22:31:59+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1705826.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Friedrich Merz: CDU-Kanzler lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbot ab",
-      "link": "https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Prüfung eines AfD-Verbots: SPD-Generalsekretär fordert Unterstützung vom Bund bei AfD-Prüfung",
-      "link": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt"
-     },
-     {
-      "name": "FAZ",
-      "title": "Debatte um Verbot: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-      "link": "https://www.faz.net/aktuell/politik/inland/merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage-accg-201797807.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-      "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html"
-     }
-    ]
-   },
-   {
-    "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
-    "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
-    "image": "https://images.tagesschau.de/image/340aa2d4-9986-4fa2-a8bb-3a5c9cdc4455/AAABopB2Idc/AAABnSSvrFg/16x9-big/sendungsbild-1845496.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-19T22:40:00+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
-      "link": "https://www.tagesschau.de/tagesthemen/video-1704290.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-      "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Tödlicher Angriff in New York: US-Versicherungschef erschossen: 35 Jahre Haft für Mangione",
-      "link": "https://www.zeit.de/news/2026-12/18/nach-toedlichen-schuessen-strafe-fuer-mangione-wird-verkuendet"
-     },
-     {
-      "name": "FAZ",
-      "title": "Schüsse in New York: Luigi Mangione nach Mord an US-Versicherungschef zu 35 Jahren Haft verurteilt",
-      "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-      "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
-     }
-    ]
-   },
-   {
-    "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-    "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-    "image": "https://images.tagesschau.de/image/b1b01980-9c97-43ca-85cf-10bfa949305c/AAABooiDs3o/AAABnSSvrFg/16x9-big/trump-5496.jpg?width=1920",
-    "n_sources": 5,
-    "time": "2026-12-18T09:39:20+00:00",
-    "sources": [
-     {
-      "name": "Tagesschau",
-      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-     },
-     {
-      "name": "Spiegel",
-      "title": "Epstein-Akten :Auch US-Senat überstimmt Trumps Epstein-Veto",
-      "link": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss"
-     },
-     {
-      "name": "Zeit Online",
-      "title": "Epstein-Skandal: US-Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
-      "link": "https://www.zeit.de/news/2026-12/17/repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz"
-     },
-     {
-      "name": "FAZ",
-      "title": "Zweidrittelmehrheit Erreicht: US-Kongress überstimmt Trumps Veto zu Epstein-Akten deutlich",
-      "link": "https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html"
-     },
-     {
-      "name": "Handelsblatt",
-      "title": "USA: Beide Kongresskammern überstimmen Trumps Epstein-Veto – Gesetz tritt in Kraft",
-      "link": "https://www.handelsblatt.com/politik/international/usa-beide-kongresskammern-ueberstimmen-trumps-epstein-veto/100278493.html"
+      "title": "+++ Nahost-Konflikt +++: Israel meldet Tötung von hochrangigem Hisbollah-Mitglied im Libanon",
+      "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html"
      }
     ]
    }
@@ -1200,15 +1210,15 @@
    "24h": [
     {
      "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDUwM1lUUjRsc0ZxTklGeEQ5RXZHbU85TUJDMGZ0MUVpWml2Zzdqdkh5QUw4ZXJpdDBJWU8weHZkdjNLM0dKU3d3Z2tmX2pJd2dSS2RlcjRWdWg5dFNiNHAzMkdjZDJoZ21qLVRjM3NUY0xzN1ZWUTU5dlRwVDBTWHlMdTZDU1pGZWVIUFd2T3dqODRsYUE2cDB5SUpQOUU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0FGQ2doN0ZUZXNLVHBVM2ZBdVVrYllXbWM3YktEM2RhY2RNWlk3aTFRSjVlNVB3bWJDNlpZMU9YMWN3bWxLOFFESzFiWlcza1N1NVppN3RpY3FCOUV2UExtWlpoMlgzLVdhNmF5NnhIeGc0ZnhJdXN3aWdJczNiT3EzUkhUVHRtcjhDTE1lc1ltRnEwOUhaNlRpRXNoV2M?oc=5",
      "image": "",
      "n_sources": 1,
-     "time": "2026-12-31T14:42:54+00:00",
+     "time": "2026-12-31T22:01:33+00:00",
      "sources": [
       {
        "name": "Fintech Futures",
        "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDUwM1lUUjRsc0ZxTklGeEQ5RXZHbU85TUJDMGZ0MUVpWml2Zzdqdkh5QUw4ZXJpdDBJWU8weHZkdjNLM0dKU3d3Z2tmX2pJd2dSS2RlcjRWdWg5dFNiNHAzMkdjZDJoZ21qLVRjM3NUY0xzN1ZWUTU5dlRwVDBTWHlMdTZDU1pGZWVIUFd2T3dqODRsYUE2cDB5SUpQOUU?oc=5"
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0FGQ2doN0ZUZXNLVHBVM2ZBdVVrYllXbWM3YktEM2RhY2RNWlk3aTFRSjVlNVB3bWJDNlpZMU9YMWN3bWxLOFFESzFiWlcza1N1NVppN3RpY3FCOUV2UExtWlpoMlgzLVdhNmF5NnhIeGc0ZnhJdXN3aWdJczNiT3EzUkhUVHRtcjhDTE1lc1ltRnEwOUhaNlRpRXNoV2M?oc=5"
       }
      ],
      "title_orig": "- FinTech Futures"
@@ -1242,21 +1252,6 @@
       }
      ],
      "title_orig": "UK cyberattacks hit record high in 2026 – FT"
-    },
-    {
-     "title": "Der Selbstgefallsamkeitsfaktor",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11WXZwajFxUDRteXQ5ZmtuWkZUTHc0elU1ZngwZExqVjdiVkJ3UExnU1l1cnEzZTBuWkJuMnU2M2E1N3VlZU9HUmxHNDlxYm1HSndrbi11OW9JemxuN3FMODVWMmQ5bTlTaVE?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-30T23:31:12+00:00",
-     "sources": [
-      {
-       "name": "Fintech Futures",
-       "title": "The smug factor",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11WXZwajFxUDRteXQ5ZmtuWkZUTHc0elU1ZngwZExqVjdiVkJ3UExnU1l1cnEzZTBuWkJuMnU2M2E1N3VlZU9HUmxHNDlxYm1HSndrbi11OW9JemxuN3FMODVWMmQ5bTlTaVE?oc=5"
-      }
-     ],
-     "title_orig": "The smug factor"
     }
    ],
    "7d": [
@@ -1274,6 +1269,51 @@
       }
      ],
      "title_orig": "2026: Top five AI stories of the year"
+    },
+    {
+     "title": "- FinTech-Futures",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0FGQ2doN0ZUZXNLVHBVM2ZBdVVrYllXbWM3YktEM2RhY2RNWlk3aTFRSjVlNVB3bWJDNlpZMU9YMWN3bWxLOFFESzFiWlcza1N1NVppN3RpY3FCOUV2UExtWlpoMlgzLVdhNmF5NnhIeGc0ZnhJdXN3aWdJczNiT3EzUkhUVHRtcjhDTE1lc1ltRnEwOUhaNlRpRXNoV2M?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-31T22:01:33+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "- FinTech Futures",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc0FGQ2doN0ZUZXNLVHBVM2ZBdVVrYllXbWM3YktEM2RhY2RNWlk3aTFRSjVlNVB3bWJDNlpZMU9YMWN3bWxLOFFESzFiWlcza1N1NVppN3RpY3FCOUV2UExtWlpoMlgzLVdhNmF5NnhIeGc0ZnhJdXN3aWdJczNiT3EzUkhUVHRtcjhDTE1lc1ltRnEwOUhaNlRpRXNoV2M?oc=5"
+      }
+     ],
+     "title_orig": "- FinTech Futures"
+    },
+    {
+     "title": "- FinTech-Futures",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR1dBMllOSTdHTjI0N1dydTVzN1AtYTRvTTlKZHpEd3cwYXlGNkEydEZjYlBhNTRHSUVwV2V2R0hRYjZiam5RdmhoVk4wRTlZdHIxaHN1UlQxcjl0UTNHaklubk5ndHV4WnVxZ0FMVHpmZF9pYlQxWHJhUGotV0pUdGNJTE1FZE14RlF5ai1oVlpJYVR1bVNwSEFjaFMzNWc?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-31T19:32:30+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "- FinTech Futures",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR1dBMllOSTdHTjI0N1dydTVzN1AtYTRvTTlKZHpEd3cwYXlGNkEydEZjYlBhNTRHSUVwV2V2R0hRYjZiam5RdmhoVk4wRTlZdHIxaHN1UlQxcjl0UTNHaklubk5ndHV4WnVxZ0FMVHpmZF9pYlQxWHJhUGotV0pUdGNJTE1FZE14RlF5ai1oVlpJYVR1bVNwSEFjaFMzNWc?oc=5"
+      }
+     ],
+     "title_orig": "- FinTech Futures"
+    },
+    {
+     "title": "- FinTech-Futures",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejBLcUdNaG1taFRBb3ZoMzBJaEJRLVRPNXBrb1JtdEljQVpicGdEeS1CYm53Y1N4VWVsak45ZWg2UUt0ZHFTUEp4SDg4d2pIcUpwcWVzU08wMDNTMWk3T1BaekctZ0NfNWk1MnJROXlERU5QSF9lc0Jnd1d4YmxJU0J2c2J0dVc3OFJjZWJnaVdVUGxmaWFDdzFCa1dZTjg?oc=5",
+     "image": "",
+     "n_sources": 1,
+     "time": "2026-12-31T16:56:03+00:00",
+     "sources": [
+      {
+       "name": "Fintech Futures",
+       "title": "- FinTech Futures",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejBLcUdNaG1taFRBb3ZoMzBJaEJRLVRPNXBrb1JtdEljQVpicGdEeS1CYm53Y1N4VWVsak45ZWg2UUt0ZHFTUEp4SDg4d2pIcUpwcWVzU08wMDNTMWk3T1BaekctZ0NfNWk1MnJROXlERU5QSF9lc0Jnd1d4YmxJU0J2c2J0dVc3OFJjZWJnaVdVUGxmaWFDdzFCa1dZTjg?oc=5"
+      }
+     ],
+     "title_orig": "- FinTech Futures"
     },
     {
      "title": "- FinTech-Futures",
@@ -1364,54 +1404,29 @@
       }
      ],
      "title_orig": "- FinTech Futures"
-    },
-    {
-     "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzhfc2dMY3k2Ry1ZVnJVUVIyUzV2TWdqZnBEWFo2bFRVZ21mSGVneFM1Q2h3MjJwVkdnOTdfVGtMQVdwN1NBZEJDTUF5aHozM0ZjSmJ5SHcyN2dNMHZXbnpiemZMcm1wbUMwTWxaQU5BQnpPQ3hrX1plOXJpT1kzRDNvdERIdS1Zd1pKZkhrT0dkWVdqcjlHVXdWYXF2WU0?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-30T12:32:27+00:00",
-     "sources": [
-      {
-       "name": "Fintech Futures",
-       "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzhfc2dMY3k2Ry1ZVnJVUVIyUzV2TWdqZnBEWFo2bFRVZ21mSGVneFM1Q2h3MjJwVkdnOTdfVGtMQVdwN1NBZEJDTUF5aHozM0ZjSmJ5SHcyN2dNMHZXbnpiemZMcm1wbUMwTWxaQU5BQnpPQ3hrX1plOXJpT1kzRDNvdERIdS1Zd1pKZkhrT0dkWVdqcjlHVXdWYXF2WU0?oc=5"
-      }
-     ],
-     "title_orig": "- FinTech Futures"
-    },
-    {
-     "title": "Georgie & Cog: „Ein sehr diversifiziertes Portfolio“",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHpZcnkzcVhhMDNKcTJhbm5sWEl1emFTWUlob0FOOG0yd0RFLUxFS0NYVG41Y3RGazlnZV80M1cxV1VxYkNHNWQ1OHhIZFJhb0wzeGNmamwxbjhVY0tKNlQ1X1pFWHVGRmJQWHBHYW1sbVZkVngxSG9BbzFFWTlBSHl4cVpCX3A2dFpfUXR6YVZNUGc?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-30T05:31:21+00:00",
-     "sources": [
-      {
-       "name": "Fintech Futures",
-       "title": "Georgie & Cog: \"A very diversified portfolio\"",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHpZcnkzcVhhMDNKcTJhbm5sWEl1emFTWUlob0FOOG0yd0RFLUxFS0NYVG41Y3RGazlnZV80M1cxV1VxYkNHNWQ1OHhIZFJhb0wzeGNmamwxbjhVY0tKNlQ1X1pFWHVGRmJQWHBHYW1sbVZkVngxSG9BbzFFWTlBSHl4cVpCX3A2dFpfUXR6YVZNUGc?oc=5"
-      }
-     ],
-     "title_orig": "Georgie & Cog: \"A very diversified portfolio\""
-    },
-    {
-     "title": "- FinTech-Futures",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUkwN0RtaW54U0tteXZqR25XMXJKckZkZDVGXzhFSzRMbEs5aEtkSHpadWN5c0dJZ1lFd19naTZEbml2U2NOYlVYMGgwZWFxZGxRa2Znc0pZYnJrSHc5RXp1ODFwOWNRX2Y2eHpsVmZTR1NLLXdMeDc5cGRYTk9WU2kzcmRnZTQyQ0VLczdrdnhERFZMQVRuVi13UGZxTVU?oc=5",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-30T01:02:59+00:00",
-     "sources": [
-      {
-       "name": "Fintech Futures",
-       "title": "- FinTech Futures",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUkwN0RtaW54U0tteXZqR25XMXJKckZkZDVGXzhFSzRMbEs5aEtkSHpadWN5c0dJZ1lFd19naTZEbml2U2NOYlVYMGgwZWFxZGxRa2Znc0pZYnJrSHc5RXp1ODFwOWNRX2Y2eHpsVmZTR1NLLXdMeDc5cGRYTk9WU2kzcmRnZTQyQ0VLczdrdnhERFZMQVRuVi13UGZxTVU?oc=5"
-      }
-     ],
-     "title_orig": "- FinTech Futures"
     }
    ],
    "30d": [
+    {
+     "title": "Das ägyptische Unternehmen Axis sammelt 34,5 Mio. USD in einer von der EBWE angeführten Finanzierungsrunde der Serie A",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXM4Q1VhTUlWSGpnZUI2amZKQnZkelJLejVJV0Zka09tajd5QV9SMlZmM3Y2ckJPSVVKNks2dzVFdm1OMWMzLVdPQUx1TWxCSVZyLUFpZVdmODNUMjdsaVZWeTdvZ1BhTjNoVGxud3NHM0QtaHcwZ2NOUWUtLS1ORnFnaVNtN0xyZ3NSOTluekY?oc=5",
+     "image": "",
+     "n_sources": 2,
+     "time": "2026-12-21T12:26:20+00:00",
+     "sources": [
+      {
+       "name": "The Paypers",
+       "title": "Egypt's Axis raises USD 34.5 mln Series A led by EBRD",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXM4Q1VhTUlWSGpnZUI2amZKQnZkelJLejVJV0Zka09tajd5QV9SMlZmM3Y2ckJPSVVKNks2dzVFdm1OMWMzLVdPQUx1TWxCSVZyLUFpZVdmODNUMjdsaVZWeTdvZ1BhTjNoVGxud3NHM0QtaHcwZ2NOUWUtLS1ORnFnaVNtN0xyZ3NSOTluekY?oc=5"
+      },
+      {
+       "name": "Fintech Futures",
+       "title": "Axis raises $34.5m Series A led by EBRD",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWV9pa0EweVprYlVNaU56c1RhOU1MbjRzWGNDU1FlbkpRcUdVcmRES1p5VFpIZUwxZ0dIVjIwdU11UDlubDFibzVta09pdzRSTVlfSUdwV2RaRTFNeVprS0dtaWtFQlYwY1lhaW9tS0NXM1cyTTZMTzFtbHF4QmZydWktMjNxWWM?oc=5"
+      }
+     ],
+     "title_orig": "Egypt's Axis raises USD 34.5 mln Series A led by EBRD"
+    },
     {
      "title": "Das kommende Jahr im Zahlungsverkehr: 12 Prognosen von Experten für 2027",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2xjbmsyeF9pQm1NeXJoOGducEViN1M1blZJQlpBNU05Z1JlN3FzbklMY3NHMzliNlhUWXY4YU9kcWNQX2luX1VxVjhORkZJMEsxRDdLcm9vT1lla2JJWGJuV19jeDRqbE16aTVkbnRlaWlfX1hmamltdlF5OW5QT0t5RmgtTTZzRUQ0SVE1T2ZEZG84NzltS0JCU2l5VFZPXzU2Sw?oc=5",
@@ -1591,32 +1606,147 @@
       }
      ],
      "title_orig": "Bridge gets final OCC trust bank approval"
-    },
-    {
-     "title": "Das ägyptische Unternehmen Axis sammelt 34,5 Mio. USD in einer von der EBWE angeführten Finanzierungsrunde der Serie A",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXM4Q1VhTUlWSGpnZUI2amZKQnZkelJLejVJV0Zka09tajd5QV9SMlZmM3Y2ckJPSVVKNks2dzVFdm1OMWMzLVdPQUx1TWxCSVZyLUFpZVdmODNUMjdsaVZWeTdvZ1BhTjNoVGxud3NHM0QtaHcwZ2NOUWUtLS1ORnFnaVNtN0xyZ3NSOTluekY?oc=5",
-     "image": "",
-     "n_sources": 2,
-     "time": "2026-12-21T12:26:20+00:00",
-     "sources": [
-      {
-       "name": "The Paypers",
-       "title": "Egypt's Axis raises USD 34.5 mln Series A led by EBRD",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXM4Q1VhTUlWSGpnZUI2amZKQnZkelJLejVJV0Zka09tajd5QV9SMlZmM3Y2ckJPSVVKNks2dzVFdm1OMWMzLVdPQUx1TWxCSVZyLUFpZVdmODNUMjdsaVZWeTdvZ1BhTjNoVGxud3NHM0QtaHcwZ2NOUWUtLS1ORnFnaVNtN0xyZ3NSOTluekY?oc=5"
-      },
-      {
-       "name": "Fintech Futures",
-       "title": "Axis raises $34.5m Series A led by EBRD",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWV9pa0EweVprYlVNaU56c1RhOU1MbjRzWGNDU1FlbkpRcUdVcmRES1p5VFpIZUwxZ0dIVjIwdU11UDlubDFibzVta09pdzRSTVlfSUdwV2RaRTFNeVprS0dtaWtFQlYwY1lhaW9tS0NXM1cyTTZMTzFtbHF4QmZydWktMjNxWWM?oc=5"
-      }
-     ],
-     "title_orig": "Egypt's Axis raises USD 34.5 mln Series A led by EBRD"
     }
    ]
   },
   "world": {
    "24h": [
     {
+     "title": "Florida fordert lokale Behörden auf, elektronische Zahlungen zu akzeptieren",
+     "link": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Florida-Electronic-Payments-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T22:20:39+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Florida Tells Local Governments to Accept Electronic Payments",
+       "link": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/"
+      }
+     ],
+     "title_orig": "Florida Tells Local Governments to Accept Electronic Payments"
+    },
+    {
+     "title": "New York City schränkt den Kontakt von Inkassobüros mit Kreditnehmern ein",
+     "link": "https://www.pymnts.com/legal/2026/nyc-puts-curbs-on-debt-collector-contact-with-borrowers/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-City-collections-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T21:52:54+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+       "link": "https://www.pymnts.com/legal/2026/nyc-puts-curbs-on-debt-collector-contact-with-borrowers/"
+      }
+     ],
+     "title_orig": "NYC Puts Curbs on Debt Collector Contact With Borrowers"
+    },
+    {
+     "title": "Neue Anträge auf Arbeitslosenunterstützung steigen leicht an, bleiben aber nahe dem historischen Tiefstand",
+     "link": "https://www.pymnts.com/economy/2026/new-unemployment-claims-creep-up-but-remain-near-historic-low/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Unemployment-Claims-historic-lows-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T21:12:47+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
+       "link": "https://www.pymnts.com/economy/2026/new-unemployment-claims-creep-up-but-remain-near-historic-low/"
+      }
+     ],
+     "title_orig": "New Unemployment Claims Creep Up but Remain Near Historic Low"
+    },
+    {
+     "title": "Anthropic blockiert Sicherheitsverletzungen, die einem Hack bei Google ähneln",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Google-hack-Anthropic-Gemini-Claude-2.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T20:56:39+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/"
+      }
+     ],
+     "title_orig": "Anthropic Blocks Breaches Resembling Hack at Google"
+    },
+    {
+     "title": "KI-Hardwaregeräte könnten 2027 im Mittelpunkt stehen",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-devices-smart-glasses-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T20:38:29+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "AI Hardware Devices Could Take Center Stage in 2027",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/"
+      }
+     ],
+     "title_orig": "AI Hardware Devices Could Take Center Stage in 2027"
+    },
+    {
+     "title": "Gericht weist Verteidigung der algorithmischen Feeds unter Berufung auf den Ersten Zusatzartikel ab",
+     "link": "https://www.pymnts.com/legal/2026/court-rejects-first-amendment-defense-of-algorithmic-feeds/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/algorithmic-feeds-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T19:53:12+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Court Rejects First Amendment Defense of Algorithmic Feeds",
+       "link": "https://www.pymnts.com/legal/2026/court-rejects-first-amendment-defense-of-algorithmic-feeds/"
+      }
+     ],
+     "title_orig": "Court Rejects First Amendment Defense of Algorithmic Feeds"
+    },
+    {
+     "title": "Fünf Gouverneure skizzieren einen Richtlinienentwurf für die Sicherheit von KI",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/governors-AI-safety-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T19:27:21+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Five Governors Outline Policy Blueprint for AI Safety",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/"
+      }
+     ],
+     "title_orig": "Five Governors Outline Policy Blueprint for AI Safety"
+    },
+    {
+     "title": "Verluste durch Krypto-Hacks verdreifachen sich 2026 auf Rekordwert von 10 Milliarden US-Dollar",
+     "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/crypto-hacks-tripled-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T18:58:09+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026",
+       "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/"
+      }
+     ],
+     "title_orig": "Crypto Hack Losses Tripled to Record $10 Billion in 2026"
+    },
+    {
+     "title": "Gebühren und Softwareintegration bestimmen, wie KMU ihre Banken auswählen",
+     "link": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SMBs-banking-xxx1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T18:00:02+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Fees and Software Integration Shape How SMBs Choose Banks",
+       "link": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/"
+      }
+     ],
+     "title_orig": "Fees and Software Integration Shape How SMBs Choose Banks"
+    },
+    {
      "title": "112 Millionen Verbraucher würden KI bitten, BNPL für Alltagsprodukte zu finden",
      "link": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/BNPL.jpeg?w=457",
@@ -1630,145 +1760,145 @@
       }
      ],
      "title_orig": "112 Million Consumers Would Ask AI to Find BNPL for Essentials"
-    },
-    {
-     "title": "Finanzunternehmen müssen Millennials in ihren bevorzugten Apps erreichen",
-     "link": "https://www.pymnts.com/consumer-insights/2026/financial-services-firms-must-meet-millennials-in-the-digital-tools-they-use/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2024/05/Millennial-financial-services-non-bank-FIs.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T14:00:58+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Financial Firms Must Reach Millennials in Their Favorite Apps",
-       "link": "https://www.pymnts.com/consumer-insights/2026/financial-services-firms-must-meet-millennials-in-the-digital-tools-they-use/"
-      }
-     ],
-     "title_orig": "Financial Firms Must Reach Millennials in Their Favorite Apps"
-    },
-    {
-     "title": "KI verhandelt bereits über die Rechnungen von Verbrauchern und bestreitet Gebühren",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-banks-bills-legal.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T12:00:57+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "AI Is Already Negotiating Consumers’ Bills and Disputing Charges",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/"
-      }
-     ],
-     "title_orig": "AI Is Already Negotiating Consumers’ Bills and Disputing Charges"
-    },
-    {
-     "title": "5 Wege, wie KI verändert hat, wofür B2B-Unternehmen bezahlt werden",
-     "link": "https://www.pymnts.com/news/b2b-payments/2026/5-ways-ai-changed-what-b2b-companies-get-paid-for/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB1-5-B2B-AI-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:03:05+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "5 Ways AI Changed What B2B Companies Get Paid For",
-       "link": "https://www.pymnts.com/news/b2b-payments/2026/5-ways-ai-changed-what-b2b-companies-get-paid-for/"
-      }
-     ],
-     "title_orig": "5 Ways AI Changed What B2B Companies Get Paid For"
-    },
-    {
-     "title": "Citi und Visa helfen Krypto-Unternehmen, um die Gehälter der Verbraucher zu konkurrieren",
-     "link": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/digital-wallets-wages-income-crypto.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:02:26+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks",
-       "link": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/"
-      }
-     ],
-     "title_orig": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks"
-    },
-    {
-     "title": "Jeder dritte Kreditnehmer für Urlaubsreisen schuldet noch Geld aus dem letzten Jahr",
-     "link": "https://www.pymnts.com/consumer-finance/2026/1-in-3-holiday-borrowers-still-owe-money-from-last-year/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB3-holiday-borrowing-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:01:42+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "1 in 3 Holiday Borrowers Still Owe Money From Last Year",
-       "link": "https://www.pymnts.com/consumer-finance/2026/1-in-3-holiday-borrowers-still-owe-money-from-last-year/"
-      }
-     ],
-     "title_orig": "1 in 3 Holiday Borrowers Still Owe Money From Last Year"
-    },
-    {
-     "title": "Kreditgeber entdecken einen neuen Wachstumsmarkt in den Kosten für die Betreuung von Kreditnehmern",
-     "link": "https://www.pymnts.com/consumer-finance/2026/lenders-find-a-new-growth-market-in-the-cost-of-serving-borrowers/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB4-Pub-Graphic-SoFi-Hero-Image-V7-1.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:36+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Lenders Find a New Growth Market in the Cost of Serving Borrowers",
-       "link": "https://www.pymnts.com/consumer-finance/2026/lenders-find-a-new-growth-market-in-the-cost-of-serving-borrowers/"
-      }
-     ],
-     "title_orig": "Lenders Find a New Growth Market in the Cost of Serving Borrowers"
-    },
-    {
-     "title": "KI macht den nächsten Verkauf möglich",
-     "link": "https://www.pymnts.com/connectedeconomy/2026/ai-puts-the-next-sale-up-for-grabs/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Main-Feature-Monday-Conversation-rdp-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:31+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "AI Puts the Next Sale Up for Grabs",
-       "link": "https://www.pymnts.com/connectedeconomy/2026/ai-puts-the-next-sale-up-for-grabs/"
-      }
-     ],
-     "title_orig": "AI Puts the Next Sale Up for Grabs"
-    },
-    {
-     "title": "Fehlgeschlagene Einkäufe gefährden Ausgaben für Erlebnisse in Höhe von 110 Milliarden US-Dollar",
-     "link": "https://www.pymnts.com/consumer-insights/2026/failed-purchases-put-110-billion-in-experience-spending-at-risk/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/12-31-SB7-Benchmark-PYMNTS-Experience-Economy.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:24+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Failed Purchases Put $110 Billion in Experience Spending at Risk",
-       "link": "https://www.pymnts.com/consumer-insights/2026/failed-purchases-put-110-billion-in-experience-spending-at-risk/"
-      }
-     ],
-     "title_orig": "Failed Purchases Put $110 Billion in Experience Spending at Risk"
-    },
-    {
-     "title": "Rekordzahl an Cyberangriffen im Vereinigten Königreich im Jahr 2026 – FT",
-     "link": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "UK cyberattacks hit record high in 2026 – FT",
-       "link": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed"
-      }
-     ],
-     "title_orig": "UK cyberattacks hit record high in 2026 – FT"
     }
    ],
    "7d": [
     {
+     "title": "Florida fordert lokale Behörden auf, elektronische Zahlungen zu akzeptieren",
+     "link": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Florida-Electronic-Payments-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T22:20:39+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Florida Tells Local Governments to Accept Electronic Payments",
+       "link": "https://www.pymnts.com/digital-payments/2026/florida-tells-local-governments-to-accept-electronic-payments/"
+      }
+     ],
+     "title_orig": "Florida Tells Local Governments to Accept Electronic Payments"
+    },
+    {
+     "title": "New York City schränkt den Kontakt von Inkassobüros mit Kreditnehmern ein",
+     "link": "https://www.pymnts.com/legal/2026/nyc-puts-curbs-on-debt-collector-contact-with-borrowers/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-City-collections-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T21:52:54+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+       "link": "https://www.pymnts.com/legal/2026/nyc-puts-curbs-on-debt-collector-contact-with-borrowers/"
+      }
+     ],
+     "title_orig": "NYC Puts Curbs on Debt Collector Contact With Borrowers"
+    },
+    {
+     "title": "Neue Anträge auf Arbeitslosenunterstützung steigen leicht an, bleiben aber nahe dem historischen Tiefstand",
+     "link": "https://www.pymnts.com/economy/2026/new-unemployment-claims-creep-up-but-remain-near-historic-low/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Unemployment-Claims-historic-lows-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T21:12:47+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
+       "link": "https://www.pymnts.com/economy/2026/new-unemployment-claims-creep-up-but-remain-near-historic-low/"
+      }
+     ],
+     "title_orig": "New Unemployment Claims Creep Up but Remain Near Historic Low"
+    },
+    {
+     "title": "Anthropic blockiert Sicherheitsverletzungen, die einem Hack bei Google ähneln",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Google-hack-Anthropic-Gemini-Claude-2.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T20:56:39+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/"
+      }
+     ],
+     "title_orig": "Anthropic Blocks Breaches Resembling Hack at Google"
+    },
+    {
+     "title": "KI-Hardwaregeräte könnten 2027 im Mittelpunkt stehen",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-devices-smart-glasses-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T20:38:29+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "AI Hardware Devices Could Take Center Stage in 2027",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/"
+      }
+     ],
+     "title_orig": "AI Hardware Devices Could Take Center Stage in 2027"
+    },
+    {
+     "title": "Gericht weist Verteidigung der algorithmischen Feeds unter Berufung auf den Ersten Zusatzartikel ab",
+     "link": "https://www.pymnts.com/legal/2026/court-rejects-first-amendment-defense-of-algorithmic-feeds/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/algorithmic-feeds-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T19:53:12+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Court Rejects First Amendment Defense of Algorithmic Feeds",
+       "link": "https://www.pymnts.com/legal/2026/court-rejects-first-amendment-defense-of-algorithmic-feeds/"
+      }
+     ],
+     "title_orig": "Court Rejects First Amendment Defense of Algorithmic Feeds"
+    },
+    {
+     "title": "Fünf Gouverneure skizzieren einen Richtlinienentwurf für die Sicherheit von KI",
+     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/governors-AI-safety-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T19:27:21+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Five Governors Outline Policy Blueprint for AI Safety",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/"
+      }
+     ],
+     "title_orig": "Five Governors Outline Policy Blueprint for AI Safety"
+    },
+    {
+     "title": "Verluste durch Krypto-Hacks verdreifachen sich 2026 auf Rekordwert von 10 Milliarden US-Dollar",
+     "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/crypto-hacks-tripled-1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T18:58:09+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026",
+       "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/"
+      }
+     ],
+     "title_orig": "Crypto Hack Losses Tripled to Record $10 Billion in 2026"
+    },
+    {
+     "title": "Gebühren und Softwareintegration bestimmen, wie KMU ihre Banken auswählen",
+     "link": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/",
+     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SMBs-banking-xxx1.jpeg?w=457",
+     "n_sources": 1,
+     "time": "2026-12-31T18:00:02+00:00",
+     "sources": [
+      {
+       "name": "PYMNTS",
+       "title": "Fees and Software Integration Shape How SMBs Choose Banks",
+       "link": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/"
+      }
+     ],
+     "title_orig": "Fees and Software Integration Shape How SMBs Choose Banks"
+    },
+    {
      "title": "Kreditgeber entdecken einen neuen Wachstumsmarkt in den Kosten für die Betreuung von Kreditnehmern",
      "link": "https://www.pymnts.com/consumer-finance/2026/lenders-find-a-new-growth-market-in-the-cost-of-serving-borrowers/",
      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB4-Pub-Graphic-SoFi-Hero-Image-V7-1.jpg?w=457",
@@ -1782,141 +1912,6 @@
       }
      ],
      "title_orig": "Lenders Find a New Growth Market in the Cost of Serving Borrowers"
-    },
-    {
-     "title": "112 Millionen Verbraucher würden KI bitten, BNPL für Alltagsprodukte zu finden",
-     "link": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/BNPL.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T15:00:36+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
-       "link": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/"
-      }
-     ],
-     "title_orig": "112 Million Consumers Would Ask AI to Find BNPL for Essentials"
-    },
-    {
-     "title": "Finanzunternehmen müssen Millennials in ihren bevorzugten Apps erreichen",
-     "link": "https://www.pymnts.com/consumer-insights/2026/financial-services-firms-must-meet-millennials-in-the-digital-tools-they-use/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2024/05/Millennial-financial-services-non-bank-FIs.jpg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T14:00:58+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Financial Firms Must Reach Millennials in Their Favorite Apps",
-       "link": "https://www.pymnts.com/consumer-insights/2026/financial-services-firms-must-meet-millennials-in-the-digital-tools-they-use/"
-      }
-     ],
-     "title_orig": "Financial Firms Must Reach Millennials in Their Favorite Apps"
-    },
-    {
-     "title": "KI verhandelt bereits über die Rechnungen von Verbrauchern und bestreitet Gebühren",
-     "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-banks-bills-legal.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T12:00:57+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "AI Is Already Negotiating Consumers’ Bills and Disputing Charges",
-       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/"
-      }
-     ],
-     "title_orig": "AI Is Already Negotiating Consumers’ Bills and Disputing Charges"
-    },
-    {
-     "title": "5 Wege, wie KI verändert hat, wofür B2B-Unternehmen bezahlt werden",
-     "link": "https://www.pymnts.com/news/b2b-payments/2026/5-ways-ai-changed-what-b2b-companies-get-paid-for/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB1-5-B2B-AI-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:03:05+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "5 Ways AI Changed What B2B Companies Get Paid For",
-       "link": "https://www.pymnts.com/news/b2b-payments/2026/5-ways-ai-changed-what-b2b-companies-get-paid-for/"
-      }
-     ],
-     "title_orig": "5 Ways AI Changed What B2B Companies Get Paid For"
-    },
-    {
-     "title": "Citi und Visa helfen Krypto-Unternehmen, um die Gehälter der Verbraucher zu konkurrieren",
-     "link": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/digital-wallets-wages-income-crypto.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:02:26+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks",
-       "link": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/"
-      }
-     ],
-     "title_orig": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks"
-    },
-    {
-     "title": "Jeder dritte Kreditnehmer für Urlaubsreisen schuldet noch Geld aus dem letzten Jahr",
-     "link": "https://www.pymnts.com/consumer-finance/2026/1-in-3-holiday-borrowers-still-owe-money-from-last-year/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB3-holiday-borrowing-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:01:42+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "1 in 3 Holiday Borrowers Still Owe Money From Last Year",
-       "link": "https://www.pymnts.com/consumer-finance/2026/1-in-3-holiday-borrowers-still-owe-money-from-last-year/"
-      }
-     ],
-     "title_orig": "1 in 3 Holiday Borrowers Still Owe Money From Last Year"
-    },
-    {
-     "title": "KI macht den nächsten Verkauf möglich",
-     "link": "https://www.pymnts.com/connectedeconomy/2026/ai-puts-the-next-sale-up-for-grabs/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Main-Feature-Monday-Conversation-rdp-1.jpeg?w=457",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:31+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "AI Puts the Next Sale Up for Grabs",
-       "link": "https://www.pymnts.com/connectedeconomy/2026/ai-puts-the-next-sale-up-for-grabs/"
-      }
-     ],
-     "title_orig": "AI Puts the Next Sale Up for Grabs"
-    },
-    {
-     "title": "Fehlgeschlagene Einkäufe gefährden Ausgaben für Erlebnisse in Höhe von 110 Milliarden US-Dollar",
-     "link": "https://www.pymnts.com/consumer-insights/2026/failed-purchases-put-110-billion-in-experience-spending-at-risk/",
-     "image": "https://www.pymnts.com/wp-content/uploads/2026/12/12-31-SB7-Benchmark-PYMNTS-Experience-Economy.png?w=457&quality=82",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:24+00:00",
-     "sources": [
-      {
-       "name": "PYMNTS",
-       "title": "Failed Purchases Put $110 Billion in Experience Spending at Risk",
-       "link": "https://www.pymnts.com/consumer-insights/2026/failed-purchases-put-110-billion-in-experience-spending-at-risk/"
-      }
-     ],
-     "title_orig": "Failed Purchases Put $110 Billion in Experience Spending at Risk"
-    },
-    {
-     "title": "Rekordzahl an Cyberangriffen im Vereinigten Königreich im Jahr 2026 – FT",
-     "link": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "image": "",
-     "n_sources": 1,
-     "time": "2026-12-31T09:00:00+00:00",
-     "sources": [
-      {
-       "name": "Finextra",
-       "title": "UK cyberattacks hit record high in 2026 – FT",
-       "link": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed"
-      }
-     ],
-     "title_orig": "UK cyberattacks hit record high in 2026 – FT"
     }
    ],
    "30d": [
@@ -2145,53 +2140,53 @@
     "lang": "de",
     "items": [
      {
-      "title": "chris roberts",
-      "link": "https://www.mmorpg.com/news/squadron-42s-release-lets-us-focus-fully-on-star-citizen-says-ceo-in-letter-from-the-chairman-2000139564",
-      "meta": "500+ Suchanfragen"
-     },
-     {
-      "title": "teletext",
-      "link": "https://www.netz-trends.de/teletext-prosieben-sat1-untertitel-2027/",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "bochum",
-      "link": "https://www1.wdr.de/nrw/ruhrgebiet/bochum/unfall-strassenbahn-auto-bochum-100.html",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "buckelwal",
-      "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/buckelwal-timmy-mecklenburg-vorpommern-bergung-kosten-gxe",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "bleigießen",
-      "link": "https://www.bild.de/leben-wissen/feste-feiertage/warum-bleigiessen-an-silvester-seit-2018-verboten-ist-6b2a7e7a5a25007e0a367b04",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "a31",
-      "link": "https://www.bild.de/news/mehrere-unfaelle-in-niedersachsen-1-toter-hagel-chaos-auf-der-autobahn-6b368277a11b8fcd31850750",
+      "title": "news",
+      "link": "https://www.bild.de/news/inland/silvester-2026-im-live-ticker-bis-zu-100-km-h-wetterdienst-warnt-vor-sturmboeen-6b350c6da11b8fcd3184f2e5",
       "meta": "20000+ Suchanfragen"
      },
      {
-      "title": "mark uth",
-      "link": "https://geissblog.koeln/2026/12/rueckkehr-auf-den-platz-neue-feste-aufgabe-fuer-mark-uth-beim-fc/",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "weltbevölkerung",
-      "link": "https://www.welt.de/vermischtes/article6b363f92e383b776c4d3b9ff/jaehrlich-0-9-prozent-mehr-weltbevoelkerung-steigt-auf-8-34-milliarden-starkes-wachstum-in-afrika-bis-2050.html",
-      "meta": "100+ Suchanfragen"
-     },
-     {
-      "title": "wetter berlin",
-      "link": "https://www.sueddeutsche.de/panorama/wettervorhersage-milde-temperaturen-erwartet-neujahr-wird-wechselhaft-dpa.urn-newsml-dpa-com-20090101-261230-930-217312",
+      "title": "news aktuell",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
       "meta": "1000+ Suchanfragen"
      },
      {
-      "title": "samuel mbangula",
-      "link": "https://www.bild.de/sport/fussball/leih-spieler-im-check-macht-samuel-mbangula-werder-bremen-reich-6b29277daa1b70b3025aa631",
+      "title": "a",
+      "link": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "new year's day",
+      "link": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "ard mediathek",
+      "link": "https://www.tvspielfilm.de/mediathek/mein-schwiegervater-der-stinkstiefel,6b22b9d0de17117bdcc304e2.html",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "staatsloterij",
+      "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-toch-geknal-in-meerdere-steden-recordverkoop-voor-staatsloterij.html",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "böllerverbot",
+      "link": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/feuerwerk-in-niedersachsen-gekauft-an-der-grenze-beschlagnahmt,feuerwerk-kontrolle-100.html",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "orf",
+      "link": "https://www.tvmovie.de/tv/oesterreich-bild-epg-241620112",
+      "meta": "100+ Suchanfragen"
+     },
+     {
+      "title": "countdown 2026",
+      "link": "https://gamerant.com/fortnite-sauron-location-one-ring/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "куранты",
+      "link": "https://lenta.news/news/2026/12/31/istorik-raskryl-sekrety-chasov-na-spasskoy-bashne/",
       "meta": "200+ Suchanfragen"
      }
     ]
@@ -2259,31 +2254,33 @@
     "lang": "fr",
     "items": [
      {
-      "title": "agathe guillemot",
-      "link": "https://www.lequipe.fr/Athletisme/Actualites/Cinquieme-du-5-km-de-la-cursa-dels-nassos-agathe-guillemot-s-approche-tout-pres-du-record-de-france-de-cassandre-beaugrand/1754054",
-      "meta": "200+ Suchanfragen"
+      "title": "Neujahrstag",
+      "link": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "new year's day"
      },
      {
-      "title": "damien thévenot",
-      "link": "https://www.bienpublic.com/societe/2026/12/31/money-drop-sur-m6-meilleurs-amis-dans-la-vie-ils-pourraient-battre-un-record-ce-jeudi",
-      "meta": "1000+ Suchanfragen"
+      "title": "67",
+      "link": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+      "meta": "500+ Suchanfragen"
      },
      {
-      "title": "Feuerwerksraketen",
-      "link": "https://www.20minutes.fr/societe/4272865-20261231-nouvel-an-rares-villes-francaises-feu-artifice-jeudi-soir",
+      "title": "Kalender",
+      "link": "https://www.letelegramme.fr/sports/football/stade-rennais/mercato-stade-rennais-tous-les-transferts-arrivees-et-departs-du-club-pendant-lhiver-2027-7187444.php",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "calendrier"
+     },
+     {
+      "title": "Feuerwerk Bordeaux",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html",
       "meta": "100+ Suchanfragen",
-      "title_orig": "feu d'artifice cannes"
+      "title_orig": "feu d'artifice bordeaux"
      },
      {
-      "title": "emma daumas",
-      "link": "https://www.tf1.fr/tf1/star-academy/videos/star-academy-2026-quotidienne-80-du-30-decembre-2026_ep-20261211-3545.html",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "Ushant",
-      "link": "https://www.letelegramme.fr/finistere/ile-ouessant-29242/pour-moi-et-ma-fille-ca-sera-coquillettes-jambon-bloquees-a-ouessant-deux-iliennes-loupent-le-repas-du-reveillon-sur-le-continent-7187687.php",
-      "meta": "500+ Suchanfragen",
-      "title_orig": "ouessant"
+      "title": "TF1 live",
+      "link": "https://www.tf1info.fr/international/en-direct-nouvel-an-2027-de-l-archipel-des-kiribati-a-sydney-en-passant-par-paris-regardez-feux-artifices-en-notre-compagnie-2485756.html",
+      "meta": "2000+ Suchanfragen",
+      "title_orig": "tf1 direct"
      }
     ]
    },
@@ -2292,31 +2289,34 @@
     "lang": "it",
     "items": [
      {
-      "title": "natural gas",
-      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+      "title": "Böller",
+      "link": "https://siviaggia.it/notizie/capodanno-2027-aeroporti-europei-rifugi-cani/614671/",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "petardi"
+     },
+     {
+      "title": "Musk",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "elon musk"
+     },
+     {
+      "title": "Neujahrstag",
+      "link": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "gas naturale"
+      "title_orig": "new year's day"
      },
      {
-      "title": "endrick",
-      "link": "https://www.corriere.it/sport/calciomercato/diretta-live/26_dicembre_31/calciomercato-notizie-oggi-diretta.shtml",
-      "meta": "10000+ Suchanfragen"
-     },
-     {
-      "title": "alexander zverev",
-      "link": "https://sport.sky.it/tennis/2026/12/30/alcaraz-zverev-six-kings-slam-risultato",
-      "meta": "2000+ Suchanfragen"
-     },
-     {
-      "title": "Rede Mattarella Uhrzeit",
-      "link": "https://www.repubblica.it/politica/2026/12/31/video/quirinale_il_presidente_mattarella_e_lo_staff_alle_prove_per_il_messaggio_di_fine_anno-425838624/",
+      "title": "Wetter Palermo",
+      "link": "https://www.ilmeteo.it/giornale/meteo-palermo-mare-oggi-domani-nubi-sparse-domenica-3-pioggia-schiarite",
       "meta": "500+ Suchanfragen",
-      "title_orig": "discorso mattarella orario"
+      "title_orig": "meteo palermo"
      },
      {
-      "title": "turkish airlines",
-      "link": "https://www.tipranks.com/news/company-announcements/turk-hava-yollari-ao-announces-changes-to-25-airbus-orders-and-purchase-rights",
-      "meta": "100+ Suchanfragen"
+      "title": "Neujahrslied",
+      "link": "https://www.vogue.it/article/migliori-film-capodanno-da-vedere",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "canzone di capodanno"
      }
     ]
    },
@@ -2325,31 +2325,30 @@
     "lang": "es",
     "items": [
      {
-      "title": "brooklyn beckham",
-      "link": "https://www.standard.co.uk/showbiz/beckham-2026-family-feud-b1308702.html",
+      "title": "malú",
+      "link": "https://www.lne.es/gijon/2026/12/28/gijon-llenara-artistas-proximo-ano-137887868.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Nachfragemacht",
-      "link": "https://lamanzanamordida.net/noticias/recomendaciones/sueldo-mercadona-2027-subida-veteranos-enfermeria/",
+      "title": "Neujahrstag",
+      "link": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "poder adquisitivo"
+      "title_orig": "new year's day"
      },
      {
-      "title": "juanfran pérez llorca",
-      "link": "https://www.vozpopuli.com/espana/comunidad-valenciana/llorca-y-catala-piden-inversiones-a-feijoo-para-revertir-el-maltrato-de-sanchez-a-la-comunidad-valenciana.html",
+      "title": "albert rivera",
+      "link": "https://www.abc.es/recreo/albert-rivera-contundente-sobre-ataque-estados-unidos-20261228115020-nt.html",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "staatsloterij",
+      "link": "https://www.nu.nl/binnenland/6421483/jaarwisseling-toch-geknal-in-meerdere-steden-recordverkoop-voor-staatsloterij.html",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Renten 2027",
-      "link": "https://www.ondacero.es/noticias/economia/todo-que-tienes-que-saber-pensiones-jubilacion-2027-cambio-condiciones-cuanto-suben-como-calculan_202612296b33b3a9a7447d0a78cdd723.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "pensiones 2027"
-     },
-     {
-      "title": "james cameron",
-      "link": "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/",
-      "meta": "200+ Suchanfragen"
+      "title": "fangoria",
+      "link": "https://www.fangoria.com/abbott-and-costello-meet-frankenstein-in-theaters/",
+      "meta": "2000+ Suchanfragen"
      }
     ]
    },
@@ -2358,29 +2357,29 @@
     "lang": "en",
     "items": [
      {
-      "title": "meg ryan",
-      "link": "https://graziamagazine.com/us/articles/meg-ryan-once-straightened-her-hair-her-daughter-asked-her-to-say-i-love-you-again-with-messy-hair/",
+      "title": "bbc iplayer",
+      "link": "https://www.bbc.co.uk/iplayer/episodes/l0059993/at-least-31-killed-in-avalanche-in-indian-kashmir",
+      "meta": "5000+ Suchanfragen"
+     },
+     {
+      "title": "iplayer",
+      "link": "https://www.digitalspy.com/soaps/eastenders/a74822325/eastenders-pregnant-woman-max-revealed/",
+      "meta": "2000+ Suchanfragen"
+     },
+     {
+      "title": "line of duty",
+      "link": "https://www.hollywoodreporter.com/lists/most-anticipated-tv-shows-2027/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "maggie smith",
-      "link": "https://www.forbes.com/sites/timlammers/2026/12/27/why-harry-potter-tv-series-professor-mcgonagall-looks-so-familiar/",
-      "meta": "200+ Suchanfragen"
+      "title": "Kings gegen Nets",
+      "link": "https://www.sportsgambler.com/betting-tips/basketball/brooklyn-nets-vs-sacramento-kings-prediction-odds-6020056/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "kings vs nets"
      },
      {
-      "title": "2026",
-      "link": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
-      "meta": "200+ Suchanfragen"
-     },
-     {
-      "title": "Silvester",
-      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
-      "meta": "100+ Suchanfragen",
-      "title_orig": "new years eve tv"
-     },
-     {
-      "title": "jamal blackman",
-      "link": "https://uk.sports.yahoo.com/news/jamal-blackman-fills-york-citys-163000978.html",
+      "title": "cher",
+      "link": "https://www.yahoo.com/entertainment/music/articles/1973-no-1-murder-ballad-010800429.html",
       "meta": "200+ Suchanfragen"
      }
     ]
@@ -2390,34 +2389,32 @@
     "lang": "pl",
     "items": [
      {
-      "title": "Präsident der Ukraine",
-      "link": "https://trends.google.com/trends/explore?geo=PL&q=%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%20%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8",
+      "title": "explosion",
+      "link": "https://thenevadaglobe.com/702times/trump-international-las-vegas-and-turo-face-civil-lawsuit-from-victims-of-2025-hotel-explosion/",
+      "meta": "200+ Suchanfragen"
+     },
+     {
+      "title": "Neujahrstag",
+      "link": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "президент україни"
+      "title_orig": "new year's day"
      },
      {
-      "title": "Prokop. ",
-      "link": "https://www.plotek.pl/plotek/7,111485,33199715,widzowie-ocenili-nie-idziemy-na-sylwestra-tvn-u-w-komentarzach.html",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "prokop"
+      "title": "piccolo",
+      "link": "https://www.huffingtonpost.it/cultura/2026/12/31/news/piccolo_elogio_dei_fuochi_dartificio_bellezza_effimera-23992626/",
+      "meta": "100+ Suchanfragen"
      },
      {
-      "title": "zum Flughafen",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-zle-wiesci-dla-trumpa-wywiad-ujawnil-dane-w-sprawie-kuby-nie,nId,23594668",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "na lotnisko"
-     },
-     {
-      "title": "Das Tüpfelchen auf dem i",
-      "link": "https://www.onet.pl/styl-zycia/plejada/zaskakujace-zakonczenie-kropki-nad-i-monika-olejnik-zwrocila-sie-do-widzow/emjtwmv,0898b825",
+      "title": "kalender.",
+      "link": "https://bilgorajska.pl/aktualnosc,40645,0,0,0,Wizytowka-gminy-Goraj-gotowa-Tak-wyglada-kalendarz-na-2027-rok.html",
       "meta": "200+ Suchanfragen",
-      "title_orig": "kropka nad i"
+      "title_orig": "kalendarz"
      },
      {
-      "title": "Kraftstoffpreise",
-      "link": "https://www.money.pl/gospodarka/minister-oglosil-nowe-ceny-paliw-tyle-zaplacimy-od-1-stycznia-7367539316533664a.html",
+      "title": "Evakuieren",
+      "link": "https://tvn24.pl/swiat/nowy-rok-2027-relacja-na-zywo-w-tvn24-pl-st9412584",
       "meta": "500+ Suchanfragen",
-      "title_orig": "ceny paliw"
+      "title_orig": "ewakuacja"
      }
     ]
    },
@@ -2494,33 +2491,30 @@
     "lang": "en",
     "items": [
      {
-      "title": "4-Sterne-Quarterback Michigan Rekrutierung",
-      "link": "https://www.maizenbrew.com/michigan-football-recruiting/132480/michigan-football-recruiting-levi-kerr-frederrick-ford-recarder-kitchen-jayden-bell-jake-dickert",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "4-star quarterback michigan recruiting"
+      "title": "christian mccaffrey",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
+      "meta": "5000+ Suchanfragen"
      },
      {
-      "title": "Beziehung zwischen Kaia Gerber und Quinn Hughes",
-      "link": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
+      "title": "Blue Bloods – Crime in New York",
+      "link": "https://www.tvline.com/2357279/blue-bloods-possible-spin-offs-after-boston-blue/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "kaia gerber quinn hughes relationship"
+      "title_orig": "blue bloods"
      },
      {
-      "title": "marcel reed",
-      "link": "https://sports.yahoo.com/college-football/breaking-news/article/texas-am-qb-marcel-reed-to-transfer-after-aggies-lackluster-season-in-2026-160924399.html",
+      "title": "tornado in altadena",
+      "link": "https://ktla.com/news/local-news/possible-tornado-strikes-altadena/",
+      "meta": "500+ Suchanfragen"
+     },
+     {
+      "title": "billy crystal",
+      "link": "https://graziamagazine.com/us/articles/billy-crystal-when-harry-met-sally-sweater/",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Cookinseln",
-      "link": "https://www.cntraveler.com/story/in-the-cook-islands-life-is-deliciously-slow",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "cook islands"
-     },
-     {
-      "title": "Behausungs",
-      "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "housing"
+      "title": "davido",
+      "link": "https://punchng.com/davido-to-perform-at-cnn-new-years-eve-show/",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2529,33 +2523,34 @@
     "lang": "en",
     "items": [
      {
-      "title": "Neujahrsbotschaft",
-      "link": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/",
+      "title": "WhatsApp",
+      "link": "https://www.bbc.com/hindi/articles/c6d77egp481qo",
+      "meta": "1000+ Suchanfragen",
+      "title_orig": "व्हाट्सएप"
+     },
+     {
+      "title": "an",
+      "link": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+      "meta": "500+ Suchanfragen",
+      "title_orig": "to"
+     },
+     {
+      "title": "Malayalamisch",
+      "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-malayalam-cinema/article71872903.ece",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "malayalam"
+     },
+     {
+      "title": "Filme",
+      "link": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "movies"
+     },
+     {
+      "title": "Fotos",
+      "link": "https://apnews.com/photo-gallery/top-photos-week-ap-photojournalists-caa22a04479a44a495ac11a63b3a1cfa",
       "meta": "100+ Suchanfragen",
-      "title_orig": "new year message"
-     },
-     {
-      "title": "Neue Filme",
-      "link": "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "new movies"
-     },
-     {
-      "title": "Projekt Hail Mary",
-      "link": "https://www.mediaplaynews.com/justwatch-project-hail-mary-the-pitt-most-streamed-movie-series-in-2026/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "project hail mary"
-     },
-     {
-      "title": "Horror Filme",
-      "link": "https://bloody-disgusting.com/editorials/3979602/best-horror-movies-of-2026/",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "horror movies"
-     },
-     {
-      "title": "ajay devgn",
-      "link": "https://indianexpress.com/article/entertainment/bollywood/amitabh-bachchan-recalls-ajay-devgns-father-being-whipped-on-reshma-aur-shera-set-11028559/",
-      "meta": "200+ Suchanfragen"
+      "title_orig": "photos"
      }
     ]
    },
@@ -2564,31 +2559,30 @@
     "lang": "pt",
     "items": [
      {
-      "title": "Rennvogel",
-      "link": "https://ge.globo.com/atletismo/noticia/2026/12/31/entenda-por-que-corredor-foi-desclassificado-da-sao-silvestre-apos-beber-agua.ghtml",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "corredor"
-     },
-     {
-      "title": "danny morais",
-      "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/inter-acerta-contratacao-de-danny-morais-para-as-categorias-de-base.ghtml",
+      "title": "delcy rodríguez",
+      "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/maduro-planejava-demitir-delcy-dois-dias-apos-ataque-que-o-depos.ghtm",
       "meta": "200+ Suchanfragen"
      },
      {
-      "title": "Epic Games",
-      "link": "https://www.tudocelular.com/jogos/noticias/n270691/epic-games-store-jogo-gratis-31122026.html",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "epicgames"
+      "title": "Silvestershow in Salvador",
+      "link": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/31/veja-programacao-completa-da-terceira-noite-do-festival-virada-salvador-2027.ghtml",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "show da virada salvador"
      },
      {
-      "title": "tennis australia",
-      "link": "https://www.tennis.com.au/fan-zone/news/2026/12/31/fan-voted-awards-2026-de-minaur-gibson",
+      "title": "sertanejo",
+      "link": "https://a12.com/tv/entretenimento/terra-da-padroeira-abre-2027-com-muito-sertanejo-e-o-quadro-cabine-do-sucesso/",
       "meta": "100+ Suchanfragen"
      },
      {
-      "title": "rafaella justus",
-      "link": "https://ffw.com.br/noticias/moda/vestido-de-maxipaete-e-chinelo-branco-havaianas-o-look-ammi-de-rafa-justus-em-festa/",
-      "meta": "500+ Suchanfragen"
+      "title": "copacabana",
+      "link": "https://g1.globo.com/rj/rio-de-janeiro/ao-vivo/reveillon-2027-no-rj.ghtml",
+      "meta": "5000+ Suchanfragen"
+     },
+     {
+      "title": "claudio spinelli",
+      "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/31/vasco-anuncia-emprestimo-de-spinelli-ao-mirassol.ghtml",
+      "meta": "200+ Suchanfragen"
      }
     ]
    },
@@ -2597,34 +2591,34 @@
     "lang": "ja",
     "items": [
      {
-      "title": "Model Press",
-      "link": "https://news.livedoor.com/topics/detail/33196705/",
+      "title": "Nankai Candies",
+      "link": "https://news.yahoo.co.jp/articles/11f88eca036eba108c713eb0d02c4d9a0e416cd4",
+      "meta": "10000+ Suchanfragen",
+      "title_orig": "南海キャンディーズ"
+     },
+     {
+      "title": "Wall Street",
+      "link": "https://www.nikkei.com/article/DGXZQOGN310G00R31C26A2000000/",
       "meta": "200+ Suchanfragen",
-      "title_orig": "モデルプレス"
+      "title_orig": "ウォール街"
      },
      {
-      "title": "Yuki Amami",
-      "link": "https://www.oricon.co.jp/news/2503302/full/",
-      "meta": "2000+ Suchanfragen",
-      "title_orig": "天海祐希"
-     },
-     {
-      "title": "Hajime Moriyasu",
-      "link": "https://trends.google.com/trends/explore?geo=JP&q=%E6%A3%AE%E4%BF%9D%E4%B8%80",
-      "meta": "200+ Suchanfragen",
-      "title_orig": "森保一"
-     },
-     {
-      "title": "Ema",
-      "link": "https://news.yahoo.co.jp/articles/5b36910ffd50f4524f36da7d19dc78e638a1359a",
+      "title": "Mitglied der Selbstverteidigungsstreitkräfte",
+      "link": "https://news.yahoo.co.jp/pickup/6608400",
       "meta": "100+ Suchanfragen",
-      "title_orig": "絵馬"
+      "title_orig": "自衛隊員"
      },
      {
-      "title": "Neujahrstag",
-      "link": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
-      "meta": "1000+ Suchanfragen",
-      "title_orig": "new year's day"
+      "title": "Yuki Ito",
+      "link": "https://news.yahoo.co.jp/articles/05481d72725f4ae9123508abf38208a04b825290",
+      "meta": "100+ Suchanfragen",
+      "title_orig": "伊藤有希"
+     },
+     {
+      "title": "Takumi Kobe",
+      "link": "https://trends.google.com/trends/explore?geo=JP&q=%E7%A5%9E%E6%88%B8%E5%B0%8A",
+      "meta": "200+ Suchanfragen",
+      "title_orig": "神戸尊"
      }
     ]
    },
@@ -2695,16 +2689,22 @@
     "lang": "en",
     "items": [
      {
+      "title": "Bei einem Drohnenangriff im Sudan wird der Kameramann von Al Jazeera, Eltayib Hassan, getötet",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+      "meta": "Al Jazeera · 99 Personen teilen",
+      "title_orig": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
+     },
+     {
       "title": "Wildkatzen pflanzen sich zum ersten Mal seit mehr als einem Jahrhundert in der englischen Landschaft fort",
       "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-      "meta": "The Guardian · 81 Personen teilen",
+      "meta": "The Guardian · 84 Personen teilen",
       "title_orig": "Wildcats breed in English countryside for first time in more than a century"
      },
      {
-      "title": "Bei einem Drohnenangriff im Sudan wird der Kameramann von Al Jazeera, Eltayib Hassan, getötet",
-      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
-      "meta": "Al Jazeera · 75 Personen teilen",
-      "title_orig": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
+      "title": "Ein gestohlenes Exemplar von Kopernikus' bahnbrechendem Werk wurde nach fast 30 Jahren wiedergefunden | CBC Radio",
+      "link": "https://www.cbc.ca/radio/asithappens/nicolaus-copernicus-book-missing-lost-and-found-9.7475895",
+      "meta": "CBC · 55 Personen teilen",
+      "title_orig": "A stolen copy of Copernicus's landmark work recovered after nearly 30 years | CBC Radio"
      },
      {
       "title": "Im Jahr 2026 haben Frauen die Regeln des Ausdauerlaufs neu geschrieben",
@@ -2713,16 +2713,10 @@
       "title_orig": "In 2026, women rewrote the rules of endurance running"
      },
      {
-      "title": "Sowohl Electronic Arts als auch Sony nutzen jetzt Nutzerdaten, um KI zu trainieren",
-      "link": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/",
-      "meta": "GamingOnLinux · 107 Personen teilen",
-      "title_orig": "Electronic Arts and Sony both now use user data to help train AI"
-     },
-     {
-      "title": "Der CEO von LinkedIn sagt, sein Geheimnis für die Work-Life-Balance sei die gleiche 55-Stunden-Woche, die er seit 15 Jahren beibehält – einschließlich des Heimkommens zum Abendessen um 17 Uhr.",
-      "link": "https://fortune.com/2026/12/22/linkedin-ceo-says-his-secret-to-work-life-balance-is-the-same-55-hour-workweek-routine-for-15-years-home-for-dinner-at-5-pm/",
-      "meta": "Fortune · 115 Personen teilen",
-      "title_orig": "LinkedIn CEO says his secret to work-life balance is the same 55-hour workweek routine he’s kept for 15 years—including home for dinner at 5 p.m."
+      "title": "Forscher haben eine Very Big Disc™ entwickelt, die bis zu 200 Terabyte Daten speichern kann und eine Rückkehr zu optischen Medien für die Langzeitspeicherung darstellen könnte.",
+      "link": "https://www.pcgamer.com/researchers-have-developed-a-very-big-disctm-that-can-store-up-to-200-terabytes-of-data-and-may-represent-a-return-to-optical-media-for-long-term-storage/",
+      "meta": "PC Gamer · 48 Personen teilen",
+      "title_orig": "Researchers have developed a Very Big Disc™ that can store up to 200 terabytes of data and may represent a return to optical media for long term storage"
      }
     ]
    }
@@ -2733,7 +2727,7 @@
    "source": "Tagesschau",
    "category": "news",
    "ok": true,
-   "count": 52,
+   "count": 48,
    "error": ""
   },
   {
@@ -2754,7 +2748,7 @@
    "source": "FAZ",
    "category": "news",
    "ok": true,
-   "count": 166,
+   "count": 165,
    "error": ""
   },
   {
@@ -2950,8 +2944,8 @@
    "source": "Übersetzung",
    "category": "translate",
    "ok": true,
-   "count": 104,
-   "info": "104 von 104 Überschriften übersetzt (neu in diesem Lauf: MyMemory 56). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
+   "count": 105,
+   "info": "105 von 105 Überschriften übersetzt (neu in diesem Lauf: MyMemory 56). Ohne DeepL-Schlüssel wird der kostenlose Dienst MyMemory mit Tageslimit genutzt",
    "error": "0 Überschriften noch ohne Übersetzung. "
   }
  ]
